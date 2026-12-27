@@ -1,4 +1,4 @@
-Géographie et voyage‑Pays exportateurs de chocolat  
+Géographie et voyage-Pays exportateurs de chocolat
 Allemagne
 Belgique
 Italie
@@ -10,7 +10,7 @@ Suisse
 Canada
 Royaume‑Uni
 
-Géographie et voyage‑États des USA doublement ou triplement enclavés  
+Géographie et voyage-États des USA doublement ou triplement enclavés
 Colorado
 Dakota du Sud
 Illinois
@@ -23,7 +23,7 @@ Utah
 Wisconsin
 Wyoming
 
-Géographie et voyage‑Pays exportateurs de fromage  
+Géographie et voyage-Pays exportateurs de fromage
 Allemagne
 Italie
 Pays‑Bas
@@ -35,7 +35,7 @@ Belgique
 Pologne
 Irlande
 
-Géographie et voyage‑Pays exportateurs d'eau minérale  
+Géographie et voyage-Pays exportateurs d'eau minérale
 Italie
 France
 Autriche
@@ -47,7 +47,7 @@ Turquie
 États‑Unis
 Espagne
 
-Géographie et voyage‑Pays exportateurs de jus de pomme  
+Géographie et voyage-Pays exportateurs de jus de pomme
 Chine
 Pologne
 Allemagne
@@ -59,7 +59,7 @@ Chili
 Ukraine
 Afrique du Sud
 
-Géographie et voyage‑Pays exportateurs de jus de raisin  
+Géographie et voyage-Pays exportateurs de jus de raisin
 Espagne
 Italie
 Argentine
@@ -71,7 +71,7 @@ Australie
 Allemagne
 France
 
-Géographie et voyage‑Pays exportateurs de cidre  
+Géographie et voyage-Pays exportateurs de cidre
 Royaume‑Uni
 Afrique du Sud
 Suède
@@ -204,8 +204,6 @@ Sarcelle
 Sterne
 Tadorne
 
-
-
 Culture-Personnages de la mythologie japonaise
 Amaterasu
 Ame-no-Uzume
@@ -264,7 +262,6 @@ Trasimène
 Varèse
 Vico
 
-
 Géographie et voyage-Villes de Californie
 Los Angeles
 San Francisco
@@ -301,8 +298,6 @@ Linder
 Meister
 Simon
 Suter
-
-
 
 EXPERT-Personnages de la mythologie celtique
 Arawn
@@ -347,8 +342,6 @@ Sanz
 Serrano
 Toledo
 Verdú
-
-
 
 Science-Types de rayonnements
 Alpha
@@ -416,6 +409,9 @@ Sauge
 Thym
 Valériane
 Verveine
+Curcuma
+Tilleul
+Passiflore
 
 Culture-Acteurs britanniques
 Atkinson
@@ -461,8 +457,6 @@ Vaccin
 Voiture
 Xylophone
 
-
-
 Culture-Personnages de la mythologie hindoue
 Agni
 Arjuna
@@ -502,7 +496,7 @@ Siemens
 Tesla
 Volt
 
-Culture-Actrices britanniques 
+Culture-Actrices britanniques
 Atwell
 Bonham Carter
 Christie
@@ -563,8 +557,14 @@ Typhon
 Vent
 Verglas
 Prévision
-Grêle
-
+Arc-en-ciel
+Brouillard
+Givre
+Nuage
+Ouragan
+Rosée
+Soleil
+Tonnerre
 
 Culture-Personnages de la mythologie chinoise
 Ba
@@ -585,9 +585,6 @@ Xiwangmu
 Yan Di
 Yu Di
 Zhurong
-
-
-
 
 Nature-Grands lacs d'Afrique
 Albert
@@ -655,11 +652,6 @@ Roquefort
 Le Grand-Quevilly
 Le Petit-Quevilly
 Villeneuve-d'Ascq
-Wasquehal
-
-
-
-
 
 Nature-Baies et petits fruits
 Airelle
@@ -1064,7 +1056,6 @@ Strabon
 Tadataka
 Waldseemüller
 Ératosthène
-
 
 Culture-Chanteurs des années 1970-1980
 Balavoine
@@ -1751,10 +1742,6 @@ Midsommar
 Poltergeist
 Psychose
 
-
-
-
-
 Culture-Films de Pixar
 1001 Pattes
 Buzz l'Éclair
@@ -1893,11 +1880,15 @@ Horreur
 Musical
 Policier
 Romance
+
 Science-fiction
 Sentimental
 Suspense
 Thriller
 Western
+Théâtre
+Tragédie
+Épopée
 
 Culture-Genres de jeux vidéo
 Action
@@ -1950,10 +1941,6 @@ Pamphlet
 Policier
 Poésie
 Roman
-Science-fiction
-Théâtre
-Tragédie
-Épopée
 
 Culture-Genres musicaux
 Blues
@@ -2289,7 +2276,6 @@ Marguerite
 Marie-Antoinette
 Marie de Médicis
 
-
 Histoire et politique-Prénoms d'épouses de présidents des USA
 Martha
 Dolley
@@ -2320,7 +2306,7 @@ Michelle
 Melania
 Jill
 
-Histoire et politique–Prénoms d'épouses ou compagnes des présidents de la Ve République
+Histoire et politique-Prénoms d'épouses ou compagnes des présidents de la Ve République
 Yvonne
 Claude
 Anne-Aymone
@@ -2332,7 +2318,7 @@ Valérie
 Brigitte
 Marie-Dominique
 
-Histoire et politique–Noms de jeune fille d'épouses des présidents de la Ve République
+Histoire et politique-Noms de jeune fille d'épouses des présidents de la Ve République
 Vendroux
 Chodzko
 de Brantes
@@ -2343,7 +2329,6 @@ Bruni Tedeschi
 Massonneau
 Trogneux
 Culioli
-
 
 Nature-Algues et plantes marines
 Fucus
@@ -2847,8 +2832,6 @@ Société
 Enfants
 Déserteur
 
-
-
 Culture-Mots des titres de chansons de Jacques Brel
 Amants
 Amour
@@ -3238,8 +3221,6 @@ Robin des Bois
 Simba
 Tarzan
 
-
-
 Culture-Personnages de Friends
 Chandler
 Joey
@@ -3259,6 +3240,20 @@ Ron Weasley
 Severus Rogue
 Sirius Black
 Voldemort
+Dragard
+Granger
+Hermione
+Lupin
+Malefoy
+McGonagall
+Mondingus
+Maugrey
+Neville
+Pettigrow
+Potter
+Rogue
+Sirius
+Weasley
 
 Culture-Personnages de Molière
 Alceste
@@ -3431,7 +3426,6 @@ Rousseau
 Sartre
 Voltaire
 Weil
-
 
 Culture-Philosophes allemands
 Adorno
@@ -3681,7 +3675,7 @@ Dolan
 Varda
 Lelouch
 
-Culture-Réalisateurs de cinema français 
+Culture-Réalisateurs de cinema français
 Besson
 Bresson
 Carné
@@ -4096,8 +4090,6 @@ Obey Giant
 Retna
 Shepard Fairey
 
-
-
 EXPERT-Bandes dessinées japonaises célèbres
 Akira
 Astro Boy
@@ -4147,7 +4139,6 @@ Poitiers
 Rocroi
 Sluys
 Towton
-Verneuil
 Verneuil
 Wakefield
 
@@ -4310,8 +4301,6 @@ Scolastique
 Scotisme
 Thomisme
 
-
-
 EXPERT-Dialectes chinois
 Cantonais
 Hakka
@@ -4457,7 +4446,7 @@ Rhinocéros blanc
 Tigre
 Tortue luth
 
-EXPERT-Expressions françaises avec le  mot "pomme"
+EXPERT-Expressions françaises avec le mot "pomme"
 Bonne pomme
 Chanter la pomme
 Haut comme trois pommes
@@ -4486,8 +4475,6 @@ Travail au noir
 Trou noir
 Vendredi noir
 oeil au beurre noir
-
-
 
 EXPERT-Festivals de musique électronique
 Awakenings
@@ -4691,7 +4678,6 @@ Sarcophage
 Sphinx
 Toutânkhamon
 Néfertiti
-
 
 EXPERT-La Guerre de Cent Ans
 Azincourt
@@ -5166,6 +5152,12 @@ Locke
 Montesquieu
 Rousseau
 Voltaire
+Beccaria
+Lessing
+Mendelssohn
+Paine
+Smith
+Wollstonecraft
 
 EXPERT-Philosophes présocratiques
 Anaximandre
@@ -5856,7 +5848,6 @@ Trelawny
 Usain Bolt
 Yaman
 
-
 Géographie et voyage-Avenues de Paris
 Champs-Élysées
 Foch
@@ -6104,8 +6095,6 @@ Canberra
 Islamabad
 New Delhi
 
-
-
 Géographie et voyage-Capitales sud-américaines
 Asunción
 Bogotá
@@ -6121,9 +6110,6 @@ Quito
 Santiago
 Sucre
 
-
-
-
 Nature-Poissons d'eau douce
 Anguille
 Brochet
@@ -6135,6 +6121,13 @@ Silure
 Tanche
 Truite
 Vairon
+Ablette
+Barbeau
+Goujon
+Lotte
+Ombre
+Rotengle
+Saumon
 
 Géographie et voyage-Villes d'Australie
 Adélaïde
@@ -6147,6 +6140,9 @@ Hobart
 Melbourne
 Perth
 Sydney
+Newcastle
+Central Coast
+Sunshine Coast
 
 Culture-Compositeurs d'opérettes (noms de famille)
 Audran
@@ -6202,22 +6198,20 @@ Sapin
 Teck
 Tilleul
 
-
-
 Culture-Acteurs italiens célèbres
-Benigni  
-Castellitto  
-Celentano  
-Fabrizi  
-Gassman  
-Manfredi  
-Mastroianni  
-Moretti  
-Sordi  
-Tognazzi  
-Tornatore  
-Troisi  
-Valerio  
+Benigni
+Castellitto
+Celentano
+Fabrizi
+Gassman
+Manfredi
+Mastroianni
+Moretti
+Sordi
+Tognazzi
+Tornatore
+Troisi
+Valerio
 Villaggio
 
 Culture-Personnages de la mythologie égyptienne
@@ -6256,6 +6250,13 @@ Rosier grimpant
 Suzanne
 Vigne
 Volubilis
+Akébie
+Bougainvillée
+Capucine grimpante
+Liseron
+Vigne vierge
+Bougainvillier
+Plumbago
 
 Nature-Insectes pollinisateurs
 Abeille
@@ -6269,6 +6270,22 @@ Papillon
 Syrphe
 Tachinaire
 Trichie
+Chrysopes
+Colibri
+Mante
+Taon
+Xylocope
+Andrène
+Bourdier
+Cératine
+Chrysope
+Collète
+Halicte
+Lucilie
+Mégachile
+Mélitée
+Nomade
+Osmie
 
 Science-Constellations visibles en Europe
 Andromède
@@ -6314,8 +6331,6 @@ Poirier
 Pommier
 Prunier
 Vigne
-
-
 
 Culture-Compositeurs de musique minimaliste
 Adams
@@ -6400,6 +6415,9 @@ Suva
 Tarawa
 Wellington
 Yaren
+Melekeok
+Nouméa
+Port-Moresby
 
 Géographie et voyage-Capitales de pays insulaires
 Antananarivo
@@ -6537,8 +6555,6 @@ Tugela
 Victoria
 Yosemite
 Zambèze
-
-
 
 Géographie et voyage-Cols de montagne célèbres
 Aubisque
@@ -6685,8 +6701,17 @@ Oubangui
 Sénégal
 Volta
 Zambèze
-
-
+Kasai
+Ogooué
+Orange
+Ubangi
+Benue
+Cunene
+Jubba
+Lualaba
+Rovuma
+Shabelle
+Tana
 
 Géographie et voyage-Forêts de France
 Andaine
@@ -7008,7 +7033,6 @@ Victoria
 Titicaca
 Constance
 Léman
-Genève
 
 Géographie et voyage-Grands ports d'Europe
 Anvers
@@ -7101,6 +7125,28 @@ Perón
 Peso
 Tango
 Vin
+Milei
+Empanada
+Quino
+Andes
+Rosario
+Córdoba
+Mendoza
+Fernet
+Gardel
+Astor Piazzolla
+Borges
+Espagnol
+Iguazú
+Ushuaïa
+Messi
+Fangio
+Boca Juniors
+Dulce de leche
+Jujuy
+Peronisme
+Salta
+Terre de Feu
 
 Géographie et voyage-L'Australie
 Aborigène
@@ -7277,8 +7323,6 @@ Pomme
 Rouen
 Vaches
 
-
-
 Géographie et voyage-La Provence
 Aix-en-Provence
 Aïoli
@@ -7306,7 +7350,6 @@ Savon de Marseille
 Tapenade
 Vaucluse
 
-
 Géographie et voyage-La Russie
 Balalaïka
 Baïkal
@@ -7330,6 +7373,15 @@ URSS
 Vodka
 Volga
 Échecs
+Bolchoï
+Cosmonaute
+Ermitage
+Kamtchatka
+Kремль
+Permafrost
+Pouchkine
+Tolstoï
+Transsibérien
 
 Géographie et voyage-La Turquie
 Anatolie
@@ -7581,6 +7633,25 @@ Quinoa
 Sol
 Titicaca
 Vallée sacrée
+Alpaca
+Condor
+Arequipa
+Lac Titicaca
+Ají de gallina
+Vigogne
+Iquitos
+Chinchilla
+Ollantaytambo
+Fujimori
+Cochon d'Inde
+Cuy
+Vargas Llosa
+Flûte de Pan
+Cordillière des Andes
+Cuzco
+Mochica
+Quechua
+Trujillo
 
 Géographie et voyage-Les Pays-Bas
 Amsterdam
@@ -7599,6 +7670,13 @@ Utrecht
 Van Gogh
 Vélo
 Édam
+Alkmaar
+Haarlem
+Leiden
+Moulin à vent
+Schiphol
+Tulipe
+Windmolen
 
 Géographie et voyage-Lille
 Beffroi
@@ -7839,8 +7917,6 @@ Romainville
 Thionville
 Trouville
 
-
-
 Géographie et voyage-Océans du monde
 Antarctique
 Arctique
@@ -7906,7 +7982,6 @@ Dôme du Goûter
 Aiguille Verte
 Piz Bernina
 Finsteraarhorn
-
 
 Géographie et voyage-Pays ayant le français pour seule langue officielle
 Burkina Faso
@@ -8041,8 +8116,6 @@ Uruguay
 Venezuela
 Équateur
 
-
-
 Géographie et voyage-Pays d'Asie du Sud-Est
 Brunei
 Cambodge
@@ -8055,8 +8128,8 @@ Singapour
 Thaïlande
 Timor oriental
 Vietnam
-
-
+Birmanie
+Timor
 
 Géographie et voyage-Pays de langue arabe
 Algérie
@@ -8165,6 +8238,7 @@ Syrie
 Uruguay
 Yémen
 Égypte
+Royaume-Uni
 
 Géographie et voyage-Pays dont le nom contient la lettre K
 Kazakhstan
@@ -8180,6 +8254,8 @@ Tadjikistan
 Turkménistan
 Irak
 Burkina Faso
+Danemark
+Ukraine
 
 Géographie et voyage-Pays dont le nom contient la lettre V
 Cap Vert
@@ -8201,7 +8277,6 @@ Fidji
 Jamaïque
 Japon
 Jordanie
-
 
 Géographie et voyage-Pays dont le nom est au pluriel
 Bahamas
@@ -8400,8 +8475,6 @@ Islande
 Norvège
 Suede
 
-
-
 Géographie et voyage-Pays sans façade maritime
 Afghanistan
 Andorre
@@ -8506,7 +8579,6 @@ Bangladesh
 Myanmar
 Chine
 Taïwan
-
 
 Géographie et voyage-Pays traversés par le méridien de Greenwich
 Algérie
@@ -8707,10 +8779,6 @@ Gambetta
 Barbès
 Lamarck
 
-
-
-
-
 Géographie et voyage-Stations de ski françaises A-G
 Alpe d'Huez
 Avoriaz
@@ -8743,7 +8811,6 @@ Mont-Dore
 Morillon
 Morzine
 
-
 Géographie et voyage-Stations de ski françaises P-V
 La Plagne
 La Rosière
@@ -8761,7 +8828,6 @@ Val d'Isère
 Val Thorens
 Valloire
 Valmeinier
-
 
 Géographie et voyage-Tunnels célèbres
 Arlberg
@@ -9070,7 +9136,6 @@ Troyes
 Toul
 Tulle
 
-
 Géographie et voyage-Villes du département du Nord
 Anzin
 Armentières
@@ -9119,7 +9184,6 @@ Lyon
 Mâcon
 Menton
 Montluçon
-Mâcon
 Redon
 Tarascon
 Toulon
@@ -9293,8 +9357,6 @@ Vallauris
 Vence
 Villeneuve-Loubet
 
-
-
 Géographie et voyage-Villes des Hauts-de-France
 Amiens
 Arras
@@ -9307,7 +9369,6 @@ Saint-Quentin
 Tourcoing
 Villeneuve d'Ascq
 Valenciennes
-
 
 Géographie et voyage-Villes des Bouches-du-Rhône
 Marseille
@@ -9373,6 +9434,10 @@ Sens
 Sète
 Toul
 Vire
+Bron
+Rezé
+Roye
+Thon
 
 Géographie et voyage-Villes françaises en 5 lettres
 Arles
@@ -9390,6 +9455,12 @@ Reims
 Rouen
 Tours
 Vichy
+Cergy
+Meaux
+Massy
+Bondy
+Melun
+Gagny
 
 Géographie et voyage-Villes limitrophes de Paris
 Bagnolet
@@ -9449,6 +9520,7 @@ Roanne
 Saint-Étienne
 Saumur
 Tours
+Saint-Nazaire
 
 Géographie et voyage-Villes traversées par la Nationale 7
 Aix-en-Provence
@@ -9609,7 +9681,6 @@ Antibes
 Musée
 Création
 
-
 Histoire et politique-De Gaulle
 Londres
 Appel du 18 juin
@@ -9649,8 +9720,6 @@ Tannenberg
 Verdun
 Ypres
 
-
-
 Histoire et politique-Batailles de la Seconde Guerre mondiale
 Angleterre
 Ardennes
@@ -9663,8 +9732,6 @@ Normandie
 Okinawa
 Pacifique
 Stalingrad
-
-
 
 Histoire et politique-Batailles napoléoniennes
 Austerlitz
@@ -9836,6 +9903,11 @@ Pol Pot
 Salazar
 Staline
 Videla
+Amin
+Ceausescu
+Castro
+Duvalier
+Hoxha
 
 Histoire et politique-Dieux et déesses grecs
 Aphrodite
@@ -9870,6 +9942,7 @@ Podgorny
 Staline
 Tchernenko
 Trotski
+Chernenko
 
 Histoire et politique-Dynasties chinoises
 Han
@@ -9882,6 +9955,13 @@ Tang
 Wei
 Yuan
 Zhou
+Chen
+Chu
+Jin
+Liao
+Sui
+Wu
+Xia
 
 Histoire et politique-Empereurs romains
 Auguste
@@ -10296,6 +10376,19 @@ Tuileries
 Danton
 14 juillet
 Bastlle
+Assemblée
+Bastille
+Bonaparte
+Brumaire
+Calendrier
+Charlotte Corday
+Convention
+Directoire
+Girondins
+Jacobins
+Montagnards
+Thermidor
+Vendée
 
 Histoire et politique-La civilisation romaine
 Aqueduc
@@ -10543,7 +10636,6 @@ Messidor
 Nivôse
 Pluviôse
 Prairial
-Prairial
 Thermidor
 Vendémiaire
 Ventôse
@@ -10631,8 +10723,6 @@ Marie Curie
 Napoléon
 Newton
 Shakespeare
-
-
 
 Histoire et politique-Premiers ministres de la Ve République
 Balladur
@@ -10784,6 +10874,26 @@ Tilsit
 Trianon
 Versailles
 Westphalie
+Amiens
+Brest-Litovsk
+Cambrai
+Francfort
+Gand
+Hubertisbourg
+Lodi
+Nimègue
+Pyrénées
+Ryswick
+Utrecht
+Vienne
+Augsbourg
+Brétigny
+Cateau-Cambrésis
+Osnabrück
+Pyrenees
+Rastadt
+Tordesillas
+Verdun
 
 Histoire et politique-Traités européens célèbres
 Amsterdam
@@ -11071,10 +11181,8 @@ Iule
 
 Nature-Animaux commençant par J
 Jabiru
-Jabiru
 Jacamar
 Jacana
-Jaco
 Jaco
 Jaguar
 Jaguarondi
@@ -11236,7 +11344,7 @@ Tangara
 Tarsier
 Traquet
 
-EXPERT‑Animaux commençant par U
+EXPERT-Animaux commençant par U
 Uakari
 Umbrine
 Unau
@@ -11249,16 +11357,14 @@ Urodèle
 Urechis
 Ulvicole
 Uranoscope
-Urodèle
 Uaru
 Ussuri
 Uperoleia
 Urocéphale
 Urodon
 Uropeltidé
-Urodèle
 
-Culture‑Personnalités péruviennes
+Culture-Personnalités péruviennes
 Vargas Llosa
 Vallejo
 Mariátegui
@@ -11279,8 +11385,6 @@ Farro
 Túpac Amaru
 Atahualpa
 Pizarro
-
-
 
 EXPERT-Animaux commençant par W
 Wallaby
@@ -11665,8 +11769,6 @@ Poulpe
 Rainette
 Seiche
 Sole
-
-
 
 Nature-Animaux qui construisent des barrages
 Campagnol aquatique
@@ -12178,8 +12280,6 @@ Tigre
 Zèbre
 Écureuil
 
-
-
 Nature-Animaux terrestres à queue
 Âne
 Bison
@@ -12244,8 +12344,6 @@ Zèbre
 Âne
 Élan
 
-
-
 Nature-Animaux à écailles
 Alligator
 Boa
@@ -12303,8 +12401,6 @@ Bergamotier
 Bouleau
 Buis
 
-
-
 Nature-Arbres commençant par C
 Camphrier
 Caroubier
@@ -12347,21 +12443,11 @@ Micocoulier
 Mimosa
 Mélèze
 Mûrier
-
-Nature-Arbres commençant par M
-Magnolia
-Mandarinier
-Manguier
 Maple
-Marronnier
 Merisier
 Metasequoia
-Micocoulier
-Mimosa
 Muscadier
 Myrtille sauvage
-Mélèze
-Mûrier
 
 Nature-Arbres commençant par P
 Palmier
@@ -12408,7 +12494,6 @@ Troène
 Tsuga
 Tulipier
 
-
 Nature-Arbres communs de France
 Bouleau
 Châtaignier
@@ -12434,6 +12519,16 @@ Hévéa
 Jacaranda
 Kapokier
 Mahogany
+Andiroba
+Awarra
+Balata
+Bois-canon
+Caoutchouc
+Cèdre rouge
+Fromager
+Ipé
+Palmier bâche
+Wapa
 
 Nature-Arbres des forêts tempérées
 Bouleau
@@ -12496,10 +12591,6 @@ Kapokier
 Manguier
 Palmier
 Papayer
-
-
-
-
 
 Nature-Arbres à feuilles persistantes
 Cyprès
@@ -12601,6 +12692,7 @@ Calatrava
 Coque
 Coquille Saint-Jacques
 Couteau
+
 Culture-Architectes célèbres
 Donax
 Escargot
@@ -12805,8 +12897,6 @@ Prunus
 Tulipe
 Violette
 
-
-
 Nature-Fleurs jaunes
 Bouton-d'or
 Forsythia
@@ -12838,8 +12928,6 @@ Moonflower
 Night blooming jasmine
 Onagre
 Queen of the night
-
-
 
 Nature-Fleurs rouges
 Amaryllis
@@ -12890,7 +12978,6 @@ Allium
 Anémone
 Muscari
 
-
 Nature-Fruits d'été
 Abricot
 Cassis
@@ -12903,7 +12990,6 @@ Mûre
 Pastèque
 Prune
 Pêche
-
 
 Nature-Fruits tropicaux
 Ananas
@@ -13067,7 +13153,6 @@ Tabac
 Or
 Acanthe
 
-
 Vocabulaire-Cœur de …
 Pierre
 Lion
@@ -13172,9 +13257,6 @@ Velours
 Cérémonie
 Oeuvre
 
-
-
-
 Vocabulaire-Feuille de …
 Chêne
 Laurier
@@ -13231,7 +13313,6 @@ Fou
 Sagesse
 Commandement
 Stentor
-
 
 Vocabulaire-Âme de …
 Poète
@@ -13315,7 +13396,6 @@ Calcul
 Classe
 Matières
 
-
 Vie quotidienne-Excel
 Cellule
 Classeur
@@ -13372,11 +13452,6 @@ Son
 Ventilateur bruyant
 Virus
 
-
-
-
-
-
 Vocabulaire-Champ de …
 Bataille
 Vision
@@ -13386,9 +13461,6 @@ Blé
 Maïs
 Lavande
 Gravité
-
-
-
 
 Vocabulaire-Mer de …
 Glace
@@ -13434,8 +13506,6 @@ Force
 Souffle
 Création
 
-
-
 Vocabulaire-Terre de …
 Feu
 Glace
@@ -13480,11 +13550,6 @@ Roi
 Loup
 Serment
 Tradition
-
-
-
-
-
 
 Nature-Félins
 Caracal
@@ -13532,8 +13597,6 @@ Tilleul
 Valériane
 Échinacée
 
-
-
 Nature-Insectes bâtisseurs
 Abeille
 Abeille charpentière
@@ -13553,8 +13616,6 @@ Osmie
 Poliste
 Termite
 Xylocope
-
-
 
 Nature-Insectes
 Abeille
@@ -13674,6 +13735,11 @@ Salsifis
 Scorsonère
 Taro
 Topinambour
+Cerfeuil
+Fenouil
+Gingembre
+Raiffort
+Wasabi
 
 Nature-Légumes-racines
 Betterave
@@ -13708,6 +13774,11 @@ Orque
 Otarie
 Phoque
 Rorqual
+Dugong
+Cachalot
+Baleine bleue
+Loutre marine
+Veau marin
 
 Nature-Minéraux colorés
 Agate
@@ -13986,8 +14057,6 @@ Sittelle
 Tourterelle
 Verdier
 
-
-
 Nature-Oiseaux des marais
 Aigrette
 Avocette
@@ -14041,6 +14110,13 @@ Mouette
 Pingouin
 Pétrel
 Sterne
+Fou
+Puffin
+Cormoran
+Océanite
+Labbe
+Frégate
+Fregata
 
 Nature-Oiseaux migrateurs
 Alouette
@@ -14227,8 +14303,6 @@ Sarracénie
 Triphyophyllum
 Utriculaire
 
-
-
 Nature-Plantes des zones arides
 Aloès
 Baobab
@@ -14246,21 +14320,6 @@ Saguaro
 Welwitschia
 Yucca
 
-Nature-Plantes grimpantes
-Akébie
-Bignone
-Bougainvillée
-Capucine grimpante
-Chèvrefeuille
-Clématite
-Glycine
-Jasmin
-Lierre
-Liseron
-Passiflore
-Pois de senteur
-Vigne vierge
-
 Nature-Poissons carnivores
 Barracuda
 Brochet
@@ -14277,24 +14336,6 @@ Thon
 Truite de mer
 Truite tigre
 Piranha
-
-Nature-Poissons d'eau douce
-Ablette
-Barbeau
-Brochet
-Carpe
-Gardon
-Goujon
-Lotte
-Ombre
-Perche
-Rotengle
-Sandre
-Saumon
-Silure
-Tanche
-Truite
-Vairon
 
 Nature-Poissons des récifs coralliens
 Baliste
@@ -14510,7 +14551,6 @@ Sorel
 Torma
 Song
 
-
 Noms et prénoms-Ecrivains prénommés Jean
 Anouilh
 Cocteau
@@ -14645,8 +14685,6 @@ Paul
 Sembat
 Proust
 Lefebvre
-
-
 
 Noms et prénoms-Marie célèbres
 Cardinal
@@ -14815,7 +14853,7 @@ Roumanoff
 Sinclair
 Sylvestre
 
-Noms et prénoms – Personnalités portant le prénom Bernard
+Noms et prénoms-Personnalités portant le prénom Bernard
 Arnault
 Blier
 Campan
@@ -14846,7 +14884,6 @@ Noël
 Pons
 Prince
 Véron
-
 
 Noms et prénoms-Personnalités portant le prénom Richard
 Anconina
@@ -14898,8 +14935,6 @@ Platon
 Ritts
 Sander
 Testino
-
-
 s
 
 Noms et prénoms-Personnalités portant le prénom Claire
@@ -15297,9 +15332,7 @@ Nelly
 Noémie
 Nicole
 Nina
-Nina
 Nolwenn
-Noémie
 
 Noms et prénoms-Prénoms féminins commençant par S
 Sabine
@@ -15565,14 +15598,10 @@ Joseph
 Jonathan
 Joël
 Joffrey
-Johan
 Jonas
-Jules
 Juvénal
 Jérémy
 Josselin
-Johan
-Jules
 
 Noms et prénoms-Prénoms masculins commençant par L
 Laurent
@@ -15584,14 +15613,6 @@ Léonard
 Loris
 Loic
 Louison
-
-Noms et prénoms-Prénoms masculins commençant par L
-Laurent
-Louis
-Luc
-Lucas
-Léo
-Léonard
 
 Noms et prénoms-Prénoms masculins commençant par M
 Malo
@@ -15632,8 +15653,6 @@ Sylvain
 Sylvestre
 Sébastien
 Séraphin
-
-
 
 Noms et prénoms-Prénoms masculins en AN
 Alban
@@ -15731,7 +15750,7 @@ Aline
 Angie
 Barbara Ann
 Belinda
-Cécile 
+Cécile
 Célimène
 Céline
 Désirée
@@ -15753,8 +15772,6 @@ Noëlle
 Peggy Sue
 Roxanne
 Veronika
-
- 
 
 Noms et prénoms-Robert célèbres
 Badinter
@@ -16145,8 +16162,6 @@ Wikipedia
 YouTube
 Écran tactile
 
-
-
 Science-Inventions du XXe siècle
 Antibiotiques
 Avion
@@ -16424,8 +16439,6 @@ Titane
 Zinc
 Étain
 
-
-
 Science-Organes du corps humain
 Appendice
 Cerveau
@@ -16442,9 +16455,9 @@ Rein
 Thyroïde
 Trachée
 Vessie
-
-
-
+Langue
+Oeil
+Oreille
 
 Science-Os du corps humain
 Clavicule
@@ -16713,26 +16726,15 @@ Réfraction
 Spectre
 Ultraviolet
 Éclipse
-
-Science-Phénomènes météorologiques
-Arc-en-ciel
-Brouillard
-Canicule
-Gel
-Givre
-Grêle
-Neige
-Nuage
-Orage
-Ouragan
-Pluie
-Rosée
-Soleil
-Tempête
-Tonnerre
-Vent
-Verglas
-Éclair
+Aurore
+Diffusion
+Iridescence
+Laser
+Luminescence
+Rayon X
+Réflexion
+Scintillation
+Stroboscope
 
 Science-Phénomènes optiques
 Diffraction
@@ -16744,6 +16746,12 @@ Polarisation
 Réflexion
 Réfraction
 Spectre
+Aberration
+Double réfraction
+Effet Doppler
+Irradiation
+Mirage
+Scintillation
 
 Science-Phénomènes volcaniques
 Bombes volcaniques
@@ -16780,6 +16788,15 @@ Surtension
 Éclair
 Électrolyse
 Étincelle
+Arc
+Champ
+Charge
+Circuit
+Courant
+Décharge
+Isolant
+Potentiel
+Tension
 
 Science-Planètes du système solaire
 Jupiter
@@ -16950,6 +16967,14 @@ Saphir
 Topaze
 Tourmaline
 Émeraude
+Amorphe
+Cubique
+Hexagonal
+Monoclinique
+Orthorhombique
+Rhomboédrique
+Tétragonal
+Triclinique
 
 Science-Types de forces
 Centripète
@@ -17023,6 +17048,15 @@ Grès
 Marbre
 Obsidienne
 Schiste
+Dolomie
+Ponce
+Silex
+Trachyte
+Magmatiques
+Volcaniques
+Plutoniques
+Métamorphiques
+Sédimentaires
 
 Science-Types de roches sédimentaires
 Anthracite
@@ -17053,6 +17087,9 @@ Neutralisation
 Oxydation
 Réduction
 Substitution
+Précipitation
+Combustion
+Polymérisation
 
 Science-Types de tissus végétaux
 Cambium
@@ -17175,13 +17212,10 @@ Uranium
 Science-Énergies renouvelables
 Biocarburant
 Biogaz
-Biogaz
-Biomasse
 Biomasse
 Cogénération
 Eolienne
 Géothermie
-Hydraulique
 Hydraulique
 Hydrogène
 Hydroélectricité
@@ -17191,7 +17225,6 @@ Nucléaire
 Photovoltaïque
 Pile à combustible
 Pompe à chaleur
-Solaire
 Solaire
 Solaire thermique
 Éolien
@@ -17453,7 +17486,6 @@ Blanc
 Boumsong
 Candela
 Coupet
-Coupet
 Desailly
 Djorkaeff
 Dugarry
@@ -17574,7 +17606,6 @@ Monopoly
 Othello
 Pandemic
 Risk
-Résonance
 Résonance
 Scrabble
 Small World
@@ -18161,8 +18192,6 @@ Ura nage
 Velours
 Yoko guruma
 
-
-
 Sports et jeux-Skieurs français célèbres
 Blanc
 Bozon
@@ -18654,7 +18683,6 @@ Transplantoir
 Sarcloir
 Pelle
 Tuyau d'arrosage
-Houe
 Brouette
 
 Vie quotidienne-Accessoires de mode
@@ -18733,24 +18761,14 @@ K-way
 Parapluie
 Poncho
 Surbottes
-
-Vie quotidienne-Accessoires de pluie
-Bottes en caoutchouc
 Bottes fourrées
 Cagoule
 Cape imperméable
 Chapeau de pluie
 Chasuble
-Ciré
 Combinaison étanche
-Coupe-vent
 Galoches
-Imperméable
-K-way
 Mackintosh
-Parapluie
-Poncho
-Surbottes
 Trench-coat
 Veste imperméable
 
@@ -19081,7 +19099,7 @@ Element
 Session
 ICQ
 
-Vie quotidienne–Applications de messagerie email
+Vie quotidienne-Applications de messagerie email
 Outlook
 Gmail
 Proton
@@ -19102,8 +19120,6 @@ Mail.ru
 Hey Email
 Fastmail
 TypeApp
-
-
 
 Vie quotidienne-Applications mobiles
 Gmail
@@ -19344,7 +19360,7 @@ Pâte de fruit
 Roudoudou
 Sucette
 
-Vie quotidienne‑Marques de bonbons et confiseries
+Vie quotidienne-Marques de bonbons et confiseries
 Haribo
 Carambar
 Krema
@@ -19365,8 +19381,6 @@ Werther’s Original
 Toffifee
 Cadbury
 Mars
-
-
 
 Vie quotidienne-Champignons comestibles
 Agaric
@@ -19609,8 +19623,6 @@ Tabasco
 Tahini
 Wasabi
 
-
-
 Vie quotidienne-Cuisiniers célèbres
 Alléno
 Bernard
@@ -19678,7 +19690,7 @@ Sapin
 Traîneau
 Étoile
 
-Vie quotidienne‑Épices
+Vie quotidienne-Épices
 Cannelle
 Cardamome
 Clou de girofle
@@ -19827,23 +19839,6 @@ Poire
 Pomme
 Potiron
 Raisin
-
-Vie quotidienne-Fruits de mer
-Bigorneau
-Bulot
-Calamar
-Coquille Saint-Jacques
-Crabe
-Crevette
-Hareng
-Homard
-Huître
-Langouste
-Langoustine
-Moule
-Palourde
-Poulpe
-Pétoncle
 
 Vie quotidienne-Fruits de mer
 Bigorneau
@@ -21050,6 +21045,13 @@ Nina Ricci
 Paco Rabanne
 Thierry Mugler
 Yves Saint-Laurent
+Yves Saint Laurent
+Calvin Klein
+Hugo Boss
+Armani
+Versace
+Dolce & Gabbana
+Tom Ford
 
 Vie quotidienne-Marques de voitures de luxe
 Aston Martin
@@ -21136,6 +21138,11 @@ Terre cuite
 Tuile
 Verre
 Zinc
+Ardoise
+Enduit
+Grès
+Liège
+Lino
 
 Vie quotidienne-Matériel d'apiculture
 Brosse à abeilles
@@ -21309,8 +21316,6 @@ Touran
 Up!
 Vento
 
-
-
 Vie quotidienne-Monnaies d'Amérique du Sud
 Boliviano
 Bolívar souverain
@@ -21453,7 +21458,6 @@ Banquier
 Barbier
 Barman
 Bibliothécaire
-Bibliothécaire
 Bijoutier-joaillier
 Botaniste
 Boucher
@@ -21530,7 +21534,6 @@ Fiscaliste
 Flûtiste
 Fontainier
 
-
 Vie quotidienne-Métiers commençant par G
 Garagiste
 Garde-forestier
@@ -21539,7 +21542,6 @@ Gestionnaire de patrimoine
 Graphiste
 Greffier
 Guide touristique
-Gynécologue
 Gynécologue
 Géologue
 Géomètre
@@ -21660,7 +21662,6 @@ Soudeur
 Sténographe
 Steward
 Styliste
-
 
 Vie quotidienne-Métiers commençant par T
 Tatoueur
@@ -21910,22 +21911,12 @@ Presse-ail
 Râpe
 Spatule
 Écumoire
-
-Vie quotidienne-Objets de la cuisine
 Assiette
 Bol
-Casserole
-Couteau
 Cuillère
 Fourchette
-Louche
-Ouvre-boîte
-Passoire
-Planche à découper
 Plat
-Poêle
 Saladier
-Spatule
 Tasse
 Tire-bouchon
 Torchon
@@ -22080,8 +22071,6 @@ Tonneau
 Violon
 Échelle
 
-
-
 Vie quotidienne-Objets en métal
 Canette
 Casserole
@@ -22130,9 +22119,7 @@ Pince à linge
 Poubelle
 Verre mesureur
 Rouleau pâtisserie plastique
-Seau
 Spatule
-
 
 Vie quotidienne-Objets en verre
 Aquarium
@@ -22145,6 +22132,24 @@ Pot
 Vase
 Verre
 Vitre
+Amphore
+Bonbonnière
+Bocal
+Cloche de jardin
+Compotier
+Coupelle
+Dame-jeanne
+Décanteur
+Flacon
+Huillier-vinaigrier
+Isba
+Jardinière
+Lèchefrite
+Photophore
+Presse-papier
+Pyromètre
+Soliflore
+Verre à pied
 
 Vie quotidienne-Objets perdus fréquemment
 Boucle d'oreille
@@ -22570,9 +22575,6 @@ Salade
 Vaisselle en carton
 Oeufs durs
 
-
-
-
 Vie quotidienne-Pièces de la maison
 Buanderie
 Bureau
@@ -22704,8 +22706,6 @@ Ski
 Sous-vêtements techniques
 Thermos
 Tour de cou
-
-
 
 Vie quotidienne-Produits d'entretien
 Adoucissant
@@ -23038,7 +23038,6 @@ Chowder
 Tom Yum
 Miso
 
-
 Vie quotidienne-Techniques de conservation alimentaire
 Acidification
 Atmosphère contrôlée
@@ -23058,7 +23057,6 @@ Macération alcoolique
 Marinade
 Micro-encapsulation
 Mise sous vide
-Pasteurisation
 Pasteurisation
 Réfrigération
 Salaison
@@ -23151,50 +23149,47 @@ Réflexologie
 Sophrologie
 
 Vie quotidienne-Tissus et matières textiles
-Acétate  
-Bambou  
-Brocart  
-Cachemire  
-Chanvre  
-Coton  
-Crêpe  
-Denim  
-Élasthanne  
-Fibre de coco  
-Flanelle  
-Jute  
-Laine  
-Lin  
-Lycra  
-Modal  
-Mohair  
-Mousseline  
-Neoprène  
-Nylon  
-Organza  
-Pashmina  
-Polyester  
+Acétate
+Bambou
+Brocart
+Cachemire
+Chanvre
+Coton
+Crêpe
+Denim
+Élasthanne
+Fibre de coco
+Flanelle
+Jute
+Laine
+Lin
+Lycra
+Modal
+Mohair
+Mousseline
+Neoprène
+Nylon
+Organza
+Pashmina
+Polyester
 PVC
-Ramie  
-Rayonne  
-Résille  
-Satin  
-Seersucker  
-Soie  
-Spandex  
-Suédine  
-Taffetas  
-Tergal  
-Toile  
-Tricot  
-Tulle  
-Tweed  
+Ramie
+Rayonne
+Résille
+Satin
+Seersucker
+Soie
+Spandex
+Suédine
+Taffetas
+Tergal
+Toile
+Tricot
+Tulle
+Tweed
 Velours
-Vinyle 
+Vinyle
 Viscose
-
-
-
 
 Vie quotidienne-Troubles du sommeil
 Apnée du sommeil
@@ -23355,6 +23350,16 @@ Râpe
 Spatule
 Verre mesureur
 Épluche-légumes
+Autocuiseur
+Chinois
+Cocotte
+Cuillère
+Ecumoire
+Faitout
+Mandoline
+Mortier
+Rouleau
+Tamis
 
 Vie quotidienne-Ustensiles de pâtisserie
 Balance
@@ -23509,9 +23514,7 @@ Fauteuil
 Crachoir
 Lampe
 Salle d'attente
-Implant
 Onlay
-Bridge
 
 Vie quotidienne-Voyage en avion
 Atterrissage
@@ -23651,26 +23654,12 @@ Parka
 Pull
 Sous-vêtements chauds
 Écharpe
-
-Vie quotidienne-Vêtements d'hiver
-Anorak
-Blouson
-Bonnet
 Cache-nez
-Cagoule
 Cardigan
 Col roulé
-Doudoune
-Gants
-Gilet
-Manteau
-Moufles
-Parka
 Polaire
-Pull
 Sweat-shirt
 Veste
-Écharpe
 
 Vie quotidienne-Vêtements d'été
 Bermuda
@@ -23953,8 +23942,6 @@ Père
 Soeur
 Tante
 
-
-
 Vocabulaire-Mots avec ZZ
 Blizzard
 Buzz
@@ -23966,11 +23953,6 @@ Mezzanine
 Pizza
 Puzzle
 Razzia
-
-
-
-
-
 
 Vocabulaire-Mots commençant par CHA
 Chaleur
@@ -24036,9 +24018,6 @@ Monde
 Punk
 Sécurité
 Terrorisme
-
-
-
 
 Vocabulaire-Mots commençant par W
 Wagon
@@ -24578,24 +24557,10 @@ Ruelle
 Violoncelle
 Échelle
 Étincelle
-
-Vocabulaire-Mots finissant par ELLE
 Abeille
-Bagatelle
 Chandelle
-Dentelle
-Ficelle
-Gazelle
-Hirondelle
-Jumelle
-Nacelle
-Ombrelle
-Parcelle
-Querelle
-Ruelle
 Selle
 Tonnelle
-Échelle
 
 Vocabulaire-Mots finissant par GOT
 Argot
@@ -24893,8 +24858,6 @@ Sveltesse
 Tristesse
 Vicomtesse
 Vitesse
-
-
 
 Vocabulaire-Mots finissant par TINE
 Bottine
@@ -25383,7 +25346,7 @@ Aubergine
 Byzantin
 Clair
 Cyclamen
-Evêque 
+Evêque
 Foncé
 Glycine
 Indigo
@@ -25775,7 +25738,6 @@ Sion
 Verdun
 Vosges
 
-
 Géographie et voyage-Pays africains bordant l'Atlantique
 Maroc
 Mauritanie
@@ -25975,7 +25937,6 @@ Sceaux
 Venissieux
 Châteauroux
 
-
 Géographie et voyage-Pays bordant la mer Méditerranée
 Albanie
 Algérie
@@ -25998,7 +25959,6 @@ Slovénie
 Syrie
 Tunisie
 Turquie
-
 
 Géographie et voyage-Pays bordant la mer Caspienne
 Azerbaïdjan
@@ -26103,7 +26063,6 @@ EADS
 CGG
 LCL
 
-
 Géographie et voyage-Pays bordant la Mer des Caraïbes
 Bahamas
 Barbade
@@ -26144,7 +26103,6 @@ Nigéria
 Sénégal
 Sierra Leone
 Togo
-
 
 Géographie et voyage-Pays dont le drapeau contient du rouge et du vert
 Afrique du Sud
@@ -26510,7 +26468,6 @@ Dhole
 Loup-garou
 Renard arctique
 Dingo
-Loup
 Chien de prairie
 Suricates
 Loups-marins
@@ -26614,7 +26571,18 @@ Montserrat
 Vulcano
 Madère
 Lipari
-
+Ambrym
+Etna
+Fogo
+Hekla
+Ischia
+Krakatoa
+La Palma
+Nisyros
+Piton
+Reunion
+Sakurajima
+Tenerife
 
 Sports et jeux-Jeux de stratégie anciens
 Échecs
@@ -26808,7 +26776,6 @@ Saguaro
 Haleakalā
 Denali
 
-
 Géographie et voyage-Ile de Polynésie française
 Moorea
 Bora Bora
@@ -26973,7 +26940,6 @@ Anolis
 Agame
 Basilic
 
-
 Nature-Animaux à longue queue
 Lémurien
 Écureuil
@@ -27117,8 +27083,6 @@ Crabier chevelu
 Héron garde-boeufs
 Blongios nain
 Onore zigzag
-
-
 
 Nature-Animaux qui creusent des galeries
 Taupe
@@ -27287,8 +27251,6 @@ Pangolin
 Tatou
 Tapir
 Fourmilier
-
-
 
 Nature-Animaux qui tissent
 Araignée
@@ -27507,8 +27469,6 @@ Torpille
 Narcine
 Hypnos
 
-
-
 Nature-Animaux qui utilisent des leurres
 Baudroie
 Tortue alligator
@@ -27644,14 +27604,6 @@ Unio
 Anodonte
 Margaritifera
 
-
-
-
-
-
-
-
-
 Nature-Animaux qui font de la musique en groupe
 Cigale
 Grillon
@@ -27709,8 +27661,6 @@ Tulipe
 Violette
 Zinnia
 Oeillet
-
-
 
 Nature-Plantes qui sentent bon
 Lavande
@@ -27778,6 +27728,11 @@ Glycine
 Houblon
 Bignone
 Passiflore
+Pois de senteur
+Rosier grimpant
+Vigne vierge
+Volubilis
+Wisteria
 
 Nature-Fruits et légumes orange
 Carotte
@@ -27864,6 +27819,13 @@ Abricot
 Coing
 Pamplemousse
 Kumquat
+Kaki
+Mangue
+Mirabelle
+Nèfle
+Poire jaune
+Prune jaune
+Yuzu
 
 Nature-Plantes à épines
 Rose
@@ -27974,8 +27936,6 @@ Radis noir
 Céleri-rave
 Patate douce
 
-
-
 Nature-Plantes qui poussent dans l'eau
 Nénuphar
 Lotus
@@ -28012,8 +27972,6 @@ Micocoulier
 Sophora
 Paulownia
 
-
-
 Nature-Fruits qui poussent en grappe
 Raisin
 Groseille
@@ -28037,8 +27995,6 @@ Pélargonium
 Lierre terrestre
 Monnaie du pape
 Nombril de Vénus
-
-
 
 Nature-Arbres à écorce lisse
 Hêtre
@@ -28205,7 +28161,6 @@ Coing
 Noix
 Châtaigne
 
-
 Nature-Légumes qu'on cultive sous serre
 Tomate
 Concombre
@@ -28254,7 +28209,6 @@ Potiron
 Panais
 Céleri-rave
 
-
 Nature-Arbres qui ont des épines
 Aubépine
 Prunellier
@@ -28296,9 +28250,6 @@ Laitue
 Mâche
 Roquette
 
-
-
-
 Nature-Plantes qui ont des épines
 Rose
 Cactus
@@ -28335,8 +28286,6 @@ Freesia
 Iris
 Muguet
 
-
-
 Nature-Légumes qu'on fait griller
 Courgette
 Aubergine
@@ -28361,8 +28310,6 @@ Hélianthème
 Centaurée
 Cineraire
 
-
-
 EXPERT-Fleurs qu'on sèche
 Lavande
 Immortelle
@@ -28373,9 +28320,6 @@ Achillée
 Delphinium
 Hydrangea
 Eucalyptus
-
-
-
 
 Nature-Légumes qu'on met en conserve
 Haricot vert
@@ -28434,7 +28378,14 @@ Rudbeckia
 Phlox
 Lupin
 Ancolie
-
+Coquelicot
+Jasmin
+Lavande
+Marguerite
+Muguet
+Oeillet
+Soleil
+Violette
 
 Nature-Fruits qu'on mange en tarte
 Pomme
@@ -28607,8 +28558,6 @@ Morizet
 Mayereau
 Alonso
 
-
-
 Noms et prénoms-Personnalités portant le prénom Fabrice
 Lucchini
 Bellion
@@ -28620,7 +28569,6 @@ Neaud
 Balanche
 Fiorèse
 Hyber
-Santoro
 
 Noms et prénoms-Personnalités portant le prénom Sandrine
 Bonnaire
@@ -28701,6 +28649,13 @@ Grosjean
 Bourdais
 Flute
 Martel
+Tellier
+Frey
+Roch
+Squillaci
+Thoen
+Lecornu
+Vauban
 
 Noms et prénoms-Personnalités portant le prénom Caroline
 Vigneaux
@@ -28741,7 +28696,6 @@ Léonie
 Lisa
 Lise
 Lina
-Lucie
 Lydia
 Lydie
 
@@ -28790,7 +28744,6 @@ Elena
 Eulalie
 Erine
 Eglantine
-Edwige
 Erika
 
 Noms et prénoms-Prénoms masculins de 5 lettres
@@ -28807,7 +28760,6 @@ Robin
 Colin
 Félix
 Dylan
-
 
 Géographie et voyage-Compagnies aériennes
 Air France
@@ -28957,8 +28909,6 @@ Audemars Piguet
 Vacheron Constantin
 IWC
 
-
-
 Vie quotidienne-Marques de soda
 Coca-Cola
 Pepsi
@@ -29018,20 +28968,6 @@ Madeleine
 Macaron
 Amaretti
 
-Vie quotidienne-Marques de parfum
-Chanel
-Dior
-Guerlain
-Yves Saint Laurent
-Calvin Klein
-Hugo Boss
-Armani
-Versace
-Dolce & Gabbana
-Tom Ford
-Nina Ricci
-Jean-Paul Gaultier
-
 Vie quotidienne-Types de pizzas
 Margherita
 Regina
@@ -29052,8 +28988,6 @@ Carbonara
 Mexicaine
 Sicilienne
 Salami
-
-
 
 Vie quotidienne-Marques de thé
 Ahmad Tea
@@ -29120,8 +29054,6 @@ Taillefine
 Fjord
 Perle de Lait
 
-
-
 Vie quotidienne-Types de bonbons
 Caramels
 Dragées
@@ -29184,8 +29116,6 @@ René Furterer
 Uriage
 Vichy
 Yves Rocher
-
-
 
 Vie quotidienne-Types de riz
 Basmati
@@ -29589,8 +29519,6 @@ Deux-Sèvres
 Vienne
 Haute-Vienne
 
-
-
 Géographie et voyage-Départements de la région Provence-Alpes-Côte d'Azur
 Alpes-de-Haute-Provence
 Hautes-Alpes
@@ -29626,6 +29554,21 @@ Baccarat
 Craps
 Machine à sous
 Red dog
+Baccara
+Keno
+Bingo
+Vidéo‑poker
+Sic Bo
+Pai Gow
+Hold’em Texas
+Stud des Caraïbes
+Guerre au casino
+Roue de la fortune
+Mini‑roulette
+Pontoon
+Chien rouge
+Poker à trois cartes
+Let It Ride
 
 Sports et jeux-Rafael Nadal
 Majorque
@@ -29643,7 +29586,6 @@ Manacor
 Taureau
 Taureau de Manacor
 Gaucher
-
 
 Sports et jeux-Roger Federer
 Suisse
@@ -29691,7 +29633,6 @@ Oberkampf
 Nation
 Trocadéro
 
-
 Géographie et voyage-Stations de métro où se croisent plus de 3 lignes
 Châtelet
 République
@@ -29727,7 +29668,6 @@ Colline de Passy
 Butte du Chapeau Rouge
 Montparnasse
 Butte de Montceau
-
 
 Géographie et voyage-Parcs et jardins parisiens
 Luxembourg
@@ -29781,23 +29721,6 @@ Biche
 Fouine
 Chouette
 Raton laveur
-
-Vie quotidienne-Objets de la cuisine
-Casserole
-Poêle
-Couteau
-Fourchette
-Cuillère
-Assiette
-Verre
-Bol
-Passoire
-Ouvre-boîte
-Planche à découper
-Spatule
-Louche
-Saladier
-Tire-bouchon
 
 Vie quotidienne-Meubles de la maison
 Armoire
@@ -30039,7 +29962,6 @@ Philippe
 Sébastien
 Stéphane
 Thierry
-
 
 Noms et prénoms-Prénoms masculins les plus courants de la génération 1980
 Antoine
@@ -30367,8 +30289,6 @@ Art nouveau
 Pointillisme
 Fauvisme
 
-
-
 Culture-Genres de théâtre classique
 Tragédie
 Comédie
@@ -30515,8 +30435,6 @@ Tanbur
 Kanoun
 Psalterion
 
-
-
 Vie quotidienne-Hôtels de luxe en France
 Ritz
 Crillon
@@ -30534,7 +30452,6 @@ Shangri-La
 Mandarin Oriental
 Royal Monceau
 La Réserve
-Cheval Blanc
 Cap-Eden-Roc
 Prés d’Eugénie
 Sources de Caudalie
@@ -30656,11 +30573,9 @@ Thermes
 Puszta
 Tokaj
 Sarkozy
-Magyar
 Puskas
 Elo
 Rubik
-
 
 Géographie et voyage-La Colombie
 Bogotá
@@ -30717,7 +30632,7 @@ Arturo Vidal
 Cueca
 Condor
 
-Culture‑Personnalités chiliennes
+Culture-Personnalités chiliennes
 Neruda
 Pinochet
 Allende
@@ -30739,7 +30654,7 @@ Aravena
 Zamorano
 Salas
 
-Culture‑Personnalités argentines
+Culture-Personnalités argentines
 Borges
 Cortázar
 Guevara
@@ -30788,34 +30703,11 @@ Edmund Hillary
 All Blacks
 Jonah Lomu
 Rugby
-
-Géographie et voyage-L'Argentine
-Buenos Aires
-Peso
-Milei
-Asado
-Empanada
-Quino
-Andes
-Patagonie
-Rosario
-Córdoba
-Mendoza
-Malbec
-Fernet
-Gardel
-Astor Piazzolla
-Borges
-Espagnol
-Iguazú
-Ushuaïa
-Pampa
-Perón
-Evita
-Messi
-Maradona
-Fangio
-Tango
+Fiordland
+Geiser
+Opossum
+Ruapehu
+Tasman
 
 Géographie et voyage-États des USA de plus de 200.000 km2
 Alaska
@@ -30835,43 +30727,37 @@ Idaho
 Kansas
 Nebraska
 
-
 Culture-Marques de vêtements et couturiers italiens
-Armani  
-Valentino  
-Versace  
-Prada  
-Dolce  
-Gabbana  
-Ferretti  
-Moschino  
-Ferré  
-Cavalli  
-Scervino  
-Marras  
-Michele  
-Piccioli  
-Tisci  
-Vincenzo  
-Gucci  
+Armani
+Valentino
+Versace
 Prada
+Dolce
+Gabbana
+Ferretti
+Moschino
+Ferré
+Cavalli
+Scervino
+Marras
+Michele
+Piccioli
+Tisci
+Vincenzo
+Gucci
 Smalto
-Dolce & Gabbana  
-Valentino  
-Versace  
-Fendi  
-Bottega Veneta  
-Moschino  
-Max Mara  
-Etro  
-Ferragamo  
-Tod’s  
-Brunello Cucinelli  
-Loro Piana  
-Kiton  
-Attolini  
+Dolce & Gabbana
+Fendi
+Bottega Veneta
+Max Mara
+Etro
+Ferragamo
+Tod’s
+Brunello Cucinelli
+Loro Piana
+Kiton
+Attolini
 Premiata
-
 
 Géographie et voyage-Capitales Africaines (A à L)
 Accra
@@ -30962,7 +30848,8 @@ Vidin
 Roussé
 Giurgiu
 Galați
-
+Passau
+Galati
 
 Géographie et voyage-Capitales d’Asie en bord de mer
 Tokyo
@@ -30984,7 +30871,6 @@ Beyrouth
 Amman
 Jérusalem
 Sanaa
-
 
 Géographie et voyage-Capitales d’Amérique du Sud en bord de mer
 Lima
@@ -31017,6 +30903,13 @@ Majorque
 Ibiza
 Lesbos
 Rhodes
+Capri
+Crête
+Elbe
+Minorque
+Mykonos
+Naxos
+Thasos
 
 Géographie et voyage-Pays dont la capitale n'est pas la plus grande ville
 Afrique du Sud
@@ -31033,7 +30926,7 @@ Pakistan
 Suisse
 Turquie
 
-EXPERT–Concepts clés de la psychologie
+EXPERT-Concepts clés de la psychologie
 Affect
 Ancrage
 Anxiété
@@ -31129,7 +31022,6 @@ La Rochelle
 La Seyne-sur-Mer
 La Teste-de-Buch
 
-
 Géographie et voyage-Villes dont le nom commence par l'article « Le »
 Le Bouscat
 Le Cannet
@@ -31172,17 +31064,6 @@ Les Ulis
 Les Vans
 Les Vigneaux
 Les Villettes
-
-Science-Matériaux conducteurs
-Aluminium
-Argent
-Cuivre
-Fer
-Graphène
-Or
-Platine
-Silicium
-Zinc
 
 Nature-Fruits exotiques
 Açai
@@ -31229,9 +31110,6 @@ Salak
 Sapotille
 Tamarillo
 Tamarin
-
-
-
 
 Science-Phénomènes chimiques
 Catalyse
@@ -31282,6 +31160,14 @@ Sublimation
 Température
 Thermique
 Vaporisation
+Cryogénie
+Ébullition
+Givrage
+Incandescence
+Inertie
+Isothermie
+Pyrolyse
+Refroidir
 
 Nature-Oiseaux tropicaux
 Ara
@@ -31297,18 +31183,6 @@ Perroquet
 Quetzal
 Trogon
 Toucan
-
-
-
-Science-Types de cristaux
-Amorphe
-Cubique
-Hexagonal
-Monoclinique
-Orthorhombique
-Rhomboédrique
-Tétragonal
-Triclinique
 
 Culture-Actrices allemandes (noms de famille)
 Berben
@@ -31348,20 +31222,6 @@ Quillay
 Sangre de drago
 Teca
 
-Science-Phénomènes optiques
-Aberration
-Diffraction
-Dispersion
-Double réfraction
-Effet Doppler
-Interférence
-Irradiation
-Mirage
-Polarisation
-Réflexion
-Réfraction
-Scintillation
-
 Culture-Personnages de la mythologie africaine
 Anansi
 Eshu
@@ -31378,7 +31238,6 @@ Olorun
 Orunmila
 Shango
 Yemoja
-
 
 Nature-Fleurs comestibles
 Bourrache
@@ -31450,7 +31309,6 @@ Svarog
 Veles
 Zorya
 
-
 Nature-Oiseaux de proie
 Aigle
 Autour
@@ -31511,20 +31369,12 @@ Olive
 Pêche
 Prune
 Reine-claude
-
-Science-Phénomènes électriques
-Arc
-Champ
-Charge
-Circuit
-Conductivité
-Courant
-Décharge
-Induction
-Isolant
-Potentiel
-Résistance
-Tension
+Jujube
+Litchi
+Longane
+Nashi
+Quetsche
+Ramboutan
 
 EXPERT-Personnages de la mythologie inuit
 Aningan
@@ -31571,215 +31421,207 @@ Shatner
 Short
 Sutherland
 
-Culture-Genres de danse contemporaine  
-Butô  
-Contact  
-Flying low  
-Gaga  
-Hip-hop  
-Jazz  
-Krump  
-Modern  
-Popping  
-Release  
-Street  
-Swing  
+Culture-Genres de danse contemporaine
+Butô
+Contact
+Flying low
+Gaga
+Hip-hop
+Jazz
+Krump
+Modern
+Popping
+Release
+Street
+Swing
 Waacking
 
-Science-Formes d’énergie  
-Chimique  
-Cinétique  
-Élastique  
-Électrique  
-Hydraulique  
-Lumineuse  
-Magnétique  
-Mécanique  
-Nucléaire  
-Potentielle  
-Solaire  
-Sonore  
+Science-Formes d’énergie
+Chimique
+Cinétique
+Élastique
+Électrique
+Hydraulique
+Lumineuse
+Magnétique
+Mécanique
+Nucléaire
+Potentielle
+Solaire
+Sonore
 Thermique
 
-Nature-Plantes des déserts  
-Acacia  
-Agave  
-Aloe  
-Baobab  
-Cactus  
-Creosote  
-Euphorbe  
-Jojoba  
-Mesquite  
-Nolina  
-Ocotillo  
-Palmier  
-Sauge  
+Nature-Plantes des déserts
+Acacia
+Agave
+Aloe
+Baobab
+Cactus
+Creosote
+Euphorbe
+Jojoba
+Mesquite
+Nolina
+Ocotillo
+Palmier
+Sauge
 Yucca
 
-Nature-Routes migratoires animales  
-Atlantique Est  
-Atlantique Ouest  
-Australasienne  
-Caspienne  
-Centrale asiatique  
-Congo-Nil  
-Est asiatique  
-Indo-pacifique  
-Méditerranéenne  
-Mississippi  
-Pacifique Est  
-Pacifique Ouest  
-Sahara-Sahel  
-Transhimalayenne  
+Nature-Routes migratoires animales
+Atlantique Est
+Atlantique Ouest
+Australasienne
+Caspienne
+Centrale asiatique
+Congo-Nil
+Est asiatique
+Indo-pacifique
+Méditerranéenne
+Mississippi
+Pacifique Est
+Pacifique Ouest
+Sahara-Sahel
+Transhimalayenne
 
-
-
-
-
-Nature-Animaux à sang froid  
-Caméléon  
-Cobra  
-Crocodile  
-Grenouille  
-Iguane  
-Lézard  
-Poisson  
-Python  
-Salamandre  
-Serpent  
-Tortue  
+Nature-Animaux à sang froid
+Caméléon
+Cobra
+Crocodile
+Grenouille
+Iguane
+Lézard
+Poisson
+Python
+Salamandre
+Serpent
+Tortue
 Triton
 
-
-
-Science-Formes géométriques en 3D  
-Cône  
-Cube  
-Cylindre  
-Dodécaèdre  
-Icosaèdre  
-Octaèdre  
-Parallélépipède  
-Pavé  
-Prisme  
-Pyramide  
-Sphère  
-Tétraèdre  
+Science-Formes géométriques en 3D
+Cône
+Cube
+Cylindre
+Dodécaèdre
+Icosaèdre
+Octaèdre
+Parallélépipède
+Pavé
+Prisme
+Pyramide
+Sphère
+Tétraèdre
 Tore
 
-Culture-Instruments de musique médiévaux  
-Cornemuse  
-Cymbale  
-Flûte  
-Harpe  
-Luth  
-Monocorde  
-Orgue  
-Psalterion  
-Rebec  
-Trompette  
+Culture-Instruments de musique médiévaux
+Cornemuse
+Cymbale
+Flûte
+Harpe
+Luth
+Monocorde
+Orgue
+Psalterion
+Rebec
+Trompette
 Vielle
 
-Nature-Animaux vivant dans les grottes  
-Chauve-souris  
-Collembole  
-Crabe  
-Grenouille  
-Insecte cavernicole  
-Poisson aveugle  
-Rat  
-Salamandre  
-Scorpion  
-Serpent  
+Nature-Animaux vivant dans les grottes
+Chauve-souris
+Collembole
+Crabe
+Grenouille
+Insecte cavernicole
+Poisson aveugle
+Rat
+Salamandre
+Scorpion
+Serpent
 Triton
 
+Culture-Objets de cérémonie religieuse
+Encensoir
+Hostie
+Livre sacré
+Menorah
+Mitre
+Patène
+Stèle
+Tabernacle
+Tapis de prière
+Thuriféraire
+Tiare
 
-
-Culture-Objets de cérémonie religieuse  
-Encensoir  
-Hostie  
-Livre sacré  
-Menorah  
-Mitre  
-Patène  
-Stèle  
-Tabernacle  
-Tapis de prière  
-Thuriféraire  
-Tiare  
-
-Nature-Animaux aux couleurs vives  
-Ara  
-Calao  
-Caméléon  
-Colibri  
-Dendrobate  
-Flamant  
-Guêpe  
-Iguane  
-Mandrill  
-Paon  
-Perroquet  
-Poisson-clown  
-Rainette  
-Tamarin  
+Nature-Animaux aux couleurs vives
+Ara
+Calao
+Caméléon
+Colibri
+Dendrobate
+Flamant
+Guêpe
+Iguane
+Mandrill
+Paon
+Perroquet
+Poisson-clown
+Rainette
+Tamarin
 Toucan
 
-Nature-Plantes des zones humides  
-Acore  
-Carex  
-Cattail  
-Joncs  
-Lentille d’eau  
-Nénuphar  
-Papyrus  
-Roseau  
-Salicaire  
-Sauge  
-Scirpe  
+Nature-Plantes des zones humides
+Acore
+Carex
+Cattail
+Joncs
+Lentille d’eau
+Nénuphar
+Papyrus
+Roseau
+Salicaire
+Sauge
+Scirpe
 Typha
 
-Culture-Objets d'ateliers d’artiste  
-Chevalet  
-Chiffon  
-Crayon  
-Estompe  
-Gomme  
-Palette  
-Papier  
-Pastel  
-Pinceau  
-Pigment  
-Spatule  
-Toile  
+Culture-Objets d'ateliers d’artiste
+Chevalet
+Chiffon
+Crayon
+Estompe
+Gomme
+Palette
+Papier
+Pastel
+Pinceau
+Pigment
+Spatule
+Toile
 Trousse
 
-Nature-Animaux vivant dans les arbres  
-Caméléon  
-Colibri  
-Koala  
-Lémurien  
-Oiseau  
-Orang-outan  
-Paresseux  
-Perroquet  
-Pic  
-Singe  
+Nature-Animaux vivant dans les arbres
+Caméléon
+Colibri
+Koala
+Lémurien
+Oiseau
+Orang-outan
+Paresseux
+Perroquet
+Pic
+Singe
 Tamia
 
-Nature-Plantes aquatiques  
-Algue  
-Cresson  
-Élodée  
-Jacinthe d’eau  
-Joncs  
-Lentille d’eau  
-Lotus  
-Nénuphar  
-Papyrus  
-Salvinie  
-Typha  
+Nature-Plantes aquatiques
+Algue
+Cresson
+Élodée
+Jacinthe d’eau
+Joncs
+Lentille d’eau
+Lotus
+Nénuphar
+Papyrus
+Salvinie
+Typha
 Utricule
 
 Culture-Écrivains dont le nom commence par R
@@ -31827,8 +31669,6 @@ Noël
 Nothomb
 Nourissier
 
-
-
 Culture-Écrivains dont le nom commence par S
 Sacher-Masoch
 Sagan
@@ -31854,7 +31694,6 @@ Sōseki
 Staël
 Stendhal
 Steinbeck
-Stendhal
 Sterne
 Stevenson
 Stoker
@@ -31908,7 +31747,6 @@ Bradbury
 Brontë
 Bukowski
 Burroughs
-
 
 Culture-Écrivains dont le nom commence par C
 Cadou
@@ -32029,7 +31867,6 @@ Hammett
 Highsmith
 Hearn
 Handke
-
 
 EXPERT-Écrivains dont le nom commence par K
 Kafka
@@ -32314,8 +32151,6 @@ Vielle
 Violon
 Violoncelle
 
-
-
 Science-Maladies virales
 Chikungunya
 Dengue
@@ -32331,8 +32166,6 @@ Rougeole
 Sida
 Varicelle
 Zona
-
-
 
 EXPERT-Villes antiques
 Alexandrie
@@ -32364,8 +32197,6 @@ Nichols
 Wilder
 Wyler
 
-
-
 Culture-Compositeurs de valses
 Chopin
 Dvořák
@@ -32381,12 +32212,6 @@ Suppé
 Tchaïkovski
 Waldteufel
 Weber
-
-
-
-
-
-
 
 Histoire et politique-Papes (prénoms)
 Alexandre
@@ -32443,13 +32268,6 @@ Poisson-hache
 Pyrosome
 Requin-lanterne
 Ver luisant
-
-
-
-
-
-
-
 
 Nature-Plantes d'intérieur
 Aglaonema
@@ -32679,8 +32497,14 @@ Silva
 Steinhauer
 Vidocq
 Volkoff
-
-
+Ambler
+Boyd
+Buchan
+Guillou
+Higgins
+Ignatius
+Macintyre
+Vince Flynn
 
 Culture-Chanteurs d'opéra
 Bartoli
@@ -32710,8 +32534,6 @@ Petipa
 Pina Bausch
 Preljocaj
 
-
-
 Culture-Groupes de musique électronique
 Daft Punk
 Depeche Mode
@@ -32723,8 +32545,6 @@ Portishead
 Prodigy
 Tangerine Dream
 Underworld
-
-
 
 Culture-Illustrateurs jeunesse
 Blake
@@ -32980,11 +32800,6 @@ Alysson
 Silène acaule
 Ramondie
 
-
-
-
-
-
 Géographie et voyage-Villes d'Amérique latine
 Bogota
 Buenos Aires
@@ -33034,8 +32849,6 @@ Ney
 Pétain
 Soult
 
-
-
 Histoire et politique-Résistants français
 Aubrac
 Brossolette
@@ -33045,8 +32858,6 @@ Delestraint
 Frenay
 Moulin
 Villon
-
-
 
 Nature-Animaux d'Amérique du Sud
 Alpaga
@@ -33097,6 +32908,16 @@ Sapin
 Sassafras
 Séquoia
 Tulipier
+Chêne rouge
+Érable à sucre
+Pin de Weymouth
+Douglas
+Peuplier faux-tremble
+Bouleau à papier
+Cyprès chauve
+Liquidambar
+Caryer
+Platane occidental
 
 Nature-Champignons comestibles
 Bolet
@@ -33115,10 +32936,6 @@ Pleurote
 Rosé
 Trompette
 Truffe
-
-
-
-
 
 Nature-Félins sauvages
 Caracal
@@ -33147,44 +32964,6 @@ Martin-pêcheur
 Poule d'eau
 Sarcelle
 
-Nature-Plantes d'intérieur
-Aglaonema
-Aloe vera
-Anthurium
-Calathea
-Cactus
-Chlorophytum
-Croton
-Dieffenbachia
-Ficus
-Monstera
-Pothos
-Sansevieria
-Yucca
-
-Nature-Rapaces diurnes
-Aigle
-Autour
-Balbuzard
-Bondrée
-Buse
-Circaète
-Élanion
-Épervier
-Faucon
-Milan
-Vautour
-
-Science-Inventions chinoises
-Boussole
-Brouette
-Imprimerie
-Papier
-Poudre
-Porcelaine
-Séismographe
-Soie
-
 Science-Maladies infectieuses
 Choléra
 Diphtérie
@@ -33201,32 +32980,6 @@ Scarlatine
 Tuberculose
 Typhus
 Variole
-
-
-
-
-
-Sports et jeux-Cyclistes français
-Alaphilippe
-Anquetil
-Bardet
-Bobet
-Fignon
-Hinault
-Madiot
-Pinot
-Poulidor
-Thévenet
-Virenque
-
-Sports et jeux-Disciplines du pentathlon moderne
-Course
-Équitation
-Escrime
-Natation
-Tir
-
-
 
 Sports et jeux-Nageurs français
 Agnel
@@ -33281,8 +33034,6 @@ Spitz
 Thorpe
 Van den Hoogenband
 Weissmuller
-
-
 
 Sports et jeux-Stades de football français
 Abbé-Deschamps
@@ -33347,23 +33098,6 @@ Sarriette
 Sauge
 Thym
 
-Vie quotidienne-Cocktails classiques
-Bellini
-Bloody Mary
-Caipirinha
-Cosmopolitan
-Daiquiri
-Kir
-Manhattan
-Margarita
-Martini
-Mojito
-Negroni
-Piña colada
-Spritz
-Tequila sunrise
-White Russian
-
 Vie quotidienne-Fromages d'Auvergne
 Bleu d'Auvergne
 Cantal
@@ -33379,16 +33113,6 @@ Livarot
 Neufchâtel
 Pont-l'Évêque
 
-
-
-
-
-
-
-
-
-
-
 Vie quotidienne-Marques automobiles japonaises
 Honda
 Infiniti
@@ -33399,16 +33123,6 @@ Nissan
 Subaru
 Suzuki
 Toyota
-
-Vie quotidienne-Pâtisseries orientales
-Baklava
-Bakhlava
-Cornes de gazelle
-Halva
-Kalb el louz
-Loukoum
-Makrout
-Zlabia
 
 Vie quotidienne-Poissons de rivière
 Ablette
@@ -33445,8 +33159,6 @@ Quenelle
 Rosette
 Saladier
 Tablier de sapeur
-
-
 
 Vocabulaire-Mots d'origine espagnole
 Aficionado
@@ -33557,7 +33269,6 @@ Poulet
 Roussin
 Vache
 
-
 Géographie et voyage-Grandes villes d’Angleterre
 Birmingham
 Bradford
@@ -33619,7 +33330,6 @@ La Havane
 Helsinki
 Honiara
 
-
 Géographie et voyage-Grandes villes d'Espagne
 Barcelone
 Bilbao
@@ -33632,7 +33342,6 @@ Palma
 Séville
 Valence
 Saragosse
-
 
 Géographie et voyage-Pays bordant l'Océan Indien
 Afrique du Sud
@@ -33676,8 +33385,6 @@ Thèbes
 Thessalonique
 Volos
 
-
-
 Histoire et politique-Chanceliers allemands
 Adenauer
 Brandt
@@ -33688,6 +33395,8 @@ Merkel
 Schmidt
 Schröder
 Merz
+Müller
+Scholz
 
 Histoire et politique-Ministres de Charles de Gaulle
 Couve de Murville
@@ -33700,10 +33409,6 @@ Michelet
 Pisani
 Pompidou
 
-
-
-
-
 Nature-Animaux commençant par V
 Vache
 Vanneau
@@ -33713,8 +33418,6 @@ Veau
 Vervet
 Vipère
 Vison
-
-
 
 Nature-Arbres commençant par N
 Néflier
@@ -33746,7 +33449,6 @@ Nature-Fruits commençant par G
 Goyave
 Grenade
 Groseille
-
 
 Science-Inventions du 18e siècle
 Chronomètre
@@ -33821,7 +33523,6 @@ Shetland
 Shire
 Trakehner
 
-
 Culture-Compositeurs espagnols
 Albéniz
 Falla
@@ -33863,8 +33564,6 @@ Rigoletto
 Tosca
 Trovatore
 Turandot
-
-
 
 EXPERT-Architectes français
 Baltard
@@ -33946,6 +33645,12 @@ Libyque
 Namib
 Nubie
 Sahara
+Ferlo
+Lybique
+Lompoul
+Nyiri
+Owami
+Ténéré
 
 Géographie et voyage-Grandes villes de Chine
 Canton
@@ -33977,8 +33682,6 @@ Etna
 Stromboli
 Vésuve
 
-
-
 Nature-Animaux à bois (cervidés)
 Axis
 Cerf
@@ -33989,8 +33692,7 @@ Orignal
 Renne
 Wapiti
 
-
-Nature‑Cervidés
+Nature-Cervidés
 Chevreuil
 Cerf élaphe
 Daim
@@ -34001,7 +33703,6 @@ Sika
 Wapiti
 Hydropote
 Muntjac
-
 
 Nature-Oiseaux exotiques
 Ara
@@ -34031,7 +33732,6 @@ Petit
 Preljocaj
 Pina Bausch
 
-
 Culture-Dramaturges français
 Anouilh
 Beaumarchais
@@ -34047,8 +33747,6 @@ Marivaux
 Molière
 Racine
 Sartre
-
-
 
 EXPERT-Batailles de la Révolution française
 Fleurus
@@ -34117,9 +33815,6 @@ Glandon
 Lautaret
 Roselend
 
-
-
-
 Géographie et voyage-Îles de Grèce
 Corfou
 Crète
@@ -34160,8 +33855,6 @@ Hu Jintao
 Mao Zedong
 Xi Jinping
 Zhou Enlai
-
-
 
 Histoire et politique-Dignitaires nazis
 Hitler
@@ -34246,8 +33939,6 @@ Nellis
 Roussel
 Besançon
 Lhermitte
-
-
 
 Nature-Cétacés à dents
 Béluga
@@ -34420,7 +34111,6 @@ Giambologna
 Michel-Ange
 Verrocchio
 
-
 Culture-Chanteurs et chanteuses français des années 1960 (noms)
 Adamo
 Aznavour
@@ -34450,6 +34140,15 @@ Taviani
 Visconti
 Wertmüller
 Zeffirelli
+Bertolucci
+Comencini
+De Sica
+Ferreri
+Monicelli
+Pontecorvo
+Risi
+Scola
+Zampa
 
 EXPERT-Instruments de musique médiévaux européens
 Chalumeau
@@ -34473,7 +34172,6 @@ Jaguarondi
 Margay
 Ocelot
 Puma
-
 
 Culture-Instruments de l'orchestre de jazz
 Batterie
@@ -34554,8 +34252,6 @@ Dukas
 Fauré
 Ravel
 Satie
-
-
 
 EXPERT-Figures de style littéraires
 Allégorie
@@ -34853,8 +34549,6 @@ Renard
 Tigre
 Taureau
 
-
-
 Nature-Canidés sauvages
 Chacal
 Coyote
@@ -34864,6 +34558,7 @@ Fennec
 Loup
 Lycaon
 Renard
+Otocyon
 
 Culture-Grands musées européens
 Ermitage
@@ -35168,6 +34863,11 @@ Haubané
 Suspendu
 Tournant
 Viaduc
+Bascule
+Haubans
+Levant
+Poutre
+Voussures
 
 EXPERT-Écrivains roumains
 Cioran
@@ -35315,6 +35015,7 @@ Morse
 Narval
 Phacochère
 Sanglier
+
 Nature-Tortues marines
 Caouanne
 Imbriquée
@@ -35518,8 +35219,7 @@ Cobe
 Hippotrague
 Dik-dik
 
-
-Nature‑Oiseaux granivores
+Nature-Oiseaux granivores
 Bouvreuil
 Chardonneret
 Grosbec
@@ -35537,7 +35237,6 @@ Diamant mandarin
 Tourterelle
 Pigeon
 Poule
-
 
 Science-Acides aminés essentiels
 Histidine
@@ -35573,21 +35272,16 @@ Wakamé
 Poke
 Parisienne
 Méchouia
-Landaise
 Lyonnaise
 Périgourdine
 Shirazi
 Fattouche
 Horiatiki
-Panzanella
 Salade de riz
 Salade de pâtes
 Russe
 Olivier
 Macédoine
-
-
-
 
 Sports et jeux-Gardiens de l'équipe de France de football
 Areola
@@ -35672,6 +35366,16 @@ Satie
 Falla
 Glazounov
 Minkus
+Bartók
+Britten
+Chopin
+Constant
+Khatchaturian
+Lanchbery
+Messager
+Pugni
+Saint-Saëns
+Stravinsky
 
 Culture-Instruments de l'orchestre baroque
 Clavecin
@@ -35706,8 +35410,6 @@ Pappus
 Hypatie
 Nicomaque
 Théodose
-Ératosthène
-
 
 EXPERT-Ordres monastiques bénédictins
 Bénédictins
@@ -35742,8 +35444,6 @@ Michel
 Monticelli
 Isabey
 Huet
-
-
 
 EXPERT-Sculpteurs de la Renaissance
 Michel-Ange
@@ -35812,6 +35512,13 @@ Judée
 Badain Jaran
 Gurbantünggüt
 Kumtag
+Cholistan
+Kavir
+Lut
+Néfoud
+Régistan
+Tabernas
+Tsaidam
 
 Géographie et voyage-Fleuves d'Asie
 Yangtsé
@@ -35880,6 +35587,8 @@ Nettilling
 Winnebago
 Nipigon
 Manitoba
+Grand Lac de l'Esclave
+Winnipegosis
 
 Géographie et voyage-Montagnes d'Afrique
 Kilimandjaro
@@ -35932,6 +35641,7 @@ Kanpur
 Nagpur
 Indore
 Varanasi
+Kolkata
 
 Histoire et politique-Batailles de la guerre de Trente Ans
 Prague
@@ -35965,8 +35675,6 @@ Yazid II
 Ibrahim
 Yazid III
 
-
-
 Histoire et politique-Présidents de la IIIe République
 Thiers
 Mac-Mahon
@@ -35982,10 +35690,6 @@ Millerand
 Doumergue
 Doumer
 Lebrun
-
-
-
-
 
 Nature-Amphibiens tropicaux
 Dendrobate
@@ -36037,23 +35741,6 @@ Kookaburra
 Numbat
 Potoroo
 Bandicoot
-
-Nature-Arbres d'Amérique du Nord
-Séquoia
-Chêne rouge
-Érable à sucre
-Pin de Weymouth
-Douglas
-Peuplier faux-tremble
-Bouleau à papier
-Tulipier
-Hickory
-Sassafras
-Cyprès chauve
-Liquidambar
-Magnolia
-Caryer
-Platane occidental
 
 Nature-Arbres fruitiers tropicaux
 Manguier
@@ -36150,14 +35837,19 @@ Renoncule
 Achillée
 Androsace
 Silène
-
-Nature-Insectes sociaux
-Abeille
-Fourmi
-Termite
-Guêpe
-Bourdon
-Frelon
+Dryade
+Pensée
+Lin
+Lotier
+Myosotis
+Orpin
+Anémone
+Globulaire
+Linaire
+Lys martagon
+Pulsatille
+Sabot Vénus
+Véronique
 
 Nature-Légumes asiatiques
 Pak-choï
@@ -36175,23 +35867,6 @@ Aubergine thaïe
 Épinard d'eau
 Chou chinois
 Ciboule
-
-Nature-Mammifères marins
-Baleine
-Dauphin
-Orque
-Phoque
-Otarie
-Morse
-Dugong
-Lamantin
-Cachalot
-Narval
-Béluga
-Rorqual
-Baleine bleue
-Globicéphale
-Marsouin
 
 Nature-Oiseaux des falaises
 Fou de Bassan
@@ -36472,7 +36147,6 @@ Panneau rayonnant
 Accumulateur
 Brasero
 Thermostat
-Pompe à chaleur
 Climatiseur
 
 Vie quotidienne-Bières belges
@@ -36591,10 +36265,6 @@ Klevner
 Tokay
 Auxerrois
 Chasselas
-
-
-
-
 
 Vocabulaire-Préfixes grecs
 Anti
@@ -37019,7 +36689,6 @@ Fingal
 Reed Flute
 Škocjan
 Nerja
-Škocjan
 Aggtelek
 
 Géographie et voyage-Parcs nationaux européens
@@ -37245,7 +36914,6 @@ Binchois
 Desprez
 Marenzio
 
-
 Géographie et voyage-Stations de métro dont le nom est aussi un nom commun
 Abbesses
 Argentine
@@ -37408,7 +37076,6 @@ Plombage
 Radoubage
 Robage
 Tubage
-
 
 Vocabulaire-Mots se terminant par JA
 Darija
@@ -38156,7 +37823,6 @@ Vénus
 Veau
 Vigne
 
-
 Vocabulaire-Mots se terminant par ROU
 Boukarou
 Brou
@@ -38226,7 +37892,7 @@ Zeitnot
 Vocabulaire-Mots se terminant par EER
 Agréer
 Béer
-Capéer 
+Capéer
 Congréer
 Créer
 Dégréer
@@ -38373,8 +38039,6 @@ Soprani
 Velani
 Zani
 
-
-
 Vocabulaire-Mots se terminant par LLO
 Allo
 Apollo
@@ -38458,8 +38122,6 @@ Snackbar
 Tabar
 Zanzibar
 
-
-
 Vocabulaire-Mots se terminant par ECT
 Abject
 Affect
@@ -38499,10 +38161,6 @@ Satori
 Sumotori
 Tandoori
 Yakitori
-
-
-
-
 
 Vocabulaire-Mots se terminant par VIR
 Asservir
@@ -38564,8 +38222,6 @@ Tchador
 Thermidor
 Toreador
 
-
-
 Vocabulaire-Mots se terminant par IDI
 Deraidi
 Desenlaidi
@@ -38606,8 +38262,6 @@ Talipot
 Tallipot
 Tripot
 
-
-
 Vocabulaire-Mots se terminant par URI
 Ahuri
 Amphigouri
@@ -38637,8 +38291,6 @@ Ultracourt
 Yaourt
 Yoghourt
 Yogourt
-
-
 
 Vocabulaire-Mots se terminant par LAR
 Asiadollar
@@ -38954,10 +38606,6 @@ Papal
 Principal
 Syncopal
 
-
-
-
-
 Vocabulaire-Mots se terminant par ANO
 Altiplano
 Americano
@@ -38975,10 +38623,6 @@ Piano
 Romano
 Serrano
 Soprano
-
-
-
-
 
 Vocabulaire-Mots se terminant par TTO
 Allegretto
@@ -38998,8 +38642,6 @@ Stiletto
 Terzetto
 Vaporetto
 
-
-
 Vocabulaire-Mots se terminant par MIR
 Affermir
 Blemir
@@ -39017,8 +38659,6 @@ Redormir
 Rendormir
 Renformir
 Vomir
-
-
 
 Vocabulaire-Mots se terminant par YNE
 Aerodyne
@@ -39074,8 +38714,6 @@ Sake
 Shiitake
 Sweepstake
 
-
-
 Vocabulaire-Mots se terminant par OUF
 Barouf
 Chadouf
@@ -39109,13 +38747,6 @@ Taichichuan
 Tuvaluan
 Vanuatuan
 Yuan
-
-
-
-
-
-
-
 
 Vocabulaire-Mots se terminant par OUL
 Bancoul
@@ -39151,8 +38782,6 @@ Taliban
 Traban
 Turban
 
-
-
 Vocabulaire-Mots se terminant par EIN
 Aerofrein
 Archiplein
@@ -39186,10 +38815,6 @@ Orfroi
 Palefroi
 Paroi
 Roi
-
-
-
-
 
 Vocabulaire-Mots se terminant par GOL
 Algol
@@ -39259,8 +38884,6 @@ Trac
 Trictrac
 Vrac
 
-
-
 Vocabulaire-Mots se terminant par ICK
 Brick
 Carrick
@@ -39295,10 +38918,6 @@ Rembruni
 Reuni
 Tricouni
 Uni
-
-
-
-
 
 Vocabulaire-Mots se terminant par IAN
 Banian
@@ -39363,8 +38982,6 @@ Marengo
 Mungo
 Sango
 Tango
-
-
 
 Vocabulaire-Mots se terminant par AMI
 Agami
@@ -39462,13 +39079,6 @@ Splash
 Squash
 Trash
 
-
-
-
-
-
-
-
 Vocabulaire-Mots se terminant par XTE
 Bissexte
 Contexte
@@ -39484,8 +39094,6 @@ Sexte
 Sixte
 Teletexte
 Texte
-
-
 
 Vocabulaire-Mots se terminant par RAX
 Anthrax
@@ -39503,8 +39111,6 @@ Styrax
 Thorax
 Trax
 
-
-
 Vocabulaire-Mots se terminant par TIL
 Bissextil
 Chartil
@@ -39521,8 +39127,6 @@ Subtil
 Tortil
 Volatil
 
-
-
 Vocabulaire-Mots se terminant par RIL
 Amaril
 Antiamaril
@@ -39537,7 +39141,6 @@ Pueril
 Terril
 Toril
 Viril
-
 
 Vocabulaire-Mots se terminant par NUM
 Barnum
@@ -39569,10 +39172,6 @@ Squeeze
 Terfeze
 Trapeze
 
-
-
-
-
 Vocabulaire-Mots se terminant par ONI
 Agoni
 Boni
@@ -39587,8 +39186,6 @@ Rigatoni
 Somoni
 Taffoni
 Tafoni
-
-
 
 Vocabulaire-Mots se terminant par RAM
 Ashram
@@ -39619,8 +39216,6 @@ Englouti
 Epouti
 Espouti
 Inabouti
-
-
 
 Vocabulaire-Mots se terminant par HAN
 Afghan
@@ -39667,8 +39262,6 @@ Regrossi
 Reussi
 Roussi
 
-
-
 Vocabulaire-Mots se terminant par ACT
 Abstract
 Artefact
@@ -39698,8 +39291,6 @@ Rechampir
 Recrepir
 Soupir
 Tapir
-
-
 
 Vocabulaire-Mots se terminant par CHU
 Barbichu
@@ -39731,8 +39322,6 @@ Remixe
 Rixe
 Suffixe
 
-
-
 Vocabulaire-Mots se terminant par HIN
 Beyrouthin
 Briochin
@@ -39763,8 +39352,6 @@ Strass
 Tarantass
 Yass
 
-
-
 Vocabulaire-Mots se terminant par PET
 Capet
 Clapet
@@ -39780,8 +39367,6 @@ Toupet
 Whippet
 Ysopet
 
-
-
 Vocabulaire-Mots se terminant par MBO
 Bimbo
 Colombo
@@ -39796,10 +39381,6 @@ Salambo
 Salammbo
 Sambo
 Umbo
-
-
-
-
 
 Vocabulaire-Mots se terminant par CHO
 Bolcho
@@ -39830,8 +39411,6 @@ Streusel
 Sulfosel
 Turbodiesel
 Universel
-
-
 
 Vocabulaire-Mots se terminant par CET
 Antilacet
@@ -39931,8 +39510,6 @@ Souplex
 Telex
 Triplex
 
-
-
 Vocabulaire-Mots se terminant par IOL
 Apiol
 Diol
@@ -39974,8 +39551,6 @@ Macadamia
 Skimmia
 Tamia
 Zamia
-
-
 
 Vocabulaire-Mots se terminant par ITO
 Burrito
@@ -40019,8 +39594,6 @@ Teuf
 Teufteuf
 Veuf
 
-
-
 Vocabulaire-Mots se terminant par CUL
 Accul
 Acul
@@ -40048,10 +39621,6 @@ Logarithme
 Rythme
 Stathme
 Tetradrachme
-
-
-
-
 
 Vocabulaire-Mots se terminant par IUS
 Broccius
@@ -40123,10 +39692,6 @@ Surdiagnostic
 Telediagnostic
 Tic
 
-
-
-
-
 Vocabulaire-Mots se terminant par AGA
 Aga
 Alpaga
@@ -40141,8 +39706,6 @@ Raga
 Rutabaga
 Saga
 
-
-
 Vocabulaire-Mots se terminant par DEL
 Blondel
 Bordel
@@ -40156,10 +39719,6 @@ Rondel
 Strudel
 Yodel
 Zinfandel
-
-
-
-
 
 Vocabulaire-Mots se terminant par PUT
 Cajeput
@@ -40186,11 +39745,6 @@ Libretti
 Putti
 Spaghetti
 Tutti
-
-
-
-
-
 
 Vocabulaire-Mots se terminant par IGO
 Amigo
@@ -40244,8 +39798,6 @@ Patro
 Retro
 Vespetro
 
-
-
 Vocabulaire-Mots se terminant par SOU
 Bisou
 Combassou
@@ -40258,10 +39810,6 @@ Sou
 Soussou
 Vesou
 Visou
-
-
-
-
 
 EXPERT-Mots se terminant par CIO
 Ajaccio
@@ -40301,8 +39849,6 @@ Senechal
 Triomphal
 Zenithal
 
-
-
 Vocabulaire-Mots se terminant par OUP
 Beaucoup
 Cantaloup
@@ -40316,10 +39862,6 @@ Houp
 Loup
 Youp
 
-
-
-
-
 Vocabulaire-Mots se terminant par IZE
 Alize
 Brize
@@ -40332,10 +39874,6 @@ Mycorhize
 Pezize
 Seize
 Treize
-
-
-
-
 
 Vocabulaire-Mots se terminant par COL
 Bicol
@@ -40363,10 +39901,6 @@ Swastika
 Troika
 Vedika
 
-
-
-
-
 Vocabulaire-Mots se terminant par LEU
 Alleu
 Bleu
@@ -40392,10 +39926,6 @@ Nanar
 Scenar
 Sonar
 Thenar
-
-
-
-
 
 Vocabulaire-Mots se terminant par UIL
 Bouvreuil
@@ -40472,12 +40002,6 @@ Plumbago
 Solidago
 Virago
 
-
-
-
-
-
-
 Vocabulaire-Mots se terminant par EUM
 Calcaneum
 Castoreum
@@ -40489,8 +40013,6 @@ Populeum
 Prometheum
 Serapeum
 Seum
-
-
 
 Vocabulaire-Mots se terminant par MAR
 Bichelamar
@@ -40504,8 +40026,6 @@ Jacamar
 Jumar
 Zigomar
 
-
-
 Vocabulaire-Mots se terminant par EBE
 Bebe
 Bouebe
@@ -40517,9 +40037,6 @@ Grebe
 Microcebe
 Niebe
 Plebe
-
-
-
 
 Vocabulaire-Mots se terminant par KET
 Basket
@@ -40569,12 +40086,6 @@ Licou
 Rocou
 Torcou
 
-
-
-
-
-
-
 Vocabulaire-Mots se terminant par UND
 Background
 Bloodhound
@@ -40587,8 +40098,6 @@ Round
 Surround
 Underground
 
-
-
 Vocabulaire-Mots se terminant par OXE
 Boxe
 Coxe
@@ -40600,8 +40109,6 @@ Orthodoxe
 Paradoxe
 Stomoxe
 Ultraorthodoxe
-
-
 
 Vocabulaire-Mots se terminant par TOL
 Axerophtol
@@ -40627,10 +40134,6 @@ Simili
 Swahili
 Tassili
 
-
-
-
-
 Vocabulaire-Mots se terminant par LAM
 Clam
 Glam
@@ -40642,8 +40145,6 @@ Pyroflam
 Salam
 Slam
 Xalam
-
-
 
 Vocabulaire-Mots se terminant par SKI
 Heliski
@@ -40681,8 +40182,6 @@ Girafon
 Greffon
 Griffon
 
-
-
 Vocabulaire-Mots se terminant par DUM
 Addendum
 Bibendum
@@ -40694,8 +40193,6 @@ Pallidum
 Pedum
 Referendum
 Sedum
-
-
 
 Vocabulaire-Mots se terminant par GIN
 Antiengin
@@ -40793,38 +40290,6 @@ Syntagme
 Tagme
 Zeugme
 
-
-Géographie et voyage-Le Pérou
-Lima
-Machu Picchu
-Ceviche
-Cusco
-Lama
-Alpaga
-Alpaca
-Nazca
-Condor
-Inca
-Arequipa
-Titicaca
-Lac Titicaca
-Amazonie
-Ají de gallina
-Vigogne
-Iquitos
-Pisco
-Quinoa
-Chinchilla
-Ollantaytambo
-Paracas
-Fujimori
-Cochon d'Inde
-Cuy
-Vargas Llosa
-Flûte de Pan
-Andes
-Cordillière des Andes
-
 Géographie et voyage-Villes de l'Isère
 Grenoble
 Saint-Étienne-de-Saint-Geoirs
@@ -40859,7 +40324,7 @@ Herbignac
 Le Pouliguen
 Montoir-de-Bretagne
 Saint-Brevin-les-Pins
-
+Saint-Herblain
 
 Géographie et voyage-Villes du Rhône
 Lyon
@@ -40982,7 +40447,6 @@ Rumilly
 Gaillard
 Seynod
 
-
 Géographie et voyage-Villes du Var
 Brignoles
 Cogolin
@@ -41052,7 +40516,6 @@ Nous Deux
 Pleine Vie
 Psychologies Magazine
 Vogue France
-
 
 Géographie et voyage-Villes de Vendée
 La Roche-sur-Yon
@@ -41349,18 +40812,6 @@ Pont-Sainte-Maxence
 Montataire
 Chantilly
 
-Géographie et voyage-Villes des Pyrénées-Atlantiques
-Pau
-Bayonne
-Anglet
-Biarritz
-Hendaye
-Saint-Jean-de-Luz
-Billère
-Lons
-Orthez
-Oloron-Sainte-Marie
-
 Géographie et voyage-Villes de l'Ain
 Bourg-en-Bresse
 Oyonnax
@@ -41530,18 +40981,6 @@ Brives-Charensac
 Langeac
 Espaly-Saint-Marcel
 
-Géographie et voyage-Villes de Loire-Atlantique
-Nantes
-Saint-Nazaire
-Saint-Herblain
-Rezé
-Saint-Sébastien-sur-Loire
-Orvault
-Vertou
-Couëron
-Carquefou
-La Chapelle-sur-Erdre
-
 Géographie et voyage-Villes du Loiret
 Orléans
 Fleury-les-Aubrais
@@ -41639,18 +41078,6 @@ Imphy
 Garchizy
 Coulanges-lès-Nevers
 
-Géographie et voyage-Villes d'Australie
-Sydney
-Melbourne
-Brisbane
-Perth
-Adélaïde
-Gold Coast
-Canberra
-Newcastle
-Central Coast
-Sunshine Coast
-
 EXPERT-États d'Australie
 Nouvelle-Galles du Sud
 Victoria
@@ -41736,7 +41163,6 @@ L'Argentière-la-Bessée
 Guillestre
 Saint-Bonnet-en-Champsaur
 Tallard
-
 
 Géographie et voyage-Villes de la Creuse
 Guéret
@@ -41864,12 +41290,10 @@ Relais
 Résistance
 Transistor
 
-
 Vocabulaire-Mots avec Q sans U
 Cinq
 Coq
 Faq
-Qat
 Qat
 Qatar
 Qatari
@@ -41882,22 +41306,7 @@ Burqa
 Iraqien
 Maqam
 Tamacheq
-Qi
 Qatarien
-
-Nature-Insectes pollinisateurs
-Abeille
-Bourdon
-Cétoine
-Chrysopes
-Colibri
-Guêpe
-Mante
-Mouche
-Papillon
-Syrphe
-Taon
-Xylocope
 
 Science-Métaux précieux
 Argent
@@ -42034,18 +41443,6 @@ Phlox
 Rose
 Tournesol
 
-Nature-Plantes grimpantes
-Bignone
-Bougainvillier
-Clématite
-Glycine
-Houblon
-Jasmin
-Lierre
-Passiflore
-Plumbago
-Vigne
-
 Science-Appareils d'optique
 Binoculaire
 Endoscope
@@ -42076,24 +41473,6 @@ Pince
 Scalpel
 Sonde
 Trocart
-
-Science-Organes du corps humain
-Cerveau
-Coeur
-Estomac
-Foie
-Intestin
-Langue
-Larynx
-Oeil
-Oreille
-Pancréas
-Poumon
-Rate
-Rein
-Trachée
-Vessie
-
 
 Géographie et voyage-Lacs de haute altitude (Andes/Himalaya)
 Chungarà
@@ -42194,7 +41573,6 @@ Herbicide
 Nématicide
 Virucide
 
-
 Histoire et politique-Chanceliers d'Allemagne
 Adenauer
 Brandt
@@ -42269,10 +41647,6 @@ Mutter
 Pineau
 Villon
 
-
-
-
-
 Histoire et politique-Régions de l'Empire Romain
 Achaïe
 Armorique
@@ -42311,24 +41685,6 @@ Penn
 Rush
 Sherman
 Wilson
-
-Histoire et politique-Traités de paix célèbres
-Amiens
-Brest-Litovsk
-Cambrai
-Francfort
-Gand
-Hubertisbourg
-Lodi
-Nimègue
-Paris
-Pyrénées
-Ryswick
-Tilsit
-Utrecht
-Versailles
-Vienne
-Westphalie
 
 Histoire et politique-Capitales disparues ou renommées
 Angkor
@@ -42491,21 +41847,21 @@ Soleil levant
 Trident
 
 Géographie et voyage-Sommets des Alpes (plus de 4000m)
- Cervin
- Dent Blanche
- Dom
- Écrins
- Grand Combin
- Grandes Jorasses
- Jungfrau
- Liskamm
- Meije
- Mönch
- Mont Blanc
- Mont Rose
- Täschhorn
- Weisshorn
- Zinalrothorn
+Cervin
+Dent Blanche
+Dom
+Écrins
+Grand Combin
+Grandes Jorasses
+Jungfrau
+Liskamm
+Meije
+Mönch
+Mont Blanc
+Mont Rose
+Täschhorn
+Weisshorn
+Zinalrothorn
 
 Science-Os de la jambe et du pied
 Calcanéus
@@ -42619,13 +41975,7 @@ Ptolémée
 Pythagore
 Thalès
 
-
-
-
-
-
-
-Science‑Physiciens prix Nobel
+Science-Physiciens prix Nobel
 Aspect
 Bohr
 Curie
@@ -42667,8 +42017,6 @@ Krausz
 L’Huillier
 Charpak
 
-
-
 Noms et prénoms-Prénoms de reines et impératrices de Russie
 Alexandra
 Anna
@@ -42680,7 +42028,7 @@ Marthe
 Natalia
 Olga
 
-Noms et prénoms-Prénoms se terminant par ES 
+Noms et prénoms-Prénoms se terminant par ES
 Agnès
 Dolores
 Inès
@@ -42705,7 +42053,7 @@ Otto
 Stanislas
 Greg
 Edwige
-Nelson 
+Nelson
 
 Noms et prénoms-Prénoms finissant par Y
 Anthony
@@ -42736,9 +42084,6 @@ Charlène
 Mylène
 Marlène
 Irène
-
-
-
 
 Noms et prénoms-Prénoms masculins d'origine hébraïque
 Aaron
@@ -42806,8 +42151,6 @@ Stratosphère
 Thermosphère
 Tropopause
 Troposphère
-
-
 
 Science-Minéraux et pierres fines
 Agate
@@ -42894,6 +42237,10 @@ Tesla
 Volt
 Watt
 Weber
+Kilogramme
+Litre
+Mètre
+Seconde
 
 Science-Organes du système digestif
 Bouche
@@ -42908,6 +42255,9 @@ Pancréas
 Pharynx
 Rectum
 Vésicule biliaire
+Glandes salivaires
+Intestin grêle
+Oesophage
 
 EXPERT-Types de roches magmatiques
 Andésite
@@ -43005,8 +42355,6 @@ Poincaré
 Riemann
 Weierstrass
 
-
-
 EXPERT-Lunes de Saturne
 Dioné
 Encelade
@@ -43037,10 +42385,6 @@ Tympan
 Utricule
 Vestibule
 
-
-
-
-
 Science-Principaux os de la colonne vertébrale
 Atlas
 Axis
@@ -43054,25 +42398,6 @@ Promontoire
 Sacrum
 Thoracique
 Vertèbre
-
-Nature-Fleurs de jardin courantes
-Coquelicot
-Dahlia
-Glaïeul
-Iris
-Jasmin
-Lavande
-Lys
-Marguerite
-Muguet
-Oeillet
-Pivoine
-Rose
-Soleil
-Tulipe
-Violette
-
-
 
 Vocabulaire-Mots commençant par la lettre Z
 Zèbre
@@ -43088,16 +42413,6 @@ Zombie
 Zone
 Zoo
 Zut
-
-Science-Planètes du système solaire
-Jupiter
-Mars
-Mercure
-Neptune
-Saturne
-Terre
-Uranus
-Vénus
 
 Sports et jeux-Couleurs des ceintures de judo
 Blanche
@@ -43120,6 +42435,11 @@ Kiosque
 Kiwi
 Klaxon
 Koala
+Kirsch
+Kopeck
+Koran
+Koto
+Krypton
 
 Nature-Petites bêtes du jardin
 Abeille
@@ -43137,8 +42457,6 @@ Mouche
 Papillon
 Sauterelle
 Scarabée
-
-
 
 Science-Les cinq sens humains
 Goût
@@ -43302,8 +42620,6 @@ Emma
 Giorgia
 Beatrice
 Francesca
-
-
 
 Noms et prénoms-Prénoms féminins courants aux États-Unis
 Mary
@@ -43497,8 +42813,6 @@ Nezha
 Malika
 Latifa
 
-
-
 Géographie et voyage-Sommets de plus de 8000m
 Annapurna
 Cho Oyu
@@ -43530,7 +42844,6 @@ Outreau
 Ozoir la Ferrière
 Orsay
 
-
 Histoire et politique-Dynasties mondiales
 Almohade
 Bourbon
@@ -43552,12 +42865,6 @@ Tudor
 Umayyade
 Valois
 Windsor
-
-
-
-
-
-
 
 Nature-Insectes coléoptères
 Bousier
@@ -43653,8 +42960,6 @@ Rhétie
 Scythie
 Thrace
 
-
-
 Histoire et politique-Magistratures de la Rome Antique
 Censeur
 Centurie
@@ -43672,7 +42977,6 @@ Questeur
 Sénat
 Tribune
 Triumvir
-
 
 Nature-Arbres résineux (Conifères)
 Araucaria
@@ -43727,10 +43031,6 @@ Pont de Varole
 Striatum
 Thalamus
 
-
-
-
-
 Science-Constantes physiques
 Avogadro
 Boltzmann
@@ -43745,8 +43045,6 @@ R-gaz parfaits
 Rydberg
 Stefan
 Vitesse de la lumière
-
-
 
 Science-Minéraux de l'échelle de Mohs
 Apatite
@@ -43773,8 +43071,6 @@ Mélatonine
 Noradrénaline
 Ocytocine
 Sérotonine
-
-
 
 Vie quotidienne-Composants de la charpente
 Arbalétrier
@@ -43900,31 +43196,6 @@ Tastevin
 Théière
 Timbale
 
-Vie quotidienne-Objets en verre
-Amphore
-Bonbonnière
-Bocal
-Bouteille
-Carafe
-Cloche de jardin
-Compotier
-Coupelle
-Dame-jeanne
-Décanteur
-Flacon
-Huillier-vinaigrier
-Isba
-Jardinière
-Lèchefrite
-Miroir
-Photophore
-Presse-papier
-Pyromètre
-Soliflore
-Vase
-Verre à pied
-Verre
-
 Vie quotidienne-Termes de couture technique
 Bâti
 Biais
@@ -44010,8 +43281,6 @@ Réhoboam
 Salmanazar
 Tête de cuvée
 
-
-
 Vie quotidienne-Parties de la montre
 Aiguille
 Barrette
@@ -44063,8 +43332,6 @@ Rainure
 Taquet
 Tenon
 Tourillon
-
-
 
 Vie quotidienne-Ustensiles de service de table
 Coutelas
@@ -44176,8 +43443,6 @@ Pinceau
 Pochoir
 Sanguine
 
-
-
 Vie quotidienne-Parties de la fenêtre
 Allège
 Battant
@@ -44213,7 +43478,6 @@ Souche
 Tuile
 Volige
 
-
 Vie quotidienne-Ustensiles de soins du linge
 Amidon
 Brosse
@@ -44230,8 +43494,6 @@ Mouillere
 Pince à linge
 Planche
 Vapeur
-
-
 
 Sports et jeux-Équipement d'escrime
 Bavette
@@ -44256,20 +43518,12 @@ Chaussures d’escrime
 Piste métallique
 Chronomètre
 
-
-
-
-
-
-
-
 Sports et jeux-Positions au basket-ball
 Ailier
 Ailier fort
 Arrière
 Meneur
 Pivot
-
 
 Sports et jeux-Coups techniques au billard
 Amorti
@@ -44325,8 +43579,6 @@ Portée
 Poussette
 Racler
 Tirer
-
-
 
 Sports et jeux-Positions au base-ball
 Arrêt-court
@@ -44404,8 +43656,6 @@ Paire
 Quinte
 Quinte flush
 Quinte royale
-
-
 
 Sports et jeux-Figures de voltige aérienne
 Boucle
@@ -44499,7 +43749,6 @@ Supplémentaire
 Tributaire
 Utilitaire
 Volontaire
-
 
 Sports et jeux-Termes de bridge
 Atout
@@ -44775,14 +44024,6 @@ Taklamakan
 Thar
 Victoria
 
-
-
-
-
-
-
-
-
 Science-Substances chimiques naturelles (alcaloïdes)
 Atropine
 Caféine
@@ -44802,8 +44043,6 @@ Quinine
 Solanine
 Strychnine
 Théobromine
-
-
 
 Vocabulaire-Verbes de mouvement d'animaux
 Bondir
@@ -44877,8 +44116,6 @@ Teen Wolf
 The Witcher
 Titans
 Wednesday
-
-
 
 EXPERT-Parties d'une fleur
 Anthère
@@ -44986,17 +44223,6 @@ Moctezuma I
 Moctezuma II
 Tizoc
 
-
-
-
-
-
-
-
-
-
-
-
 Vocabulaire-Mots finissant par ORE
 Aurore
 Colore
@@ -45036,23 +44262,6 @@ Wiaz
 Willem
 Wolinski
 
-Culture-Philosophes des Lumières
-Beccaria
-Condorcet
-Diderot
-Helvétius
-Holbach
-Hume
-Kant
-Lessing
-Locke
-Mendelssohn
-Montesquieu
-Paine
-Rousseau
-Smith
-Voltaire
-
 EXPERT-Composants d'une cellule animale
 Appareil de Golgi
 Cytoplasme
@@ -45068,8 +44277,6 @@ Peroxysome
 Ribosome
 Vacuole
 Vésicule
-
-
 
 Géographie et voyage-Principaux lacs d'Afrique
 Abaya
@@ -45088,29 +44295,6 @@ Tanganyika
 Tchad
 Turkana
 Victoria
-
-Histoire et politique-Dictateurs du XXe siècle
-Amin
-Ceausescu
-Castro
-Duvalier
-Franco
-Hitler
-Hoxha
-Mussolini
-Pinochet
-Pol Pot
-Salazar
-Staline
-
-
-
-
-
-
-
-
-
 
 Science-Grandes constantes physiques
 Avogadro
@@ -45170,12 +44354,6 @@ Sable
 Saumon
 Sépia
 Turquoise
-
-
-
-
-
-
 
 Vocabulaire-Noms d'arbres finissant par IER
 Amandier
@@ -45317,25 +44495,6 @@ Swanson
 Talmadge
 Valentino
 
-Nature-Fruits à noyau
-Abricot
-Avocat
-Cerise
-Datte
-Jujube
-Litchi
-Longane
-Mangue
-Mirabelle
-Nashi
-Nectarine
-Olive
-Pêche
-Prune
-Quetsche
-Ramboutan
-Reine-claude
-
 Nature-Arbres d’Amérique du Nord
 Aulne
 Bouleau
@@ -45373,8 +44532,6 @@ Rosenquist
 Ruscha
 Warhol
 Wesselmann
-
-
 
 EXPERT-Arbres de la forêt amazonienne
 Acajou
@@ -45436,7 +44593,6 @@ Grève
 Haubert
 Heaume
 Plastron
-暗ssard
 暗ssard
 Soleret
 Tassette
@@ -45557,8 +44713,6 @@ Portes Gil
 Salinas
 Zedillo
 
-
-
 Vocabulaire-Mots finissant par OIR
 Abattoir
 Arrosoir
@@ -45593,25 +44747,6 @@ Telemann
 Torelli
 Vivaldi
 Zelenka
-
-Culture-Philosophes des Lumières
-Beccaria
-Condorcet
-Diderot
-Helvétius
-Holbach
-Hume
-Kant
-Locke
-Mendelssohn
-Montesquieu
-Paine
-Rousseau
-Smith
-Voltaire
-Wollstonecraft
-
-
 
 EXPERT-Composants d'une montre mécanique
 Ancre
@@ -45652,60 +44787,6 @@ Rosace
 Transept
 Travée
 Triforium
-
-Géographie et voyage-Déserts d'Asie
-Cholistan
-Gobi
-Karakoum
-Kavir
-Kyzylkoum
-Lut
-Néfoud
-Ordos
-Régistan
-Rub al-Khali
-Syrie
-Tabernas
-Taklamakan
-Thar
-Tsaidam
-
-Géographie et voyage-Îles de la Méditerranée
-Capri
-Chypre
-Corse
-Crête
-Elbe
-Ibiza
-Majorque
-Malte
-Minorque
-Mykonos
-Naxos
-Rhodes
-Sardaigne
-Sicile
-Thasos
-
-
-
-Histoire et politique-Dynasties chinoises
-Chen
-Chu
-Han
-Jin
-Liao
-Ming
-Qin
-Qing
-Shang
-Song
-Sui
-Tang
-Wei
-Wu
-Xia
-Yuan
 
 Histoire et politique-Explorateurs de l'Afrique
 Baker
@@ -45748,7 +44829,7 @@ Cyprès
 Épicéa
 Genévrier
 If
- mélèze
+mélèze
 Pin maritime
 Pin pignon
 Pin sylvestre
@@ -45758,12 +44839,6 @@ Sapin baumier
 Thuya
 Tsuga
 Wollemia
-
-
-
-
-
-
 
 EXPERT-Infectiologues et microbiologistes
 Beijerinck
@@ -45797,27 +44872,6 @@ Temporal
 Vomer
 Zygomatique
 
-
-
-
-
-Vocabulaire-Mots commençant par la lettre K
-Kaki
-Kangourou
-Kayak
-Kermesse
-Ketchup
-Kilo
-Kiosque
-Kirsch
-Kiwi
-Klaxon
-Koala
-Kopeck
-Koran
-Koto
-Krypton
-
 Vocabulaire-Mots se terminant par ENCE
 Absence
 Agence
@@ -45834,8 +44888,6 @@ Prudence
 Science
 Silence
 Urgence
-
-
 
 Culture-Acteurs de films d’horreur classiques
 Browning
@@ -45932,8 +44984,6 @@ Roba
 Tome
 Bodart
 
-
-
 Culture-Héros de science-fiction
 Spock
 Ripley
@@ -46009,8 +45059,6 @@ Caféier
 Cacaoyer
 Papayer
 Santal
-
-
 
 EXPERT-Fleurs tropicales
 Hibiscus
@@ -46144,25 +45192,6 @@ Tourterelle
 Moineau
 Buse
 Sittelle
-
-Nature-Plantes médicinales
-Camomille
-Menthe
-Thym
-Sauge
-Lavande
-Romarin
-Mélisse
-Achillée
-Arnica
-Valériane
-Gingembre
-Curcuma
-Ortie
-Fenouil
-Tilleul
-Passiflore
-Echinacée
 
 Science-Matériaux naturels
 Granite
@@ -46449,8 +45478,6 @@ Mangouste
 Phacochère
 Serval
 
-
-
 Géographie et voyage-Côtes européennes
 Amalfitaine
 Dalmatienne
@@ -46515,42 +45542,6 @@ Yangtsé
 Yarlung Tsangpo
 Zangskar
 
-
-Nature-Fleurs alpines
-Edelweiss
-Gentiane
-Ancolie
-Arnica
-Dryade
-Saxifrage
-Renoncule
-Primevère
-Campanule
-Silène
-Pensée
-Soldanelle
-Androsace
-Lin
-Lotier
-Myosotis
-Orpin
-
-Nature-Oiseaux marins
-Fou
-Sterne
-Goéland
-Mouette
-Puffin
-Macareux
-Cormoran
-Pétrel
-Albatros
-Océanite
-Labbe
-Frégate
-Fregata
-Fulmar
-
 Culture-Architectes contemporains
 Foster
 Gaudí
@@ -46613,21 +45604,6 @@ Touche
 Volute
 Esse
 
-Géographie et voyage-Déserts d'Afrique
-Danakil
-Ferlo
-Kalahari
-Lybique
-Lompoul
-Namib
-Nubie
-Nyiri
-Owami
-Sahara
-Ténéré
-
-
-
 Géographie et voyage-Îles des Antilles
 Antigua
 Aruba
@@ -46643,18 +45619,6 @@ Saba
 Sainte-Lucie
 Saint-Vincent
 Trinité
-
-Histoire et politique-Chanceliers allemands
-Adenauer
-Brandt
-Erhard
-Kiesinger
-Kohl
-Merkel
-Müller
-Schmidt
-Scholz
-Schröder
 
 Histoire et politique-Philosophes grecs
 Anaximandre
@@ -46684,26 +45648,6 @@ Marguerite
 Marie
 Marie-Antoinette
 
-
-
-Nature-Canidés sauvages
-Coyote
-Chacal
-Dingo
-Fennec
-Loup
-Lycaon
-Otocyon
-Renard
-
-
-
-
-
-
-
-
-
 Vocabulaire-Mots avec un double C
 Accabler
 Accalmie
@@ -46720,8 +45664,6 @@ Accrocher
 Accroître
 Accumuler
 Accuser
-
-
 
 Vocabulaire-Mots se terminant par TUDE
 Altitude
@@ -46853,8 +45795,6 @@ De Filippo
 Fava
 Scaparro
 
-
-
 Culture-Héros de romans fantastiques
 Elric
 Gandalf
@@ -46927,7 +45867,6 @@ Isopode
 Copépode
 Pagure
 Balane
-Crevette
 Gambas
 Néphrure
 
@@ -47169,8 +46108,6 @@ Skarn
 Talc
 Chlorite
 
-
-
 Culture-Artistes du Surréalisme
 Arp
 Brauner
@@ -47207,10 +46144,6 @@ Scotie
 Tailloir
 Tore
 Triglyphe
-
-
-
-
 
 Histoire et politique-Explorateurs de l'Arctique
 Amundsen
@@ -47304,8 +46237,6 @@ Radiosonde
 Sonde
 Thermomètre
 
-
-
 Culture-Auteurs de romans psychologiques
 James
 Mann
@@ -47324,10 +46255,6 @@ Yourcenar
 Bernhard
 Roth
 Zweig
-
-
-
-
 
 Culture-Cinéastes britanniques
 Lean
@@ -47348,14 +46275,6 @@ Wheatley
 McQueen
 Winterbottom
 
-
-
-
-
-
-
-
-
 Culture-Peintres romantiques
 Delacroix
 Géricault
@@ -47374,8 +46293,6 @@ Scheffer
 Vernet
 Riesener
 Corot
-
-
 
 EXPERT-Artistes du Land Art
 Andre
@@ -47426,6 +46343,15 @@ Grille
 Silicium
 Substrat
 Verre trempé
+Busbar
+Cellule silicium
+Connecteurs
+Contact arrière
+Couche P-N
+Grille avant
+Joint
+Jonction
+Plaquette
 
 Géographie et voyage-Archipels de l'Océan Indien
 Agaléga
@@ -47444,22 +46370,6 @@ Nicobar
 Seychelles
 Socotra
 Zanzibar
-
-Géographie et voyage-Capitales d'Océanie
-Apia
-Canberra
-Honiara
-Majuro
-Melekeok
-Nouméa
-Nuku'alofa
-Palikir
-Port-Moresby
-Port-Vila
-Suva
-Tarawa
-Wellington
-Yaren
 
 Histoire et politique-Grands vizirs ottomans
 Ali Pacha
@@ -47510,8 +46420,6 @@ Roseval
 Samba
 Vitelotte
 
-
-
 Vocabulaire-Mots se terminant par PHONE
 Aphone
 Dictaphone
@@ -47528,7 +46436,6 @@ Saxophone
 Téléphone
 Visiophone
 Xylophone
-
 
 Culture-Acteurs de comédies musicales
 Astaire
@@ -47549,7 +46456,6 @@ Martin
 Murphy
 Rainer
 
-
 Culture-Chanteurs de blues
 King
 Waters
@@ -47568,8 +46474,6 @@ Baker
 Parker
 Hurt
 Morgan
-
-
 
 Culture-Compositeurs de musique chorale
 Bruckner
@@ -47646,25 +46550,6 @@ Meg
 Charles
 Sophie
 Bastian
-
-Culture-Peintres romantiques
-Delacroix
-Géricault
-Friedrich
-Turner
-Blake
-Constable
-Bonington
-Runge
-Overbeck
-Ingres
-Schnorr
-Koch
-Carus
-Scheffer
-Vernet
-Riesener
-Corot
 
 EXPERT-Arbres d’Amérique du Sud
 Quebracho
@@ -48004,8 +46889,6 @@ Suisse
 Ukraine
 Vatican
 
-
-
 Géographie et voyage-Pays d'Afrique A-C
 Afrique du Sud
 Algérie
@@ -48149,6 +47032,12 @@ La Rioja
 Murcie
 Navarre
 Pays Basque
+Baléares
+Castille-León
+Madrid
+Pays-Basque
+Rioja
+Valence
 
 Vocabulaire-Adjectifs se terminant par ACE
 Efficace
@@ -48292,6 +47181,10 @@ Karol
 Károly
 Siarl
 Séarlas
+Karlo
+Carl
+Searlas
+Kalle
 
 Noms et prénoms-Le prénom Gilles, dans d'autres langues
 Giles
@@ -48416,9 +47309,6 @@ Bas
 Caubère
 Nahon
 
-
-
-
 Vocabulaire-Chien de ...
 Berger
 Garde
@@ -48438,7 +47328,6 @@ Salon
 Détection
 Roumanie
 Race
-
 
 Géographie et voyage-Pays dont la capitale commence par la lettre T
 Albanie
@@ -48506,7 +47395,6 @@ Sûr
 Sûreté
 Voûte
 
-
 Noms et prénoms-Noms courants de chien ou Chat
 Baya
 Câlin
@@ -48550,8 +47438,6 @@ Doubs
 Territoire de Belfort
 Morbihan
 
-
-
 Géographie et voyage-Départements dont le nom contient un V
 Aveyron
 Calvados
@@ -48568,8 +47454,6 @@ Vendée
 Vienne
 Vosges
 Nièvre
-
-
 
 Géographie et voyage-Départements dont le nom contient un P
 Alpes-de-Haute-Provence
@@ -48665,6 +47549,16 @@ Pinot
 Ranou
 Sert
 Vitti
+Aubry
+Canto-Sperber
+Chaumette
+Haas
+Lachausse
+Mazure
+Pinçon-Charlot
+Saintonge
+Versailles
+Vittig
 
 Noms et prénoms-Personnalités portant le prénom Barbara
 Bach
@@ -48751,16 +47645,6 @@ Les Mureaux
 Issy-les-Moulineaux
 Sceaux
 
-
-
-
-
-
-
-
-
-
-
 Géographie et voyage-Pays dont la capitale commence par la lettre B
 Allemagne
 Azerbaïdjan
@@ -48777,7 +47661,6 @@ Slovaquie
 Suisse
 Thaïlande
 
-
 Géographie et voyage-Pays dont la capitale commence par la lettre P
 France
 Haïti
@@ -48789,8 +47672,6 @@ Panama
 Pérou
 République tchèque
 Suriname
-
-
 
 Noms et prénoms-Le prénom Catherine, dans d'autres langues
 Katherine
@@ -48809,20 +47690,6 @@ Aikaterine
 Catriona
 Caitlín
 Kaitlin
-
-Noms et prénoms-Le prénom Charles, dans d'autres langues
-Karl
-Karlo
-Carlos
-Carlo
-Carl
-Karol
-Karel
-Károly
-Siarl
-Searlas
-Kalle
-
 
 Noms et prénoms-Diminutifs du prénom Catherine
 Kate
@@ -48957,16 +47824,6 @@ Rosenberg
 Sauckel
 Schirach
 Speer
-
-Histoire et politique-Dirigeants de l'URSS
-Andropov
-Brejnev
-Chernenko
-Gorbatchev
-Khrouchtchev
-Lénine
-Malenkov
-Staline
 
 Culture-Avions de chasse de la Seconde Guerre mondiale
 Corsair
@@ -49118,7 +47975,7 @@ Tanger
 Taza
 Tétouan
 Toubkal
-
+Kénitra
 
 Géographie et voyage-Nantes
 Château des Ducs de Bretagne
@@ -49169,8 +48026,6 @@ Barre
 Aubrac
 Poincaré
 Chandler
-
-
 
 Noms et prénoms-Personnalités prénommées René
 Descartes
@@ -49323,14 +48178,6 @@ Tessin
 Tibre
 Volturne
 
-
-
-
-
-
-
-
-
 Science-Infectiologues
 Baltet
 Barré-Sinoussi
@@ -49465,10 +48312,6 @@ Renard
 Scie
 Tigre
 Zèbre
-
-
-
-
 
 Science-Noms des doigts de la main
 Auriculaire
@@ -49644,8 +48487,6 @@ Solanum
 Suzanne
 Vigne vierge
 
-
-
 Science-Inventeurs français
 Ampère
 Appert
@@ -49791,19 +48632,6 @@ Seigne
 Tende
 Vars
 
-Géographie et voyage-Fleuves d'Afrique
-Congo
-Kasai
-Limpopo
-Niger
-Nil
-Ogooué
-Okavango
-Orange
-Sénégal
-Ubangi
-Zambèze
-
 Géographie et voyage-Lacs de Suisse
 Bienne
 Brienz
@@ -49821,25 +48649,6 @@ Thoune
 Walenstadt
 Zoug
 Zurich
-
-
-
-Nature-Arbres de la forêt amazonienne
-Acajou
-Andiroba
-Awarra
-Balata
-Balsa
-Bois-canon
-Cacao
-Caoutchouc
-Cèdre rouge
-Fromager
-Hévéa
-Ipé
-Mahogany
-Palmier bâche
-Wapa
 
 Nature-Espèces de renards
 Arctique
@@ -49872,8 +48681,6 @@ Narcisse
 Perce-neige
 Scille
 Tulipe
-
-
 
 Nature-Papillons d'Europe
 Amaryllis
@@ -49929,23 +48736,6 @@ Pythagore
 Riemann
 Thalès
 
-Science-Os du crâne et de la face
-Ethmoïde
-Frontal
-Lacrymal
-Mandibule
-Maxillaire
-Nasal
-Occipital
-Pariétal
-Palatin
-Sphénoïde
-Temporal
-Vomer
-Zygomatique
-
-
-
 EXPERT-Planètes naines et corps célestes
 Cérès
 Charon
@@ -49978,42 +48768,6 @@ Soufre
 Talc
 Topaze
 
-Science-Types de roches
-Andésite
-Basalte
-Calcaire
-Dolomie
-Gneiss
-Granite
-Grès
-Marbre
-Obsidienne
-Ponce
-Schiste
-Silex
-Trachyte
-
-Science-Unités de mesure SI
-Ampère
-Candela
-Hertz
-Joule
-Kelvin
-Kilogramme
-Litre
-Mètre
-Mole
-Newton
-Ohm
-Pascal
-Seconde
-Volt
-Watt
-
-
-
-
-
 EXPERT-Grands photographes de guerre
 Burrows
 Capa
@@ -50027,12 +48781,9 @@ Hoviv
 Lauuen
 McCullin
 Nachtwey
-Nachtwey
 Pagetti
 Salgado
 Sanguinetti
-
-
 
 EXPERT-Mots finissant par OTTE
 Botte
@@ -50128,8 +48879,6 @@ Pin sylvestre
 Platane
 Tilleul
 
-
-
 Nature-Fleurs des prairies européennes
 Bleuet
 Bouton d'or
@@ -50143,8 +48892,6 @@ Renoncule
 Sauge
 Scabieuse
 Trèfle
-
-
 
 Nature-Oiseaux de mer
 Albatros
@@ -50205,26 +48952,6 @@ Neutrophile
 Rate
 Thymus
 
-
-
-
-
-Science-Organes du système digestif
-Bouche
-Côlon
-Duodénum
-Estomac
-Foie
-Glandes salivaires
-Intestin grêle
-Oesophage
-Pancréas
-Pharynx
-Rectum
-Vésicule biliaire
-
-
-
 Science-Principales artères du corps
 Aorte
 Axillaire
@@ -50239,17 +48966,6 @@ Radiale
 Rénale
 Sous-clavière
 Tibiale
-
-Science-Types de ponts
-Arc
-Bascule
-Cantilever
-Haubans
-Levant
-Poutre
-Suspendu
-Tournant
-Voussures
 
 Science-Unités de mesure de mémoire en informatique
 Bit
@@ -50628,7 +49344,6 @@ Cannavaro
 Ronaldinho
 Shevchenko
 Nedved
-Ronaldo
 Zidane
 Figo
 Sammer
@@ -50751,7 +49466,6 @@ Jankovic
 Milinkovic-Savic
 Tadic
 Vidic
-Ivanovic
 Mandic
 Grbic
 
@@ -50886,7 +49600,6 @@ Espagne
 Croatie
 Tchécoslovaquie
 Union Soviétique
-Allemagne
 Yougoslavie
 
 Sports et jeux-Pays champions du monde de handball (Féminin)
@@ -50942,7 +49655,6 @@ Serbie
 Suisse
 Canada
 Afrique du Sud
-
 
 Sports et jeux-Pays champions du monde de Rugby (Masculin)
 Afrique du Sud
@@ -51533,7 +50245,6 @@ Rothen
 Hamam
 Niel
 
-
 Noms et prénoms-Personnalités portant le prénom Auguste
 César
 Rodin
@@ -51616,7 +50327,6 @@ Frankenstein
 Vranckx
 Duruy
 
-
 Noms et prénoms-Personnalités portant le prénom Lionel
 Abelanski
 Astier
@@ -51670,7 +50380,6 @@ Six
 Tholot
 Tranchut
 Wampas
-
 
 Noms et prénoms-Personnalités portant le prénom Christian
 Bale
@@ -51746,21 +50455,6 @@ Pierre-Brossolette
 Pinel
 Flaiano
 Brunet
-
-
-Noms et prénoms-Personnalités portant le prénom Monique
-Aubry
-Canto-Sperber
-Chaumette
-Haas
-Lachausse
-Mazure
-Olivier
-Pelletier
-Pinçon-Charlot
-Saintonge
-Versailles
-Vittig
 
 Noms et prénoms-Personnalités portant le prénom René
 Angélil
@@ -51930,8 +50624,6 @@ Meillard
 Melanie C
 Page
 Thierry
-
-
 
 Noms et prénoms-Personnalités portant le prénom Carole
 Bégaudeau
@@ -52316,6 +51008,15 @@ Loustau
 Messier
 Poiré
 Rouart
+Périer
+Lehn
+Lustiger
+Le Clézio
+Pelt
+Balestre
+Pfaff
+Villemin
+Rossi
 
 Noms et prénoms-Personnalités portant le prénom Claudine
 Auger
@@ -52474,7 +51175,6 @@ Voyer
 Moreau
 Debreuil
 
-
 Noms et prénoms-Personnalités portant le prénom Jean-Charles
 Blais
 Castelletto
@@ -52564,14 +51264,13 @@ Tchad
 Zambie
 Zimbabwe
 
-Nature‑Camelidés
+Nature-Camelidés
 Dromadaire
 Vigogne
 Lama
 Alpaga
 Guanaco
 Chameau
-
 
 Nature-Animaux emblématiques d'Amérique du Sud
 Alpaga
@@ -52619,7 +51318,6 @@ Russie
 Suède
 Tadjikistan
 
-
 Géographie et voyage-Pays les plus chauds
 Bahreïn
 Burkina Faso
@@ -52661,7 +51359,6 @@ Russie
 Thaïlande
 Turquie
 
-
 Histoire et politique-Pays possédant une partie de l'ancienne Yougoslavie
 Bosnie-Herzégovine
 Croatie
@@ -52670,7 +51367,6 @@ Macédoine du Nord
 Monténégro
 Serbie
 Slovénie
-
 
 Géographie et voyage-Pays qui s'étendent sur plus de 3 fuseaux horaires
 Australie
@@ -52687,7 +51383,6 @@ Nouvelle-Zélande
 Portugal
 Royaume-Uni
 Russie
-
 
 Géographie et voyage-Pays dont le territoire s'étend sur deux continents différents
 Azerbaïdjan
@@ -52721,7 +51416,6 @@ Tuvalu
 Vatican
 Yémen
 
-
 Géographie et voyage-Pays qui possèdent plus de 10 000 îles
 Canada
 Chili
@@ -52732,7 +51426,6 @@ Japon
 Norvège
 Russie
 Suède
-
 
 Géographie et voyage-Pays ne touchant qu'une seule nation par la terre, mais possèdant une façade maritime
 Brunei
@@ -52760,7 +51453,6 @@ Bodega
 Speakeasy
 Rosticceria
 Cantine
-
 
 Culture-Établissement de restauration
 Restaurant
@@ -52839,8 +51531,6 @@ Pedernales
 Salar d'Uyuni
 Surire
 Tebenquiche
-
-
 
 Science-Lois de la physique
 Ampère
@@ -53136,8 +51826,6 @@ Peten Itza
 Xolotlan
 Yojoa
 
-
-
 Nature-Arbres de la savane africaine
 Acacia
 Baobab
@@ -53153,8 +51841,6 @@ Palmier rônier
 Saucissonnier
 Sycomore
 Tamarinier
-
-
 
 Nature-Plantes de la toundra
 Andromède
@@ -53229,8 +51915,6 @@ Sternum
 Vertèbre T1
 Vertèbre T12
 
-
-
 Vocabulaire-Mots commençant par "HEXA"
 Hexacorde
 Hexaèdre
@@ -53247,8 +51931,6 @@ Hexastyle
 Hexasyllabe
 Hexatomique
 Hexavalent
-
-
 
 Vocabulaire-Synonymes de "maison"
 Bicoque
@@ -53380,10 +52062,6 @@ Polonium
 Silicium
 Tellure
 
-
-
-
-
 Vocabulaire-Noms d'épices du monde
 Anis étoilé
 Badiane
@@ -53437,24 +52115,6 @@ Ribeiro
 Rocha
 Rodrigues
 Zambujo
-
-EXPERT-Composants d'une cellule photovoltaïque
-Anode
-Antireflet
-Busbar
-Cadre
-Cathode
-Cellule silicium
-Connecteurs
-Contact arrière
-Couche P-N
-Encapsulant
-Grille avant
-Joint
-Jonction
-Plaquette
-Substrat
-Verre trempé
 
 EXPERT-Parties d'un scaphandre autonome
 Bouteille
@@ -53555,10 +52215,6 @@ Sedum
 Sempervivum
 Senecio
 
-
-
-
-
 Science-Os de l'épaule et du bras
 Acromion
 Clavicule
@@ -53568,15 +52224,6 @@ Omoplate
 Radius
 Scapula
 Ulna
-
-
-
-
-
-
-
-
-
 
 Vocabulaire-Crustacés
 Araignée de mer
@@ -53710,8 +52357,6 @@ Lellouche
 Pissarro
 Saint-Saëns
 
-
-
 Noms et prénoms-Célébrités nommées Diane
 Arbus
 Châtelet
@@ -53729,7 +52374,6 @@ Gaboriau
 Poliakoff
 Verhaeren
 Zola
-
 
 Vocabulaire-Adjectifs de couleur en 4 lettres
 Azur
@@ -53766,8 +52410,6 @@ Seul
 Vain
 Vide
 Vrai
-
-
 
 Vocabulaire-Adjectifs de couleur en 5 lettres
 Ambre
@@ -53834,7 +52476,6 @@ The Resident
 Urgences
 La Clinique de la Forêt-Noire
 
-
 EXPERT-Parties d'un microscope optique
 Bâti
 Condenseur
@@ -53869,7 +52510,6 @@ Térraba
 Usumacinta
 Ulua
 
-Culture-La Petite Maison dans la prairie
 Culture-La Petite Maison dans la prairie
 Adam Kendall
 Albert
@@ -53918,7 +52558,6 @@ Walnut Grove
 Western
 Willie Oleson
 
-
 Histoire et politique-Mandats électifs en France
 Président de la République
 Député
@@ -53957,7 +52596,6 @@ Twizy
 Vel Satis
 Wind
 Zoé
-
 
 Vie quotidienne-Modèles de voiture Opel
 Adam
@@ -54006,24 +52644,6 @@ Umbriel
 Vesta
 Titan
 
-Géographie et voyage-Le Canada
-Caribou
-Grands Lacs
-Hockey
-Jacques Cartier
-Klondike
-Laurentides
-Niagara
-Orignal
-Ottawa
-Police montée
-Poutine
-Québec
-Rocheuses
-Sirop d'érable
-Toronto
-Vancouver
-
 EXPERT-Arbres du Japon
 Akamatsu
 Ginkgo
@@ -54040,9 +52660,6 @@ Sugi
 Tochi
 Tsuga
 Ume
-
-
-
 
 Culture-Acteurs de films post-apocalyptiques
 Bale
@@ -54151,40 +52768,6 @@ Tansey
 Turrell
 Valerio
 
-Géographie et voyage-Îles volcaniques
-Ambrym
-Etna
-Fogo
-Hekla
-Ischia
-Java
-Krakatoa
-La Palma
-Nisyros
-Piton
-Reunion
-Sakurajima
-Santorin
-Stromboli
-Tenerife
-
-Nature-Fleurs alpines
-Anémone
-Arnica
-Edelweiss
-Gentiane
-Globulaire
-Linaire
-Lys martagon
-Myosotis
-Orpin
-Pulsatille
-Renoncule
-Sabot Vénus
-Saxifrage
-Soldanelle
-Véronique
-
 Science-Parties d’un volcan
 Chambre
 Cheminée
@@ -54202,8 +52785,6 @@ Plume
 Pyroclastes
 Sill
 Vent
-
-
 
 Culture-Illustrateurs de fantasy
 Brom
@@ -54276,25 +52857,6 @@ Murray
 Robin
 Sinclair
 Wheeler
-
-Géographie et voyage-Fleuves d'Afrique
-Benue
-Congo
-Cunene
-Gambie
-Jubba
-Limpopo
-Lualaba
-Niger
-Nil
-Okavango
-Orange
-Rovuma
-Sénégal
-Shabelle
-Tana
-Volta
-Zambèze
 
 Géographie et voyage-Îles de la mer Égée
 Chios
@@ -54419,8 +52981,6 @@ Spectre Brocken
 Vague de chaleur
 Vent catabatique
 
-
-
 Géographie et voyage-Capitales du monde dont le nom finit par S
 Paris
 Tunis
@@ -54522,7 +53082,6 @@ Baffie
 Esser
 Bokobza
 Lorenzo
-Drucker
 
 Culture-Animateurs de la télévision française des années 2000
 Cauet
@@ -54713,7 +53272,7 @@ Constant
 Bernheim
 Mendy
 
-Noms et prénoms‑Personnalités portant le prénom Pascal
+Noms et prénoms-Personnalités portant le prénom Pascal
 Obispo
 Legitimus
 Praud
@@ -54738,9 +53297,6 @@ Morand
 Sevran
 Brunner
 
-
-
-
 Géographie et voyage-Villes de Suède
 Stockholm
 Göteborg
@@ -54754,7 +53310,6 @@ Helsingborg
 Abisko
 Karlskrona
 Örebro
-
 
 Géographie et voyage-Villes du Canada
 Toronto
@@ -54812,20 +53367,6 @@ Haarlem
 Arnhem
 Nimègue
 
-Géographie et voyage-Villes d'Inde
-Mumbai
-Delhi
-Bangalore
-Hyderabad
-Ahmedabad
-Chennai
-Kolkata
-Surat
-Pune
-Jaipur
-Lucknow
-Varanasi
-
 Géographie et voyage-Villes du Brésil
 São Paulo
 Rio de Janeiro
@@ -54881,20 +53422,6 @@ Béjaïa
 Tamanrasset
 Biskra
 Ghardaïa
-
-Géographie et voyage-Villes du Maroc
-Casablanca
-Rabat
-Marrakech
-Fès
-Tanger
-Agadir
-Meknès
-Oujda
-Tétouan
-Kénitra
-Essaouira
-Chefchaouen
 
 Géographie et voyage-Villes de Tunisie
 Tunis
@@ -54986,7 +53513,6 @@ Forest
 Batho
 McCarthy
 Boël
-
 
 Noms et prénoms-Personnalités portant le prénom Florence
 Arthaud
@@ -55165,7 +53691,6 @@ Thompson
 Mackey
 Smet
 
-
 Noms et prénoms-Personnalités portant le prénom Ginette
 Mathiot
 Neveu
@@ -55185,54 +53710,6 @@ Léaud
 Papin
 Rives
 Guenault
-
-Noms et prénoms-Personnalités portant le prénom Jean-Marie
-Le Pen
-Bigard
-Poiré
-Messier
-Cavada
-Périer
-Lehn
-Lustiger
-
-Noms et prénoms-Personnalités portant le prénom Jacques
-Brel
-Chirac
-Dutronc
-Prévert
-Offenbach
-
-Noms et prénoms-Personnalités portant le prénom Xavier
-Dolan
-Niel
-Bertrand
-de Maistre
-Beauvois
-
-Noms et prénoms-Personnalités portant le prénom Sébastien
-Loeb
-Chabal
-Ogier
-Cauet
-Grosjean
-
-Noms et prénoms-Personnalités portant le prénom Jean-Marie
-Le Pen
-Bigard
-Poiré
-Messier
-Cavada
-Périer
-Lehn
-Lustiger
-Le Clézio
-Pelt
-Balestre
-Pfaff
-Villemin
-Rossi
-Colombani
 
 Noms et prénoms-Personnalités portant le prénom Jacques
 Brel
@@ -55269,26 +53746,6 @@ Domergue
 Garbajosa
 Legrand
 Vallat
-
-
-
-
-Noms et prénoms-Personnalités portant le prénom Sébastien
-Loeb
-Chabal
-Ogier
-Cauet
-Grosjean
-Tellier
-Folin
-Bourdais
-Frey
-Roch
-Japrisot
-Squillaci
-Thoen
-Lecornu
-Vauban
 
 Vocabulaire-Mots contenant la séquence TL
 Atlante
@@ -55339,9 +53796,6 @@ Drumlin
 Kreml
 Kremlin
 Umlaut
-
-
-
 
 Vocabulaire-Adjectifs en CIEUX
 Astucieux
@@ -55415,8 +53869,6 @@ SQL
 Swift
 TypeScript
 
-
-
 Histoire et politique-Civilisations précolombiennes
 Aztèques
 Chachapoyas
@@ -55450,7 +53902,6 @@ Point de bascule
 Résilience
 Transition énergétique
 
-
 Histoire et politique-Femmes d'influence du Siècle des Lumières
 Catherine II de Russie
 Émilie du Châtelet
@@ -55475,7 +53926,7 @@ Bracelet de fitness
 Caméra
 Capteur de sommeil
 Casque
-Enceinte 
+Enceinte
 Lumière
 Montre
 Prise connectée
@@ -55512,8 +53963,6 @@ Slovénie
 Suède
 Suriname
 
-
-
 Géographie et voyage-Villes traversées par deux fleuves
 Belgrade
 Coblence
@@ -55530,7 +53979,6 @@ Saratov
 Séoul
 Wuhan
 Zurich
-
 
 Géographie et voyage-Villes construites sur des volcans éteints
 Aden
@@ -55592,10 +54040,6 @@ Suite de Fibonacci
 Tore
 Triangle de Pascal
 Variété de Calabi-Yau
-
-
-
-
 
 EXPERT-Animaux qui vivent dans les volcans ou zones géothermiques
 Bactérie extrêmophile
@@ -55710,7 +54154,6 @@ Saxifrage
 Sédum
 Silène des rochers
 
-
 Histoire et politique-Civilisations disparues d’Asie
 Annam
 Funant
@@ -55744,8 +54187,6 @@ Shammuramat
 Tomyris
 Zénobie
 
-
-
 Histoire et politique-Batailles navales de l’Antiquité
 Actium
 Arginuses
@@ -55759,8 +54200,6 @@ Nauloque
 Salamine
 Salamine de Chypre
 Sybotas
-
-
 
 Histoire et politique-Personnages historiques morts dans des circonstances mystérieuses
 Agnès Sorel
@@ -55940,7 +54379,6 @@ Samovar
 Socle
 Yuzamashi
 
-
 Vocabulaire-Mots français d’origine gauloise
 Alouette
 Arpent
@@ -56057,10 +54495,6 @@ S'étirer
 Traîner
 Traînailler
 
-
-
-
-
 Vocabulaire-Mots français qui viennent du théâtre
 Amphitryon
 Brigadier
@@ -56126,7 +54560,6 @@ Rott
 Smetana
 Wagner
 Webern
-
 
 Géographie et voyage-Villes construites sur plusieurs îles reliées entre elles
 Abu Dhabi
@@ -56288,7 +54721,6 @@ Deep Blue Sea
 Underwater
 Leviathan
 Abyss
-Underwater
 Cloverfield
 Anaconda
 Lake Placid
@@ -56426,8 +54858,6 @@ Goyave
 Yuzu
 Cranberry
 Physalis
-
-
 
 Science-Parties de l'oeil
 Choroïde
@@ -56709,12 +55139,10 @@ Poivre
 Tomates
 Vive
 Zeste d'orange
-Ail
 Bouillon
 Croûtons
 Jaune d'oeuf
 Piment
-Safran
 
 Géographie et voyage-Pays dont le nom contient un Y
 Libye
@@ -56761,15 +55189,15 @@ Bouledogue Français
 Pinscher Nain
 Cavalier King Charles
 Spitz Nain
-Papillon  
-Teckel  
-Boston Terrier  
-Coton de Tuléar  
-Lhassa Apso  
-Welsh Corgi Pembroke  
-Jack Russell Terrier  
-West Highland White Terrier  
-Border Terrier  
+Papillon
+Teckel
+Boston Terrier
+Coton de Tuléar
+Lhassa Apso
+Welsh Corgi Pembroke
+Jack Russell Terrier
+West Highland White Terrier
+Border Terrier
 Griffon Bruxellois
 
 Nature-Race de grands chiens
@@ -56783,15 +55211,15 @@ Lévrier Irlandais
 Bernois
 Rottweiler
 Barzoï
-Berger d’Asie Centrale  
-Dogue Allemand  
-Dogue de Bordeaux  
-Kuvasz  
-Tosa Inu  
-Berger du Caucase  
-Bouvier des Flandres  
-Chien de montagne des Pyrénées  
-Akita Inu  
+Berger d’Asie Centrale
+Dogue Allemand
+Dogue de Bordeaux
+Kuvasz
+Tosa Inu
+Berger du Caucase
+Bouvier des Flandres
+Chien de montagne des Pyrénées
+Akita Inu
 Chien-loup tchécoslovaque
 
 Géographie et voyage-Capitales situées en altitude
@@ -56874,8 +55302,6 @@ Duisbourg
 Arnhem
 Rotterdam
 
-
-
 Géographie et voyage-Lacs des Pyrénées
 Ayous
 Gaube
@@ -56934,19 +55360,6 @@ Puy de Dôme
 Mont Mézenc
 Pierre-sur-Haute
 
-Géographie et voyage-Villes traversées par le Danube
-Ulm
-Ratisbonne
-Passau
-Linz
-Vienne
-Bratislava
-Budapest
-Vukovar
-Belgrade
-Roussé
-Galati
-
 Géographie et voyage-Archipels de l'océan Pacifique
 Galápagos
 Hawaï
@@ -56965,17 +55378,6 @@ Gers
 Lot
 Save
 Tarn
-
-Géographie et voyage-Lacs d'Amérique du Nord
-Supérieur
-Michigan
-Huron
-Érié
-Ontario
-Grand Lac de l'Ours
-Grand Lac de l'Esclave
-Winnipeg
-Winnipegosis
 
 Géographie et voyage-Principaux sommets du Jura
 Crêt de la Neige
@@ -57008,10 +55410,6 @@ Graciosa
 Flores
 Corvo
 
-
-
-
-
 Géographie et voyage-Plus hautes chutes d'eau du monde
 Salto Ángel
 Tugela Falls
@@ -57021,7 +55419,6 @@ Yumbilla
 Victoria
 Niagara
 Iguazú
-
 
 Géographie et voyage-Affluents du Rhin
 Main
@@ -57033,8 +55430,6 @@ Sieg
 Ruhr
 Lippe
 Ill
-
-
 
 Géographie et voyage-Sommets du massif des Alpes hors France
 Cervin
@@ -57056,9 +55451,6 @@ Saint-Louis
 Memphis
 Baton Rouge
 La Nouvelle-Orléans
-
-
-
 
 Géographie et voyage-Villes de la Hanse
 Lübeck
@@ -57082,19 +55474,6 @@ Everglades
 Arches
 Acadia
 
-Géographie et voyage-Pays traversés par l'Équateur
-Équateur
-Colombie
-Brésil
-Gabon
-Congo
-République démocratique du Congo
-Ouganda
-Kenya
-Somalie
-Indonésie
-Kiribati
-
 Géographie et voyage-Sommets célèbres de Corse
 Monte Cinto
 Monte Rotondo
@@ -57103,18 +55482,6 @@ Monte Renoso
 Monte Incudine
 Paglia Orba
 Capu Tafunatu
-
-Géographie et voyage-Villes traversées par la Loire
-Roanne
-Nevers
-Orléans
-Blois
-Amboise
-Tours
-Saumur
-Angers
-Nantes
-Saint-Nazaire
 
 Géographie et voyage-Mers bordant la Russie
 Baltique
@@ -57249,8 +55616,6 @@ Service lifté
 Contre-top
 Side-spin
 
-
-
 Sports et jeux-Gestes techniques du handball
 Dribble
 Roulette
@@ -57322,9 +55687,6 @@ Bracelet
 Cible
 Plumes
 
-
-
-
 Sports et jeux-Accessoires de boxe
 Gants
 Casque
@@ -57336,8 +55698,6 @@ Bouclier
 Sac de frappe
 Coquille
 Chaussures
-
-
 
 Sports et jeux-Objets du baseball
 Batte
@@ -57423,30 +55783,6 @@ Maradona
 Lewis
 Schumacher
 
-Science-Types de réactions chimiques
-Oxydation
-Réduction
-Neutralisation
-Précipitation
-Hydrolyse
-Combustion
-Polymérisation
-Décomposition
-Substitution
-Addition
-
-Science-Types de roches
-Magmatiques
-Volcaniques
-Plutoniques
-Métamorphiques
-Sédimentaires
-Grès
-Basalte
-Granite
-Marbre
-Schiste
-
 Science-Grands biologistes
 Darwin
 Lamarck
@@ -57529,7 +55865,6 @@ Schumann
 Sheller
 Benador
 Le Corre
-Ysé
 
 Noms et prénoms-Personnalités portant le prénom Damien
 Saez
@@ -57542,8 +55877,6 @@ Fouquet
 Lafargue
 Letulle
 Tarel
-
-
 
 Noms et prénoms-Personnalités portant le prénom Florent
 Pagny
@@ -57615,7 +55948,7 @@ Sextidi
 Septidi
 Octidi
 Nonidi
-Décadi 
+Décadi
 
 Histoire et politique-Grands traités de l’Antiquité
 Kadesh
@@ -57736,8 +56069,6 @@ Suvorov
 Napoléon
 Rommel
 Giáp
-
-
 
 Histoire et politique-Grands complots de l’Antiquité
 Harmodios
@@ -57887,7 +56218,6 @@ Monteur
 Étalonneur
 Chargé de post-production
 VFX Artist
-Ventouseur
 
 EXPERT-Champions historiques de l’escrime (masculins)
 Romankov
@@ -57942,8 +56272,6 @@ Shavdatuashvili
 Khalmurzaev
 Takamatsu
 Saito
-Riner
-Parisi
 Douillet
 Benboudaoud
 Clerget
@@ -57969,10 +56297,6 @@ Malonga
 Polling
 Kuziutina
 Tachimoto
-Agbegnenou
-Decosse
-Malonga
-Gneto
 Gneto
 Andéol
 Emane
@@ -57992,7 +56316,6 @@ Indre-et-Loire
 Maine-et-Loire
 Loire-Atlantique
 
-
 Géographie et voyage-Départements bordés ou traversés par le Rhône
 Valais
 Haute-Savoie
@@ -58005,7 +56328,6 @@ Ardèche
 Gard
 Vaucluse
 Bouches-du-Rhône
-
 
 Géographie et voyage-Départements bordés ou traversés par la Saône
 Vosges
@@ -58116,11 +56438,6 @@ Pois chiches
 Patate douce
 Épinards
 
-
-
-
-
-
 Vie quotidienne-Électroménager de cuisine
 Robot multifonction
 Mixeur
@@ -58155,7 +56472,6 @@ Stérilisateur de bocaux
 Balance de cuisine
 Scelleuse sous vide
 Plaque vitro-céramique
-
 
 Vie quotidienne-Émotions humaines
 Joie
@@ -58208,14 +56524,6 @@ Chou kale
 Fraise
 Avocat
 Banane
-
-
-
-
-
-
-
-
 
 Vie quotidienne-Consommables de cuisine
 Papier cuisson
@@ -58299,7 +56607,6 @@ Nettoyage
 Courses
 Cuisine
 
-
 Culture-Écrivains africains francophones
 Kourouma
 Senghor
@@ -58348,8 +56655,6 @@ Hedebrant
 Hassel
 Boussnina
 Kaas
-
-
 
 Géographie et voyage-Atolls célèbres
 Bikini
@@ -58402,8 +56707,6 @@ Forêt méditerranéenne
 Marécage
 Haute montagne
 
-
-
 Géographie et voyage-Cités portuaires historiques
 Alexandrie
 Carthage
@@ -58437,10 +56740,6 @@ Bagargui
 Spandelles
 Menté
 Port de Balès
-
-
-
-
 
 Géographie et voyage-Montagnes sacrées
 Kailash
@@ -58493,11 +56792,6 @@ Trieste
 Anvers
 Rotterdam
 
-
-
-
-
-
 Histoire et politique-Batailles décisives de l’Antiquité orientale
 Qadesh
 Megiddo
@@ -58532,12 +56826,6 @@ Venise
 Gênes
 Florence
 
-
-
-
-
-
-
 Histoire et politique-Dissidents politiques du XXe siècle
 Soljenitsyne
 Sakharov
@@ -58555,8 +56843,6 @@ Sinyavsky
 Wallenberg
 Wei Jingsheng
 
-
-
 Histoire et politique-Exploratrices célèbres (noms de famille)
 David-Néel
 Bell
@@ -58573,7 +56859,6 @@ Pfeiffer
 Tabei
 Maillart
 Fossey
-
 
 Histoire et politique-Philosophes antiques
 Socrate
@@ -58743,8 +57028,6 @@ Houphouët
 Senghor
 Nkrumah
 
-
-
 Histoire et politique-Batailles navales
 Actium
 Salamine
@@ -58780,7 +57063,6 @@ North
 Schumpeter
 Tirole
 Allais
-
 
 Histoire et politique-Réformateurs sociaux
 Owen
@@ -58855,8 +57137,6 @@ Bonnets rouges
 Poujadisme
 Gilets jaunes
 
-
-
 Histoire et politique-Écrivains politiques français
 Montesquieu
 Rousseau
@@ -58905,8 +57185,6 @@ Joffre
 Leclerc
 De Lattre
 
-
-
 Histoire et politique-Ministres de Louis XIV
 Colbert
 Louvois
@@ -58919,8 +57197,7 @@ Chamillart
 Beauvilliers
 Torcy
 
-
-Culture‑Écrivains français nés entre 1800 et 1820
+Culture-Écrivains français nés entre 1800 et 1820
 Balzac
 Mérimée
 Vigny
@@ -58932,7 +57209,7 @@ Lamartine
 Sainte‑Beuve
 Dumas
 
-Culture‑Écrivains français nés entre 1820 et 1840
+Culture-Écrivains français nés entre 1820 et 1840
 Flaubert
 Baudelaire
 Leconte de Lisle
@@ -58944,7 +57221,7 @@ Zola
 Mallarmé
 Vallès
 
-Culture‑Écrivains français nés entre 1840 et 1860
+Culture-Écrivains français nés entre 1840 et 1860
 France
 Renard
 Mirbeau
@@ -58956,7 +57233,7 @@ Rosny
 Mendès
 Bloy
 
-Culture‑Écrivains français nés entre 1860 et 1880
+Culture-Écrivains français nés entre 1860 et 1880
 Proust
 Colette
 Leblanc
@@ -58968,7 +57245,7 @@ Benoit
 Carco
 Giraudoux
 
-Culture‑Écrivains français nés entre 1880 et 1900
+Culture-Écrivains français nés entre 1880 et 1900
 Romains
 Saint‑Exupéry
 Bernanos
@@ -58980,7 +57257,7 @@ Cocteau
 Malraux
 Morand
 
-Culture‑Écrivains français nés entre 1900 et 1920
+Culture-Écrivains français nés entre 1900 et 1920
 Vercors
 Queneau
 Yourcenar
@@ -58997,7 +57274,7 @@ Aragon
 Artaud
 Breton
 
-Culture‑Écrivains français nés entre 1920 et 1940
+Culture-Écrivains français nés entre 1920 et 1940
 Le Clézio
 Modiano
 Perec
@@ -59011,7 +57288,7 @@ Genet
 d’Ormesson
 Tournier
 
-Culture‑Écrivains français nés entre 1940 et 1960
+Culture-Écrivains français nés entre 1940 et 1960
 Houellebecq
 Carrère
 Nothomb
@@ -59023,7 +57300,7 @@ Quignard
 Besson
 NDiaye
 
-Culture‑Poètes français nés entre 1800 et 1820
+Culture-Poètes français nés entre 1800 et 1820
 Hugo
 Lamartine
 Vigny
@@ -59031,15 +57308,14 @@ Nerval
 Barbey d’Aurevilly
 Sainte‑Beuve
 
-Culture‑Poètes français nés entre 1820 et 1840
+Culture-Poètes français nés entre 1820 et 1840
 Baudelaire
 Leconte de Lisle
 Verlaine
 Rimbaud
 Mallarmé
 
-
-Culture‑Poètes français nés entre 1840 et 1860
+Culture-Poètes français nés entre 1840 et 1860
 Claudel
 Mendès
 Bloy
@@ -59047,7 +57323,7 @@ Verhaeren
 Rollinat
 Samain
 
-Culture‑Poètes français nés entre 1860 et 1880
+Culture-Poètes français nés entre 1860 et 1880
 Valéry
 Péguy
 Segalen
@@ -59055,7 +57331,7 @@ Saint‑John Perse
 Jammes
 Apollinaire
 
-Culture‑Poètes français nés entre 1880 et 1900
+Culture-Poètes français nés entre 1880 et 1900
 Cendrars
 Supervielle
 Aragon
@@ -59063,7 +57339,7 @@ Breton
 Éluard
 Cocteau
 
-Culture‑Poètes français nés entre 1900 et 1920
+Culture-Poètes français nés entre 1900 et 1920
 Gracq
 Char
 Ponge
@@ -59071,7 +57347,7 @@ Tardieu
 Fargue
 Michaux
 
-Culture‑Poètes français nés entre 1920 et 1940
+Culture-Poètes français nés entre 1920 et 1940
 Perec
 Butor
 Bonnefoy
@@ -59079,7 +57355,7 @@ Jaccottet
 Du Bouchet
 Deguy
 
-Culture‑Poètes français nés entre 1940 et 1960
+Culture-Poètes français nés entre 1940 et 1960
 Roubaud
 Hocquard
 Albarracin
@@ -59256,7 +57532,7 @@ Mulot
 Manchot
 Cabot
 
-Vocabulaire‑Synonymes familiers ou argotiques de "enfant"
+Vocabulaire-Synonymes familiers ou argotiques de "enfant"
 Mioche
 Gamin
 Lardon
@@ -59629,8 +57905,6 @@ Bolivie
 Haïti
 République dominicaine
 Oman
-
-
 
 Culture-Pays dont le drapeau contient des bandes diagonales
 Jamaïque
@@ -60385,7 +58659,6 @@ Vie quotidienne-Objets et Mobilier (E-G)
 Enclume
 Encrier
 Enveloppe
-Enclume
 Épingle
 Éponge
 Escabeau
@@ -60715,8 +58988,6 @@ Soupape
 Spatule
 Sphère
 Spirale
-Socle
-Sommier
 Stabilisateur
 Statue
 Store
@@ -60906,7 +59177,6 @@ Xylocope
 Yponomeute
 Zygène
 
-
 Culture-Mythologies et Divinités (A-C)
 Apollon
 Arès
@@ -61065,7 +59335,6 @@ Surf
 Tennis
 Volleyball
 
-
 Vie quotidienne-Transports et véhicules (A-F)
 Aéroglisseur
 Aéronef
@@ -61116,8 +59385,6 @@ Pick-up
 Planeur
 Quad
 
-
-
 Vie quotidienne-Transports et véhicules (S-Z)
 Scooter
 Segway
@@ -61141,7 +59408,6 @@ Yacht
 Yawl
 Yole
 Zodiac
-
 
 Vie quotidienne-Meubles et objets de maison (A-F)
 Armoire
@@ -61214,7 +59480,6 @@ Ventilateur
 Verre
 Vaisselle
 
-
 Vie quotidienne-Boissons (A-F)
 Açaï
 Agua fresca
@@ -61278,7 +59543,6 @@ Vin
 Whisky
 Vodka
 
-
 Culture-Monnaies (A-C)
 Afghani
 Baht
@@ -61338,7 +59602,6 @@ Vatu
 Won
 Yuan
 Zloty
-
 
 Nature-Fleurs (A-C)
 Acacia
@@ -61475,7 +59738,6 @@ Vert
 Violet
 Zinzolin
 
-
 Science-Formes géométriques (A-C)
 Arc
 Arc de cercle
@@ -61523,8 +59785,6 @@ Trapèze
 Triangle
 Volume
 
-
-
 Vie quotidienne-Récipients contenant du liquide (A-C)
 Amphore
 Arrosoir
@@ -61567,7 +59827,6 @@ Verre
 Verre mesureur
 Vase
 
-
 Nature-Forêts et types de végétation
 Bocage
 Brousse
@@ -61599,7 +59858,6 @@ Taïga
 Toundra
 Tourbière
 
-
 Vocabulaire-Mots se terminant par ÈGE
 Cortège
 Liège
@@ -61612,10 +59870,8 @@ Collège
 Protège
 Sacrilège
 Arpège
-Cortège
 Florilège
 Grège
-
 
 Vocabulaire-Mots en -AIE désignant une plantation
 Aulnaie
@@ -61655,7 +59911,6 @@ Flori
 Fungi
 Hélici
 Horti
-Horti
 Lact
 Lacto
 Lombri
@@ -61671,7 +59926,7 @@ Capri
 Bovi
 Apici
 
-Vocabulaire–Bases lexicales précédant le suffixe PHAGE (A–Z)
+Vocabulaire-Bases lexicales précédant le suffixe PHAGE (A-Z)
 Anthropo
 Bacterio
 Copro
@@ -61698,7 +59953,7 @@ Viro
 Xylo
 Zoo
 
-Vocabulaire–Bases lexicales précédant le suffixe PHILE (A–C)
+Vocabulaire-Bases lexicales précédant le suffixe PHILE (A-C)
 Acido
 Anglo
 Audio
@@ -61710,8 +59965,7 @@ Chromo
 Cryo
 Cyno
 
-
-Vocabulaire–Bases lexicales précédant le suffixe PHILE (D–P)
+Vocabulaire-Bases lexicales précédant le suffixe PHILE (D-P)
 Dermo
 Franco
 Halo
@@ -61725,14 +59979,14 @@ Phono
 Pluvio
 Psycho
 
-Vocabulaire–Bases lexicales précédant le suffixe PHILE (Q–Z)
+Vocabulaire-Bases lexicales précédant le suffixe PHILE (Q-Z)
 Saxo
 Techno
 Thermo
 Xéno
 Zoo
 
-Vocabulaire–Bases lexicales précédant le suffixe PHOBE (A–C)
+Vocabulaire-Bases lexicales précédant le suffixe PHOBE (A-C)
 Acro
 Agora
 Ailuro
@@ -61742,7 +59996,7 @@ Bronto
 Claustro
 Cyno
 
-Vocabulaire–Bases lexicales précédant le suffixe PHOBE (D–N)
+Vocabulaire-Bases lexicales précédant le suffixe PHOBE (D-N)
 Entomo
 Germo
 Glosso
@@ -61752,7 +60006,7 @@ Hydro
 Noso
 Nycto
 
-EXPERT–Bases lexicales précédant le suffixe PHOBE (O–Z)
+EXPERT-Bases lexicales précédant le suffixe PHOBE (O-Z)
 Photo
 Pyro
 Socio
@@ -61761,7 +60015,7 @@ Thanato
 Xeno
 Zoo
 
-Vocabulaire–Bases lexicales précédant le suffixe LOGUE (A–C)
+Vocabulaire-Bases lexicales précédant le suffixe LOGUE (A-C)
 Anthropo
 Archeo
 Astro
@@ -61771,7 +60025,7 @@ Cardio
 Cine
 Cyto
 
-Vocabulaire–Bases lexicales précédant le suffixe LOGUE (D–P)
+Vocabulaire-Bases lexicales précédant le suffixe LOGUE (D-P)
 Dermo
 Eco
 Etho
@@ -61786,7 +60040,7 @@ Pedo
 Philo
 Psycho
 
-Vocabulaire–Bases lexicales précédant le suffixe LOGUE (Q–Z)
+Vocabulaire-Bases lexicales précédant le suffixe LOGUE (Q-Z)
 Sexo
 Socio
 Tauto
@@ -61796,7 +60050,7 @@ Uro
 Viro
 Zoo
 
-Vocabulaire–Bases lexicales précédant le suffixe MANIE (A–C)
+Vocabulaire-Bases lexicales précédant le suffixe MANIE (A-C)
 Acido
 Biblio
 Bronto
@@ -61804,7 +60058,7 @@ Cine
 Clepto
 Cryo
 
-Vocabulaire–Bases lexicales précédant le suffixe MANIE (D–M)
+Vocabulaire-Bases lexicales précédant le suffixe MANIE (D-M)
 Décalco
 Demo
 Dipso
@@ -61817,7 +60071,7 @@ Megalo
 Mono
 Mytho
 
-Vocabulaire–Bases lexicales précédant le suffixe MANIE (N–Z)
+Vocabulaire-Bases lexicales précédant le suffixe MANIE (N-Z)
 Nympho
 Oniro
 Phono
@@ -61827,7 +60081,7 @@ Tele
 Xeno
 Zoo
 
-Vocabulaire–Bases lexicales précédant le suffixe CIDE (A–C)
+Vocabulaire-Bases lexicales précédant le suffixe CIDE (A-C)
 Acaro
 Algo
 Bacterio
@@ -61840,7 +60094,7 @@ Insecto
 Infanti
 Larvi
 
-Vocabulaire–Bases lexicales précédant le suffixe CIDE (D–P)
+Vocabulaire-Bases lexicales précédant le suffixe CIDE (D-P)
 Matri
 Nemati
 Ovi
@@ -61854,10 +60108,7 @@ Spermi
 Termiti
 Viro
 
-
-
-
-Vocabulaire–Lexique d'économie
+Vocabulaire-Lexique d'économie
 Action
 Banque
 Bourse
@@ -61944,7 +60195,6 @@ Copland
 Corelli
 Czerny
 
-
 Culture-Compositeurs de musique Classique (D-H)
 Debussy
 Delibes
@@ -61970,7 +60220,6 @@ Hindemith
 Holst
 Honegger
 Humperdinck
-
 
 Culture-Compositeurs de musique Classique (I-P)
 Ibert
@@ -62121,7 +60370,6 @@ Leconte de Lisle
 Lemaitre
 Levet
 
-
 Culture-Poètes français (M-R)
 Maeterlinck
 Mallarmé
@@ -62196,8 +60444,7 @@ Se carapater
 Se sauver
 Détaler
 Claquer la porte
-Décaniller 
-
+Décaniller
 
 Vocabulaire-Bases lexicales précédant le suffixe -THÉRAPIE
 Aroma
@@ -62269,7 +60516,6 @@ Clep
 Klep
 Tyranno
 Polito
-
 
 Vocabulaire-Bases lexicales précédant le suffixe -MANCIE
 Aéro
@@ -62350,7 +60596,6 @@ Thalasso
 Thanato
 Xéno
 Zoopho
-
 
 Vocabulaire-Bases lexicales précédant le suffixe -NYME
 Acro
@@ -62736,7 +60981,7 @@ Nouvelle-Zélande
 Angleterre
 États-Unis
 
-Vie quotidienne‑Marques et types de biscuits
+Vie quotidienne-Marques et types de biscuits
 Barquette
 Barquette 3 Chatons
 Barquillo
@@ -62786,7 +61031,7 @@ Tchécoslovaquie
 URSS
 Yougoslavie
 
-Sports et jeux-Pays ayant remporté le Concours général  de Gymnastique femmes aux JO
+Sports et jeux-Pays ayant remporté le Concours général de Gymnastique femmes aux JO
 Allemagne
 Brésil
 États-Unis
@@ -62884,7 +61129,6 @@ Malaisie
 Cambodge
 Japon
 Tonga
-
 
 Culture-Indiens d'Amérique du Nord
 Cheyenne
@@ -63048,7 +61292,6 @@ Conforama
 Boulanger
 Electro Dépôt
 
-
 Vocabulaire-Adjectifs en ON
 Bon
 Con
@@ -63064,7 +61307,6 @@ Grognon
 Luron
 Bougon
 Ronchon
-Grognon
 
 Vocabulaire-Adjectifs en OT
 Jeunot
@@ -63084,7 +61326,6 @@ Gourmand
 Marchand
 Friand
 
-
 Vocabulaire-Adjectifs en AN
 Afghan
 Anglican
@@ -63094,7 +61335,6 @@ Persan
 Paysan
 Valaisan
 Rouan
-
 
 Science-Les statistiques
 Moyenne
@@ -63217,7 +61457,6 @@ Mayet‑de‑Montagne
 Creusot
 Cateau-Cambrésis
 
-
 Vocabulaire-Adjectifs en IME
 Sublime
 Intime
@@ -63229,7 +61468,6 @@ Ultime
 Infime
 Pusillanime
 Unanime
-
 
 Vocabulaire-Jours de la semaine en italien
 Lunedì
@@ -63248,7 +61486,6 @@ Jueves
 Viernes
 Sábado
 Domingo
-
 
 Culture-Gastronomie grecque
 Baklava
@@ -63271,7 +61508,6 @@ Taramasalata
 Tzatziki
 Tarama
 
-
 Nature-Antilopes
 Addax
 Wapiti
@@ -63291,7 +61527,6 @@ Nyala
 Sitatunga
 Bongo
 Guib harnaché
-
 
 Géographie et voyage-Pays dont le nom contient la lettre Q
 Afrique du Sud
@@ -63332,22 +61567,6 @@ Venezuela
 Zambie
 Zimbabwe
 
-Géographie et voyage-Pays dont le nom contient la lettre K
-Burkina Faso
-Danemark
-Irak
-Kazakhstan
-Kenya
-Kirghizistan
-Kiribati
-Koweït
-Ouzbékistan
-Pakistan
-Sri Lanka
-Tadjikistan
-Turkménistan
-Ukraine
-
 Géographie et voyage-Pays dont le nom contient la lettre J
 Azerbaïdjan
 Djibouti
@@ -63356,21 +61575,6 @@ Jamaïque
 Japon
 Jordanie
 Tadjikistan
-
-Géographie et voyage-Pays dont le nom contient la lettre Y
-Chypre
-Égypte
-Érythrée
-Guyana
-Kenya
-Libye
-Paraguay
-Pays-Bas
-Royaume-Uni
-Seychelles
-Syrie
-Uruguay
-Yémen
 
 Géographie et voyage-Pays dont le nom contient deux lettres identiques consécutives
 Allemagne
@@ -63479,7 +61683,6 @@ Haïti
 Jamaïque
 Koweït
 Thaïlande
-
 
 Géographie et voyage-Villes de France en ONNE
 Carcassonne
@@ -63609,48 +61812,6 @@ Laval
 Suresnes
 Stains
 
-
-Géographie et voyage-Villes françaises en 4 lettres
-Albi
-Alès
-Auch
-Bron
-Caen
-Dole
-Laon
-Lyon
-Metz
-Nice
-Rezé
-Roye
-Sens
-Sète
-Thon
-Toul
-Vire
-
-Géographie et voyage-Villes françaises en 5 lettres
-Paris
-Lille
-Reims
-Dijon
-Nîmes
-Brest
-Tours
-Rouen
-Nancy
-Cergy
-Niort
-Meaux
-Arles
-Massy
-Bondy
-Laval
-Blois
-Melun
-Arras
-Gagny
-
 Géographie et voyage-Villes françaises en 6 lettres
 Nantes
 Rennes
@@ -63752,10 +61913,10 @@ Thionville
 Villepinte
 Draguignan
 Montélimar
-Pontarlier 
+Pontarlier
 Saint-Denis
 Echirolles
-Marcoussis 
+Marcoussis
 
 Géographie et voyage-Villes françaises contenant un A et un H
 Le Havre
@@ -64492,8 +62653,6 @@ Ouganda
 République démocratique du Congo
 Saint-Vincent-et-les-Grenadines
 
-
-
 Géographie et voyage-Pays du monde contenant un D et un M
 Cambodge
 Danemark
@@ -64811,8 +62970,6 @@ Notion
 Nutrition
 Nylon
 
-
-
 Nature-Arbres à fleurs parfumées
 Acacias
 Catalpa
@@ -64868,10 +63025,6 @@ Neurobiologie
 Paléontologie
 Physiologie
 Zoologie
-
-
-
-
 
 Sports et jeux-Termes du rugby
 Arbitre
@@ -64996,22 +63149,6 @@ Sapote
 Soursop
 Yuzu
 
-Nature-Plantes qui grimpent
-Bignone
-Chèvrefeuille
-Clématite
-Glycine
-Houblon
-Jasmin
-Lierre
-Passiflore
-Pois de senteur
-Rosier grimpant
-Vigne
-Vigne vierge
-Volubilis
-Wisteria
-
 Science-Constantes mathématiques
 Catalan
 Champernowne
@@ -65028,23 +63165,6 @@ Plastic
 Silver ratio
 Tau
 Viswanath
-
-Science-Phénomènes thermiques
-Conduction
-Convection
-Cryogénie
-Dilatation
-Ébullition
-Fusion
-Givrage
-Incandescence
-Inertie
-Isothermie
-Pyrolyse
-Rayonnement
-Refroidir
-Sublimation
-Vaporisation
 
 EXPERT-Personnages de mythes océaniens
 Hina
@@ -65190,25 +63310,6 @@ Turing
 Von Neumann
 Weil
 
-
-
-Vie quotidienne-Matériaux de construction
-Acier
-Ardoise
-Béton
-Bois
-Brique
-Enduit
-Granite
-Grès
-Liège
-Lino
-Parpaing
-Plâtre
-Tuile
-Verre
-Zinc
-
 Culture-Objets de théâtre japonais
 Bunraku
 Geta
@@ -65250,23 +63351,6 @@ Portoir
 Spatule
 Tube
 Verrerie
-
-Science-Phénomènes lumineux
-Aurore
-Bioluminescence
-Diffusion
-Halo
-Iridescence
-Laser
-Luminescence
-Mirage
-Phosphorescence
-Rayon X
-Réflexion
-Réfraction
-Scintillation
-Spectre
-Stroboscope
 
 Science-Unités anciennes
 Arpent
@@ -65422,8 +63506,6 @@ Lister
 Pinel
 Semmelweis
 Vesale
-
-
 
 Vie quotidienne-Équipements d'une salle de bains
 Baignoire
@@ -65582,7 +63664,6 @@ Mensa
 Pavo
 Volans
 
-
 Culture-Auteurs de romans épistolaires
 Choderlos de Laclos
 Goethe
@@ -65592,7 +63673,6 @@ Richardson
 Rousseau
 Smollett
 Stendhal
-Richardson
 Dostoïevski
 Flaubert
 Balzac
@@ -65755,8 +63835,6 @@ Nori
 Spiruline
 Ulve
 Wakamé
-
-
 
 Science-Hormones du corps humain
 Adrénaline
@@ -66314,8 +64392,6 @@ Schnaps
 Valse
 Zinc
 
-
-
 Culture-Artistes de cabaret et music-hall français
 Arletty
 Baker
@@ -66579,8 +64655,6 @@ Spectromètre
 Thermocouple
 Voltmètre
 
-
-
 Sports et jeux-Joueurs de rugby à XV légendaires
 Blanco
 Campese
@@ -66715,7 +64789,6 @@ Détireuse
 Dévisseuse
 Disqueuse
 
-
 Vocabulaire-Mots finissant par EUSE sans équivalent en EUR ou EUX (E-J)
 Écharneuse
 Écrouteuse
@@ -66739,6 +64812,22 @@ Gravillonneuse
 Guniteuse
 Interclasseuse
 Jableuse
+Aieux
+Ceux
+Cieux
+Coulonneux
+Deux
+Entre-deux
+Freux
+Harengueux
+Iceux
+Macareux
+Mieux
+Motteux
+Pucheux
+Queux
+Rouvieux
+Vieux
 
 Vocabulaire-Mots finissant par EUSE sans équivalent en EUR ou EUX (M-V)
 Macreuse
@@ -66981,6 +65070,9 @@ Saphir
 Topaze
 Tourmaline
 Turquoise
+Émeraude
+Onyx
+Tanzanite
 
 Science-Grandes nébuleuses célèbres
 Aigle
@@ -67017,8 +65109,6 @@ WAN
 Wi-Fi
 Wimax
 
-
-
 Sports et jeux-Grands noms du cyclisme sur piste
 Bourgain
 Cavendish
@@ -67054,8 +65144,6 @@ Tachi-waza
 Uchi-mata
 Waza-ari
 
-
-
 Vie quotidienne-Gastronomie mexicaine
 Burrito
 Carnitas
@@ -67076,10 +65164,6 @@ Salsa verde
 Tamale
 Tamal
 Tostada
-
-
-
-
 
 Vocabulaire-Noms de sons et bruits précis
 Bruissement
@@ -68030,7 +66114,6 @@ Zo
 
 Vocabulaire-Bases lexicales précédées de AÉRO
 Bie
-Bie
 Braking
 Club
 Drome
@@ -68085,36 +66168,10 @@ Sbène
 Théâtre
 Tryon
 Ume
-
-Vocabulaire-Bases lexicales précédées de AMPHI
-Arthrose
-Bie
-Biose
-Bole
-Bolique
-Bolite
-Bologie
-Bologique
-Braque
-Ctyon
-Ctyonie
-Ctyonique
 Géne
-Gouri
-Gourique
-Mixie
-Neure
-Oxus
-Phile
-Pode
-Prion
 Ptère
 S
-Sbène
-Théâtre
-Tryon
 Tryonne
-Ume
 
 EXPERT-Bases lexicales précédées de TAUTO
 Chrone
@@ -68124,8 +66181,6 @@ Logique
 Logue
 Mère
 Mérie
-
-
 
 Vocabulaire-Bases lexicales précédées de HOLO
 Causte
@@ -68265,6 +66320,13 @@ Strophisme
 Strophiste
 Tonie
 Tonique
+Clysmal
+Drome
+Lan
+Logue
+Lyseur
+Rrheux
+Strophe
 
 Vocabulaire-Bases lexicales suivies de FICE
 Arti
@@ -68437,25 +66499,7 @@ Surex
 Surim
 Trans
 
-Vocabulaire-Mots finissant par EUSE sans équivalent en EUR ou EUX (E-J)
-Aieux
-Ceux
-Cieux
-Coulonneux
-Deux
-Entre-deux
-Freux
-Harengueux
-Iceux
-Macareux
-Mieux
-Motteux
-Pucheux
-Queux
-Rouvieux
-Vieux
-
-Noms et prénoms–Personnalités prénommées Pierre (A à C)
+Noms et prénoms-Personnalités prénommées Pierre (A à C)
 Aimard
 Albaladejo
 Alechinsky
@@ -68497,7 +66541,7 @@ Coffin
 Corneille
 Curie
 
-Noms et prénoms–Personnalités prénommées Pierre (D à J)
+Noms et prénoms-Personnalités prénommées Pierre (D à J)
 Dac
 Dervaux
 Desproges
@@ -68529,7 +66573,7 @@ Jeanneret
 Jolivet
 Joxe
 
-Noms et prénoms–Personnalités prénommées Pierre (K à P)
+Noms et prénoms-Personnalités prénommées Pierre (K à P)
 Kalulu
 Launay
 Larrouturou
@@ -68563,7 +66607,7 @@ Pachet
 Palmade
 Péan
 
-Noms et prénoms–Personnalités prénommées Pierre (R à Z)
+Noms et prénoms-Personnalités prénommées Pierre (R à Z)
 Rabhi
 Raffarin
 Reverdy
@@ -68586,7 +66630,6 @@ Vidal-Naquet
 Villepreux
 Wiazemsky
 Zarka
-
 
 Noms et prénoms-Personnalités prénommées Gaston
 Bachelard
@@ -68612,7 +66655,6 @@ Thorn
 Tournier
 Wahl
 Zananiri
-
 
 Vocabulaire-Faux amis anglais
 Actually
@@ -68678,8 +66720,6 @@ Pusta
 Sabre
 Tokay
 Dolman
-
-
 
 Vie quotidienne-Végétaux utilisés pour fabriquer de l'alcool
 Agave
@@ -68810,7 +66850,7 @@ Proudhon
 Sadowa
 Sedan
 Solférino
- 
+
 Histoire et politique-Guerre(s) de Cent Ans (1337-1453)
 Charles IV
 Henri V
@@ -68818,31 +66858,23 @@ Cocherel
 Jeanne d'Arc
 Verneuil
 Cravant
-
-Histoire et politique-Guerre(s) de Cent Ans (1337-1453)
 Abbeville
 Agincourt
 Azincourt
 Bourges
-Charles IV
 Charles V
 Charles VII
 Châtillon
-Cocherel
 Crécy
 Dunois
 Édouard III
 Formigny
-Henri V
-Jeanne d'Arc
 La Hire
 Orléans
 Patay
 Philippe VI
 Poitiers
 Talbot
-Verneuil
-Cravant
 
 Histoire et politique-Guerres d'Italie (1494-1559)
 Agnadel
@@ -68870,7 +66902,6 @@ Novare
 Pavie
 Sac de Rome
 Traité de Cateau-Cambrésis
-
 
 Histoire et politique-Guerres de Religion (1562-1598)
 Barthélemy
@@ -68924,7 +66955,6 @@ Steinkerque
 Turenne
 Westphalie
 
-
 Histoire et politique-Les protestants en France (1685-1789)
 Alès
 Bayle
@@ -68945,7 +66975,6 @@ Rousseau
 Temple
 Toulouse
 Voltaire
-
 
 Histoire et politique-Guerres du XVIIIe siècle
 Autriche
@@ -69074,7 +67103,6 @@ Stagflation
 Suez
 Vent des chandelles
 Yom Kippour
-
 
 Noms et prénoms-Personnalités portant le prénom Catherine
 Arditi
@@ -69241,7 +67269,6 @@ Vilar
 Yanne
 Zay
 
-
 Noms et prénoms-Personnalités prénommées Édouard
 Baer
 Balladur
@@ -69292,7 +67319,6 @@ Paul
 Rémi
 Théo
 Yann
-
 
 Culture-Peintres célèbres (A-D)
 Aivazovsky
@@ -69402,41 +67428,6 @@ Vuillard
 Watteau
 Warhol
 Whistler
-
-Géographie et voyage-La Nouvelle-Zélande
-All Blacks
-Auckland
-Christchurch
-Fiordland
-Geiser
-Hobbiton
-Kiwi
-Maori
-Milford Sound
-Opossum
-Queenstown
-Rotorua
-Ruapehu
-Tasman
-Waitangi
-Wellington
-
-Nature-Insectes pollinisateurs
-Abeille
-Andrène
-Bourdier
-Bourdon
-Cératine
-Chrysope
-Collète
-Halicte
-Lucilie
-Mégachile
-Mélitée
-Nomade
-Osmie
-Papillon
-Xylocope
 
 EXPERT-Minéraux du groupe des silicates
 Albite
@@ -69629,7 +67620,6 @@ El Lebrijano
 Enrique Morente
 Farruco
 Fosforito
-Fosforito
 Ketama
 La Niña de los Peines
 Lole Montoya
@@ -69710,26 +67700,6 @@ Selick
 Svankmajer
 Zemeckis
 
-Géographie et voyage-L'Argentine
-Boca Juniors
-Buenos Aires
-Córdoba
-Dulce de leche
-Evita
-Gaucho
-Iguazú
-Jujuy
-Maradona
-Mate
-Mendoza
-Pampa
-Patagonie
-Peronisme
-Rosario
-Salta
-Tango
-Terre de Feu
-
 Géographie et voyage-La Grèce antique
 Acropole
 Agora
@@ -69748,25 +67718,6 @@ Socrate
 Sparte
 Thessalonique
 Troie
-
-Géographie et voyage-Les Pays-Bas
-Alkmaar
-Amsterdam
-Delft
-Édam
-Gouda
-Haarlem
-La Haye
-Leiden
-Moulin à vent
-Polder
-Rembrandt
-Rotterdam
-Schiphol
-Stroopwafel
-Tulipe
-Utrecht
-Windmolen
 
 Histoire et politique-La guerre de Corée
 Armistice
@@ -69804,33 +67755,6 @@ Roland
 Surcot
 Templier
 Tournoi
-
-
-
-Nature-Pierres précieuses et semi-précieuses
-Aigue-marine
-Alexandrite
-Améthyste
-Citrine
-Corail
-Cornaline
-Diamant
-Émeraude
-Grenat
-Jade
-Lapis-lazuli
-Onyx
-Opale
-Péridot
-Rubis
-Saphir
-Tanzanite
-Topaze
-Tourmaline
-
-
-
-
 
 Science-Satellites artificiels célèbres
 Cassini
@@ -69957,25 +67881,6 @@ Turner
 Van de Velde
 Vernet
 
-Géographie et voyage-Le Pérou
-Alpaga
-Amazonie
-Arequipa
-Chicha
-Cuy
-Cuzco
-Huayna Picchu
-Inca
-Lima
-Machu Picchu
-Mochica
-Nazca
-Pisco
-Quechua
-Sol
-Titicaca
-Trujillo
-
 Histoire et politique-L'Empire ottoman
 Bosphore
 Constantinople
@@ -69992,26 +67897,6 @@ Tanzimat
 Topkapi
 Ulema
 Vizir
-
-Nature-Légumes racines et tubercules
-Betterave
-Carotte
-Cerfeuil
-Céleri-rave
-Fenouil
-Gingembre
-Manioc
-Navet
-Panais
-Patate douce
-Radis
-Raiffort
-Rutabaga
-Salsifis
-Topinambour
-Wasabi
-
-
 
 Sports et jeux-Nageurs et nageuses olympiques célèbres
 Biondi
@@ -70031,24 +67916,6 @@ Thorpe
 Torres
 Van den Hoogenband
 
-Vie quotidienne-Ustensiles de cuisine
-Autocuiseur
-Casserole
-Chinois
-Cocotte
-Cuillère
-Ecumoire
-Faitout
-Fouet
-Louche
-Mandoline
-Mortier
-Passoire
-Poêle
-Rouleau
-Spatule
-Tamis
-
 EXPERT-Auteurs de romans policiers nordiques
 Adler-Olsen
 Arnaldur Indridason
@@ -70065,27 +67932,6 @@ Mons Kallentoft
 Theorin
 Tursten
 Wahlöö
-
-Culture-Compositeurs de musique de ballet
-Adam
-Bartók
-Britten
-Chopin
-Constant
-Delibes
-Glazounov
-Khatchaturian
-Lanchbery
-Messager
-Minkus
-Prokofiev
-Pugni
-Ravel
-Saint-Saëns
-Stravinsky
-Tchaïkovski
-
-
 
 Culture-Réalisateurs de films d'horreur
 Argento
@@ -70159,25 +68005,6 @@ Pizarro
 Ponce de León
 Quesada
 Valdivia
-
-Science-Molécules odorantes courantes
-Acétone
-Aldéhyde C10
-Benzène
-Butanone
-Citral
-Eugénol
-Farnésol
-Geraniol
-Hexanal
-Ionone
-Limonène
-Menthol
-Myrcène
-Nérol
-Octanal
-Pinène
-Vanilline
 
 Culture-Architectes du mouvement Art Nouveau
 Berlage
@@ -70325,24 +68152,6 @@ Steffen
 Volonté
 Wood
 
-Culture-Auteurs de romans d'espionnage
-Ambler
-Boyd
-Buchan
-Deighton
-Fleming
-Forsyth
-Greene
-Guillou
-Higgins
-Ignatius
-Le Carré
-Lieutenant X
-Ludlum
-Macintyre
-Silva
-Vince Flynn
-
 Culture-Chanteurs de blues américains
 BB King
 Bland
@@ -70360,24 +68169,6 @@ Johnson
 Muddy Waters
 Rush
 Waters
-
-Culture-Réalisateurs italiens classiques
-Antonioni
-Bertolucci
-Comencini
-De Sica
-Fellini
-Ferreri
-Leone
-Monicelli
-Pasolini
-Pontecorvo
-Risi
-Rossellini
-Scola
-Taviani
-Visconti
-Zampa
 
 Géographie et voyage-L'Éthiopie
 Addis-Abeba
@@ -70397,44 +68188,6 @@ Massaï
 Omo
 Simien
 Tigré
-
-Géographie et voyage-La Russie
-Baïkal
-Bolchoï
-Cosmonaute
-Ermitage
-Kamtchatka
-Kремль
-Moscou
-Oural
-Permafrost
-Pouchkine
-Saint-Pétersbourg
-Sibérie
-Tolstoï
-Transsibérien
-Tsar
-Volga
-Volga
-
-Histoire et politique-La Révolution française
-Assemblée
-Bastille
-Bonaparte
-Brumaire
-Calendrier
-Charlotte Corday
-Convention
-Danton
-Directoire
-Girondins
-Guillotine
-Jacobins
-Marat
-Montagnards
-Robespierre
-Thermidor
-Vendée
 
 Nature-Poissons des grands fonds
 Baudroie
@@ -70528,8 +68281,6 @@ Op art
 Suprématisme
 Tachisme
 
-
-
 Culture-Opéras de Verdi
 Aïda
 Attila
@@ -70584,8 +68335,6 @@ Saint-Barthélemy
 Saint-Martin
 Vauclin
 Zouk
-
-
 
 Nature-Arbres fruitiers méditerranéens
 Abricotier
@@ -70873,21 +68622,6 @@ Pires
 Uchida
 Yudina
 
-Nature-Fruits jaunes
-Ananas
-Banane
-Citron
-Coing
-Kaki
-Mangue
-Melon
-Mirabelle
-Nèfle
-Pamplemousse
-Poire jaune
-Prune jaune
-Yuzu
-
 Science-Objets du quotidien en métal
 Cadenas
 Clé
@@ -70981,10 +68715,6 @@ Renard
 Serpent
 Tortue
 
-
-
-
-
 Géographie et voyage-Fleuves et rivières de France
 Allier
 Charente
@@ -71003,8 +68733,6 @@ Sarthe
 Seine
 Vienne
 Vilaine
-
-
 
 Géographie et voyage-Pays francophones
 Belgique
@@ -71029,10 +68757,6 @@ Sénégal
 Suisse
 Togo
 Tunisie
-
-
-
-
 
 Science-Corps du système solaire
 Astéroïde
@@ -71075,7 +68799,6 @@ Tir
 Tir à l'arc
 Voile
 Volleyball
-
 
 Nature-Fruits verts (chair ou peau)
 Avocat
@@ -71191,25 +68914,6 @@ Restefond
 Simplon
 Stelvio
 Tende
-
-Histoire et politique-Traités de paix célèbres
-Amiens
-Augsbourg
-Brétigny
-Cateau-Cambrésis
-Nimègue
-Osnabrück
-Paris
-Pyrenees
-Rastadt
-Ryswick
-Tilsit
-Tordesillas
-Utrecht
-Verdun
-Versailles
-Vienne
-Westphalie
 
 EXPERT-Espèces de coraux
 Acropora
@@ -71357,24 +69061,6 @@ Trutti
 Vini
 Viti
 
-Culture-Personnages de Harry Potter
-Dumbledore
-Dragard
-Granger
-Hermione
-Lupin
-Malefoy
-McGonagall
-Mondingus
-Maugrey
-Neville
-Pettigrow
-Potter
-Rogue
-Sirius
-Voldemort
-Weasley
-
 Culture-Personnages de Star Wars
 Chewbacca
 Dark Vador
@@ -71391,36 +69077,6 @@ R2D2
 Rey
 Solo
 Yoda
-
-Géographie et voyage-Pays d'Asie du Sud-Est
-Birmanie
-Brunei
-Cambodge
-Indonésie
-Laos
-Malaisie
-Myanmar
-Philippines
-Singapour
-Thaïlande
-Timor
-Vietnam
-
-Nature-Mammifères marins
-Baleine
-Béluga
-Cachalot
-Dauphin
-Dugong
-Lamantin
-Loutre marine
-Morse
-Narval
-Orque
-Otarie
-Phoque
-Rorqual
-Veau marin
 
 Sports et jeux-Postes au football
 Ailier
@@ -71611,7 +69267,6 @@ Mauritanie
 Roumanie
 Tanzanie
 Jordanie
-Albanie
 
 Géographie et voyage-Pays dont le nom se termine par O
 Congo
@@ -71849,8 +69504,6 @@ Strasbourg
 Toulouse
 Toulon
 
-
-
 Géographie et voyage-Massifs montagneux de France
 Ardennes
 Belledonne
@@ -71919,8 +69572,6 @@ Poitou
 Provence
 Saintonge
 Touraine
-
-
 
 Géographie et voyage-Territoires français d'outre-mer
 Clipperton
@@ -72072,7 +69723,6 @@ Port-Cros
 Riou
 Sanguinaires
 
-
 Géographie et voyage-Routes et chemins de pèlerinage
 Assise
 Canterbury
@@ -72122,25 +69772,6 @@ Oberalp
 Reschen
 Simplon
 Splügen
-
-Géographie et voyage-Communautés autonomes d'Espagne
-Andalousie
-Aragon
-Asturies
-Baléares
-Cantabrie
-Castille-León
-Catalogne
-Estrémadure
-Galice
-Madrid
-Murcie
-Navarre
-Pays-Basque
-Rioja
-Valence
-
-
 
 Géographie et voyage-Grandes métropoles d'Asie du Sud-Est
 Bangkok
@@ -72507,50 +70138,6 @@ Xylation
 Xyle
 Zoaire
 
-Vocabulaire-Bases lexicales précédées de CATA
-Batique
-Bolique
-Bolisme
-Bolite
-Chrèse
-Clysmal
-Clysme
-Clysmique
-Combe
-Dioptre
-Drome
-Falque
-Gène
-Genèse
-Lan
-Lase
-Lectique
-Lepsie
-Logage
-Logne
-Logue
-Lyse
-Lyseur
-Maran
-Phorèse
-Phote
-Phracte
-Plasme
-Plectique
-Plexie
-Pulte
-Racte
-Rrhal
-Rrhe
-Rrheux
-Rrhinien
-Stase
-Strophe
-Strophique
-Strophisme
-Strophiste
-Tonique
-
 Vocabulaire-Bases lexicales précédées de PYRO
 Clastique
 Corise
@@ -72588,7 +70175,6 @@ Technique
 Xène
 Xénite
 
-
 Géographie et voyage-Capitales des Balkans
 Athènes
 Belgrade
@@ -72625,7 +70211,6 @@ Montserrat
 Cluny
 Marmoutier
 Taktsang
-
 
 Géographie et voyage-États des USA (A à H)
 Alabama
@@ -73189,7 +70774,7 @@ Timoshenko
 Vatoutine
 Yamamoto
 
-Culture‑Linguistes célèbres
+Culture-Linguistes célèbres
 Austin
 Benveniste
 Bloomfield
@@ -73211,7 +70796,6 @@ Trubetzkoy
 Whorf
 Zipf
 
-
 Vocabulaire-Oeil de...
 Perdrix
 Boeuf
@@ -73222,7 +70806,7 @@ Shiva
 Dragon
 Verre
 
-Vocabulaire‑Noms d’animaux péjoratifs (appliqués à un humain)
+Vocabulaire-Noms d’animaux péjoratifs (appliqués à un humain)
 Âne
 Blaireau
 Bouc
@@ -73285,7 +70869,6 @@ Sélecteur de micro
 Tige de réglage
 Plaque de protection
 Attache-courroie
-
 
 Culture-Parties d'un violon
 Table d'harmonie
@@ -73592,7 +71175,6 @@ Chili
 Cuba
 Malte
 Panama
-Chine
 Mali
 Laos
 Bénin
@@ -73693,8 +71275,6 @@ Maroc
 Maurice
 Micronésie
 Monaco
-
-
 
 Géographie et voyage-Pays dont le nom contient un D et un L
 Bangladesh
@@ -76800,8 +74380,6 @@ Saint-Christophe-et-Niévès
 Slovénie
 Tanzanie
 
-
-
 Géographie et voyage-Pays contenant la séquence SIE
 Biélorussie
 Indonésie
@@ -76812,7 +74390,7 @@ Russie
 Sierra Leone
 Tunisie
 
-Noms et prénoms‑Personnalités dont le nom commence par Q
+Noms et prénoms-Personnalités dont le nom commence par Q
 Quétier
 Queuil
 Queneau
@@ -76825,13 +74403,11 @@ Quillard
 Quinson
 Quéré
 Quessada
-Quessada
 Querré
 Quilici
 Quiniou
 Quéréna
 Quéméner
-Quéréna
 
 Culture-Séries de la Bibliothèque Verte et Rose
 Langelot
@@ -76848,12 +74424,11 @@ Tidou
 Gnafron
 La Guille
 Bistèque
-La Guille
 Mady
 Corget
 Kafi
 
-Sports et jeux-Villes ayant ou ayant eu un Grand Prix de Formule 1
+Sports et jeux-Villes ayant ou ayant eu un Grand Prix de Formule 1
 Adélaïde
 Ain Diab
 Aintree
@@ -76928,7 +74503,6 @@ Tapir
 Toucan
 Piranha
 Manioc
-
 
 Vocabulaire-Mots d’origine polynésienne ou océanienne
 Tabou
@@ -77037,7 +74611,7 @@ Balthazar
 Nabuchodonosor
 Melchior
 
-Vie quotidienne–Objets posés sur les surfaces de la maison
+Vie quotidienne-Objets posés sur les surfaces de la maison
 Clés
 Courrier
 Télécommande
@@ -77053,7 +74627,6 @@ Masque
 Montre
 Reçu
 Bouteille d’eau
-
 
 Géographie et voyage-Départements traversés par la ligne de partage Atlantique Méditerranée
 Allier
@@ -77145,8 +74718,6 @@ Isère
 Puy-de-Dôme
 Rhône
 
-
-
 Géographie et voyage-Départements traversés par le 46e parallèle
 Allier
 Charente
@@ -77180,7 +74751,6 @@ Maine-et-Loire
 Mayenne
 Sarthe
 
-
 Géographie et voyage-Départements traversés par le 49e parallèle
 Ardennes
 Aube
@@ -77190,7 +74760,6 @@ Meuse
 Moselle
 Nord
 Pas-de-Calais
-
 
 Géographie et voyage-Départements traversés par le méridien de Greenwich
 Calvados
@@ -77235,7 +74804,6 @@ Haute-Vienne
 Lozère
 Puy-de-Dôme
 Saône-et-Loire
-
 
 Histoire et politique-Grands réformateurs religieux
 Bouddha
@@ -77316,7 +74884,6 @@ Salomon
 Solon
 Zaleucos
 Zoroastre
-
 
 Histoire et politique-Révoltes de l’Antiquité
 Bar Kokhba
@@ -77579,7 +75146,7 @@ Maxence
 Sixtine
 Sixte
 
-Vie quotidienne–Bateaux (A à C)
+Vie quotidienne-Bateaux (A à C)
 Aéroglisseur
 Allège
 Arké
@@ -77617,7 +75184,7 @@ Coutrillon
 Croiseur
 Cuach
 
-Vie quotidienne–Bateaux (D à H)
+Vie quotidienne-Bateaux (D à H)
 Dahabieh
 Day-cruiser
 Destroyer
@@ -77646,7 +75213,7 @@ Hydrofoil
 Hydroglisseur
 Hydrosport
 
-Vie quotidienne–Bateaux (I à P)
+Vie quotidienne-Bateaux (I à P)
 ICV
 Jonque
 Kano
@@ -77675,7 +75242,7 @@ Porte-avions
 Porte-conteneurs
 Prao
 
-Vie quotidienne–Bateaux (R à Z)
+Vie quotidienne-Bateaux (R à Z)
 Remorqueur
 Runabout
 Sampan
@@ -77915,7 +75482,6 @@ Zagreb
 Zaragoza
 Zurich
 
-
 Géographie et voyage-Grandes villes du monde (A à D)
 Amsterdam
 Ankara
@@ -78030,7 +75596,6 @@ Resnais
 Ducasse
 Boublil
 Doutey
-Doutey
 Beigel
 Fromager
 
@@ -78089,7 +75654,6 @@ Helen
 Helene
 Ilona
 Ilonka
-Ilona
 Alena
 Alenka
 Jelena
@@ -78098,7 +75662,6 @@ Elayne
 Elaine
 Ellen
 Elin
-Elina
 Lena
 Leni
 Nelly
@@ -78242,19 +75805,6 @@ Tesla
 Watt
 Wright
 
-Géographie et voyage-Îles françaises de Méditerranée
-Bendor
-Corse
-Cavalière
-Embiez
-Frioul
-Giens
-Levante
-Porquerolles
-Port-Cros
-Riou
-Sanguinaires
-
 Vie quotidienne-Vêtements (A à C)
 Anorak
 Babydoll
@@ -78376,7 +75926,6 @@ Congo
 Ottokar
 Picaros
 Rackham
-Ottokar
 Tournesol
 Tibet
 
@@ -78394,38 +75943,28 @@ Corse
 Belges
 Gaule
 
-
-
 Vie quotidienne-La cuisine levantine
 Falafel
 Kebab
 Tahini
 Pita
 Houmous
-
-Vie quotidienne-La cuisine levantine
 Baba ganoush
 Baklava
 Chawarma
-Falafel
 Fattoush
 Freekeh
 Halloumi
-Houmous
-Kebab
 Kofta
 Labné
 Manakish
 Mezze
 Moutabbal
-Pita
 Sfiha
 Shish taouk
 Sumac
 Taboulé
-Tahini
 Za’atar
-
 
 Géographie et voyage-Pays du Levant
 Chypre
@@ -78502,7 +76041,6 @@ Congru
 Coulpe
 Cuti
 Dia
-Escampette
 Escient
 Férir
 Fifrelin
@@ -78515,7 +76053,6 @@ Guise
 Guilledou
 Imbu
 Larigot
-Lurette
 Martel
 Mouise
 Mouron
@@ -78621,22 +76158,16 @@ Frantz
 Gaul
 Schleck
 
-Sports et jeux-Vainqueurs américains du Tour de France
+Sports et jeux-Vainqueurs non français du Tour de France
 LeMond
+Bernal
+Vingegaard
+Pogacar
 
 Sports et jeux-Vainqueurs britanniques du Tour de France
 Wiggins
 Froome
 Thomas
-
-Sports et jeux-Vainqueurs colombiens du Tour de France
-Bernal
-
-Sports et jeux-Vainqueurs danois du Tour de France
-Vingegaard
-
-Sports et jeux-Vainqueurs slovènes du Tour de France
-Pogacar
 
 Géographie et voyage-Pays producteurs de lithium
 Australie
@@ -78650,7 +76181,7 @@ Portugal
 Canada
 Mexique
 
-Géographie et voyage‑Pays producteurs d’or
+Géographie et voyage-Pays producteurs d’or
 Chine
 Australie
 Russie
@@ -78662,7 +76193,7 @@ Afrique du Sud
 Mexique
 Ouzbékistan
 
-Géographie et voyage‑Pays producteurs de nickel
+Géographie et voyage-Pays producteurs de nickel
 Indonésie
 Philippines
 Russie
@@ -78674,7 +76205,7 @@ Brésil
 États‑Unis
 Madagascar
 
-Géographie et voyage‑Pays producteurs de cobalt
+Géographie et voyage-Pays producteurs de cobalt
 République démocratique du Congo
 Indonésie
 Russie
@@ -78686,7 +76217,7 @@ Canada
 Zambie
 Maroc
 
-Géographie et voyage‑Pays producteurs d’uranium
+Géographie et voyage-Pays producteurs d’uranium
 Kazakhstan
 Canada
 Namibie
@@ -78698,7 +76229,7 @@ Chine
 États‑Unis
 Ukraine
 
-Géographie et voyage‑Pays producteurs d’argent
+Géographie et voyage-Pays producteurs d’argent
 Mexique
 Chine
 Pérou
@@ -78710,7 +76241,7 @@ Bolivie
 États‑Unis
 Argentine
 
-Géographie et voyage‑Pays producteurs de bananes
+Géographie et voyage-Pays producteurs de bananes
 Inde
 Chine
 Indonésie
@@ -78722,8 +76253,7 @@ Costa Rica
 Colombie
 Vietnam
 
-
-Géographie et voyage‑Pays producteurs de café
+Géographie et voyage-Pays producteurs de café
 Brésil
 Vietnam
 Colombie
@@ -78735,7 +76265,7 @@ Ouganda
 Pérou
 Guatemala
 
-Géographie et voyage‑Pays producteurs de cacao
+Géographie et voyage-Pays producteurs de cacao
 Côte d’Ivoire
 Ghana
 Indonésie
@@ -78747,7 +76277,7 @@ Pérou
 République dominicaine
 Papouasie‑Nouvelle‑Guinée
 
-Géographie et voyage‑Pays producteurs de blé
+Géographie et voyage-Pays producteurs de blé
 Chine
 Inde
 Russie
@@ -78759,7 +76289,7 @@ Ukraine
 Allemagne
 Australie
 
-Géographie et voyage‑Pays producteurs de maïs
+Géographie et voyage-Pays producteurs de maïs
 États‑Unis
 Chine
 Brésil
@@ -78771,7 +76301,7 @@ Indonésie
 France
 Afrique du Sud
 
-Géographie et voyage‑Pays producteurs de riz
+Géographie et voyage-Pays producteurs de riz
 Chine
 Inde
 Indonésie
@@ -78783,7 +76313,7 @@ Philippines
 Pakistan
 Cambodge
 
-Géographie et voyage‑Pays producteurs de soja
+Géographie et voyage-Pays producteurs de soja
 Brésil
 États‑Unis
 Argentine
@@ -78795,7 +76325,7 @@ Uruguay
 Bolivie
 Ukraine
 
-Géographie et voyage‑Pays producteurs de pommes de terre
+Géographie et voyage-Pays producteurs de pommes de terre
 Chine
 Inde
 Russie
@@ -78807,7 +76337,7 @@ France
 Pays‑Bas
 Pologne
 
-Géographie et voyage‑Pays producteurs de sucre (canne + betterave)
+Géographie et voyage-Pays producteurs de sucre (canne + betterave)
 Brésil
 Inde
 Chine
@@ -78819,7 +76349,7 @@ Russie
 France
 Allemagne
 
-Géographie et voyage‑Pays producteurs de thé
+Géographie et voyage-Pays producteurs de thé
 Chine
 Inde
 Kenya
@@ -78831,19 +76361,7 @@ Japon
 Argentine
 Bangladesh
 
-Géographie et voyage‑Pays producteurs de café
-Brésil
-Vietnam
-Colombie
-Indonésie
-Éthiopie
-Honduras
-Inde
-Ouganda
-Pérou
-Guatemala
-
-Géographie et voyage‑Pays producteurs d’huile de palme
+Géographie et voyage-Pays producteurs d’huile de palme
 Indonésie
 Malaisie
 Thaïlande
@@ -78855,7 +76373,7 @@ Honduras
 Brésil
 Équateur
 
-Géographie et voyage‑Pays producteurs de viande bovine
+Géographie et voyage-Pays producteurs de viande bovine
 États‑Unis
 Brésil
 Chine
@@ -78867,7 +76385,7 @@ Pakistan
 Russie
 Canada
 
-Géographie et voyage‑Pays producteurs de viande porcine
+Géographie et voyage-Pays producteurs de viande porcine
 Chine
 États‑Unis
 Allemagne
@@ -78879,7 +76397,7 @@ Philippines
 Canada
 Danemark
 
-Géographie et voyage‑Pays producteurs de viande ovine
+Géographie et voyage-Pays producteurs de viande ovine
 Chine
 Australie
 Nouvelle‑Zélande
@@ -78891,7 +76409,7 @@ Soudan
 Inde
 Pakistan
 
-Géographie et voyage‑Pays producteurs de volaille
+Géographie et voyage-Pays producteurs de volaille
 États‑Unis
 Chine
 Brésil
@@ -78903,7 +76421,7 @@ Turquie
 Thaïlande
 Argentine
 
-Géographie et voyage‑Pays producteurs de lait
+Géographie et voyage-Pays producteurs de lait
 Inde
 États‑Unis
 Chine
@@ -78915,7 +76433,7 @@ Russie
 Nouvelle‑Zélande
 Pays‑Bas
 
-Géographie et voyage‑Pays producteurs d’œufs
+Géographie et voyage-Pays producteurs d’œufs
 Chine
 États‑Unis
 Inde
@@ -78927,7 +76445,7 @@ Japon
 Turquie
 Pakistan
 
-Géographie et voyage‑Pays producteurs de laine
+Géographie et voyage-Pays producteurs de laine
 Australie
 Chine
 Nouvelle‑Zélande
@@ -78939,7 +76457,7 @@ Uruguay
 Russie
 Inde
 
-Géographie et voyage‑Pays producteurs de miel
+Géographie et voyage-Pays producteurs de miel
 Chine
 Turquie
 Argentine
@@ -78951,7 +76469,7 @@ Inde
 Espagne
 Mexique
 
-Géographie et voyage‑Pays producteurs de poisson (aquaculture)
+Géographie et voyage-Pays producteurs de poisson (aquaculture)
 Chine
 Indonésie
 Inde
@@ -78963,7 +76481,7 @@ Chili
 Philippines
 Myanmar
 
-Géographie et voyage‑Pays producteurs de crevettes (aquaculture)
+Géographie et voyage-Pays producteurs de crevettes (aquaculture)
 Inde
 Équateur
 Vietnam
@@ -78975,7 +76493,7 @@ Mexique
 Malaisie
 Philippines
 
-Géographie et voyage‑Pays producteurs de tomates
+Géographie et voyage-Pays producteurs de tomates
 Chine
 Inde
 Turquie
@@ -78987,7 +76505,7 @@ Espagne
 Brésil
 Mexique
 
-Géographie et voyage‑Pays producteurs de pommes
+Géographie et voyage-Pays producteurs de pommes
 Chine
 États‑Unis
 Pologne
@@ -78999,19 +76517,7 @@ France
 Chili
 Russie
 
-Géographie et voyage‑Pays producteurs de bananes
-Inde
-Chine
-Indonésie
-Philippines
-Brésil
-Équateur
-Guatemala
-Costa Rica
-Colombie
-Vietnam
-
-Géographie et voyage‑Pays producteurs d’oranges
+Géographie et voyage-Pays producteurs d’oranges
 Brésil
 Chine
 Inde
@@ -79023,19 +76529,7 @@ Turquie
 Italie
 Iran
 
-Géographie et voyage‑Pays producteurs de pommes de terre
-Chine
-Inde
-Russie
-Ukraine
-États‑Unis
-Bangladesh
-Allemagne
-France
-Pays‑Bas
-Pologne
-
-Géographie et voyage‑Pays producteurs d’oignons
+Géographie et voyage-Pays producteurs d’oignons
 Chine
 Inde
 Égypte
@@ -79047,7 +76541,7 @@ Bangladesh
 Russie
 Brésil
 
-Géographie et voyage‑Pays producteurs de carottes
+Géographie et voyage-Pays producteurs de carottes
 Chine
 Ouzbékistan
 Russie
@@ -79059,7 +76553,7 @@ Allemagne
 France
 Turquie
 
-Géographie et voyage‑Pays producteurs de raisins
+Géographie et voyage-Pays producteurs de raisins
 Chine
 Italie
 États‑Unis
@@ -79071,7 +76565,7 @@ Inde
 Argentine
 Iran
 
-Géographie et voyage‑Pays producteurs de mangues
+Géographie et voyage-Pays producteurs de mangues
 Inde
 Chine
 Thaïlande
@@ -79083,7 +76577,7 @@ Bangladesh
 Philippines
 Nigeria
 
-Géographie et voyage‑Pays producteurs de pastèques
+Géographie et voyage-Pays producteurs de pastèques
 Chine
 Turquie
 Inde
@@ -79095,7 +76589,7 @@ Mexique
 Espagne
 Vietnam
 
-Géographie et voyage‑Pays producteurs d’olives
+Géographie et voyage-Pays producteurs d’olives
 Espagne
 Italie
 Grèce
@@ -79107,7 +76601,7 @@ Syrie
 Portugal
 Algérie
 
-Géographie et voyage‑Pays producteurs de raisins de table
+Géographie et voyage-Pays producteurs de raisins de table
 Chine
 Italie
 États‑Unis
@@ -79119,7 +76613,7 @@ Inde
 Argentine
 Iran
 
-Géographie et voyage‑Pays producteurs de figues
+Géographie et voyage-Pays producteurs de figues
 Turquie
 Égypte
 Algérie
@@ -79130,8 +76624,9 @@ Grèce
 Tunisie
 Espagne
 Arabie saoudite
+États‑Unis
 
-Géographie et voyage‑Pays producteurs de dattes
+Géographie et voyage-Pays producteurs de dattes
 Égypte
 Arabie saoudite
 Iran
@@ -79143,7 +76638,7 @@ Oman
 Libye
 Tunisie
 
-Géographie et voyage‑Pays producteurs d’amandes
+Géographie et voyage-Pays producteurs d’amandes
 États‑Unis
 Espagne
 Iran
@@ -79155,7 +76650,7 @@ Afghanistan
 Chine
 Australie
 
-Géographie et voyage‑Pays producteurs de pistaches
+Géographie et voyage-Pays producteurs de pistaches
 Iran
 États‑Unis
 Turquie
@@ -79167,7 +76662,7 @@ Italie
 Tunisie
 Chine
 
-Géographie et voyage‑Pays producteurs de citrons
+Géographie et voyage-Pays producteurs de citrons
 Inde
 Mexique
 Argentine
@@ -79179,19 +76674,7 @@ Espagne
 Italie
 Égypte
 
-Géographie et voyage‑Pays producteurs d’oranges
-Brésil
-Chine
-Inde
-États‑Unis
-Mexique
-Espagne
-Égypte
-Turquie
-Italie
-Iran
-
-Géographie et voyage‑Pays producteurs de grenades
+Géographie et voyage-Pays producteurs de grenades
 Inde
 Iran
 Chine
@@ -79203,7 +76686,7 @@ Afghanistan
 Maroc
 Tunisie
 
-Géographie et voyage‑Pays producteurs de légumes méditerranéens (tomates, aubergines, courgettes)
+Géographie et voyage-Pays producteurs de légumes méditerranéens (tomates, aubergines, courgettes)
 Chine
 Inde
 Turquie
@@ -79215,7 +76698,7 @@ Maroc
 Algérie
 Grèce
 
-Géographie et voyage‑Pays producteurs d’acier
+Géographie et voyage-Pays producteurs d’acier
 Chine
 Inde
 Japon
@@ -79227,7 +76710,7 @@ Turquie
 Brésil
 Italie
 
-Géographie et voyage‑Pays producteurs de ciment
+Géographie et voyage-Pays producteurs de ciment
 Chine
 Inde
 Vietnam
@@ -79239,7 +76722,7 @@ Russie
 Corée du Sud
 Mexique
 
-Géographie et voyage‑Pays producteurs d’aluminium
+Géographie et voyage-Pays producteurs d’aluminium
 Chine
 Inde
 Russie
@@ -79251,7 +76734,7 @@ Australie
 États‑Unis
 Arabie saoudite
 
-Géographie et voyage‑Pays producteurs de papier
+Géographie et voyage-Pays producteurs de papier
 Chine
 États‑Unis
 Japon
@@ -79263,7 +76746,7 @@ Finlande
 Canada
 Suède
 
-Géographie et voyage‑Pays producteurs de verre
+Géographie et voyage-Pays producteurs de verre
 Chine
 Inde
 États‑Unis
@@ -79275,7 +76758,7 @@ France
 Mexique
 Brésil
 
-Géographie et voyage‑Pays producteurs de plastique
+Géographie et voyage-Pays producteurs de plastique
 Chine
 États‑Unis
 Allemagne
@@ -79287,7 +76770,7 @@ Brésil
 Russie
 Mexique
 
-Géographie et voyage‑Pays producteurs de produits chimiques
+Géographie et voyage-Pays producteurs de produits chimiques
 Chine
 États‑Unis
 Allemagne
@@ -79299,7 +76782,7 @@ Royaume‑Uni
 Brésil
 Italie
 
-Géographie et voyage‑Pays producteurs de textile
+Géographie et voyage-Pays producteurs de textile
 Chine
 Inde
 Bangladesh
@@ -79311,7 +76794,7 @@ Indonésie
 Mexique
 Italie
 
-Géographie et voyage‑Pays producteurs de chaussures
+Géographie et voyage-Pays producteurs de chaussures
 Chine
 Vietnam
 Inde
@@ -79323,7 +76806,7 @@ Mexique
 Turquie
 Italie
 
-Géographie et voyage‑Pays producteurs d’électroménager
+Géographie et voyage-Pays producteurs d’électroménager
 Chine
 États‑Unis
 Allemagne
@@ -79335,7 +76818,7 @@ Pologne
 Thaïlande
 Italie
 
-Géographie et voyage‑Pays producteurs de jus d’orange
+Géographie et voyage-Pays producteurs de jus d’orange
 Brésil
 États‑Unis
 Mexique
@@ -79347,8 +76830,7 @@ Chine
 Argentine
 Italie
 
-
-Géographie et voyage‑Pays producteurs de jus de citron
+Géographie et voyage-Pays producteurs de jus de citron
 Inde
 Mexique
 Argentine
@@ -79360,7 +76842,7 @@ Espagne
 Égypte
 Italie
 
-Géographie et voyage‑Pays producteurs de noix  
+Géographie et voyage-Pays producteurs de noix
 Chine
 États‑Unis
 Iran
@@ -79372,7 +76854,7 @@ France
 Italie
 Espagne
 
-Géographie et voyage‑Pays producteurs de noix de coco  
+Géographie et voyage-Pays producteurs de noix de coco
 Indonésie
 Philippines
 Inde
@@ -79384,7 +76866,7 @@ Thaïlande
 Mexique
 Malaisie
 
-Géographie et voyage‑Pays producteurs de bière  
+Géographie et voyage-Pays producteurs de bière
 Chine
 États‑Unis
 Brésil
@@ -79396,7 +76878,7 @@ Vietnam
 Royaume‑Uni
 Pologne
 
-Géographie et voyage‑Pays producteurs de cuir  
+Géographie et voyage-Pays producteurs de cuir
 Chine
 Inde
 Brésil
@@ -79408,7 +76890,7 @@ Bangladesh
 Vietnam
 Turquie
 
-Géographie et voyage‑Pays producteurs de chocolat  
+Géographie et voyage-Pays producteurs de chocolat
 États‑Unis
 Allemagne
 Suisse
@@ -79420,7 +76902,7 @@ Royaume‑Uni
 Canada
 Brésil
 
-Géographie et voyage‑Pays producteurs de fromage  
+Géographie et voyage-Pays producteurs de fromage
 États‑Unis
 Allemagne
 France
@@ -79432,7 +76914,7 @@ Turquie
 Égypte
 Argentine
 
-Géographie et voyage‑Pays producteurs d'eau minérale  
+Géographie et voyage-Pays producteurs d'eau minérale
 Italie
 France
 Allemagne
@@ -79444,7 +76926,7 @@ Chine
 Inde
 Brésil
 
-Géographie et voyage‑Pays producteurs de jus de pomme  
+Géographie et voyage-Pays producteurs de jus de pomme
 Chine
 États‑Unis
 Pologne
@@ -79456,7 +76938,7 @@ Italie
 Canada
 Chili
 
-Géographie et voyage‑Pays producteurs de jus de raisin  
+Géographie et voyage-Pays producteurs de jus de raisin
 Italie
 France
 Espagne
@@ -79468,7 +76950,7 @@ Portugal
 Turquie
 Chine
 
-Géographie et voyage‑Pays producteurs de cidre  
+Géographie et voyage-Pays producteurs de cidre
 Royaume‑Uni
 France
 Espagne
@@ -79480,9 +76962,7 @@ Pologne
 Australie
 Afrique du Sud
 
-
-
-Géographie et voyage‑La ville de Grenoble
+Géographie et voyage-La ville de Grenoble
 Bastille
 Belledonne
 Drac
@@ -79503,7 +76983,7 @@ Place Victor Hugo
 Rue Félix‑Poulat
 Pont de Catane
 
-Géographie et voyage‑La ville de Brest
+Géographie et voyage-La ville de Brest
 Recouvrance
 Pont de Recouvrance
 Penfeld
@@ -79524,7 +77004,7 @@ Kérinou
 Kérédern
 Plougastel‑Daoulas
 
-Géographie et voyage‑La ville de Rennes  
+Géographie et voyage-La ville de Rennes
 Parlement de Bretagne
 Place des Lices
 Thabor
@@ -79538,12 +77018,12 @@ La Poterie
 Champs‑Manceaux
 Pont de Bretagne
 Université
-Étienne Daho  
-Frédéric Bouraly  
-Armand Trousseau  
+Étienne Daho
+Frédéric Bouraly
+Armand Trousseau
 Chateaubriand
 
-Géographie et voyage‑Pays producteurs d’avocats  
+Géographie et voyage-Pays producteurs d’avocats
 Mexique
 République dominicaine
 Pérou
@@ -79555,7 +77035,7 @@ Brésil
 Chili
 Guatemala
 
-Géographie et voyage‑Pays producteurs d’ananas  
+Géographie et voyage-Pays producteurs d’ananas
 Costa Rica
 Philippines
 Thaïlande
@@ -79567,19 +77047,7 @@ Brésil
 Mexique
 Vietnam
 
-Géographie et voyage‑Pays producteurs de figues  
-Turquie
-Égypte
-Maroc
-Algérie
-Iran
-Espagne
-Syrie
-Tunisie
-États‑Unis
-Grèce
-
-Géographie et voyage‑Pays producteurs de papayes  
+Géographie et voyage-Pays producteurs de papayes
 Inde
 République dominicaine
 Brésil
@@ -79591,7 +77059,7 @@ Philippines
 Vietnam
 Kenya
 
-Géographie et voyage‑Pays producteurs de framboises  
+Géographie et voyage-Pays producteurs de framboises
 Russie
 Serbie
 États‑Unis
@@ -79603,7 +77071,7 @@ Chili
 Bosnie‑Herzégovine
 Arménie
 
-Géographie et voyage‑Pays producteurs de kiwis  
+Géographie et voyage-Pays producteurs de kiwis
 Chine
 Italie
 Nouvelle‑Zélande
@@ -79615,7 +77083,7 @@ France
 Espagne
 Portugal
 
-Géographie et voyage‑Pays producteurs de graphite  
+Géographie et voyage-Pays producteurs de graphite
 Chine
 Mozambique
 Madagascar
@@ -79627,7 +77095,7 @@ Russie
 Norvège
 Tanzanie
 
-Géographie et voyage‑Pays producteurs de potasse  
+Géographie et voyage-Pays producteurs de potasse
 Canada
 Russie
 Biélorussie
@@ -79639,7 +77107,7 @@ Jordanie
 Royaume‑Uni
 Chili
 
-Géographie et voyage‑Pays producteurs de bauxite  
+Géographie et voyage-Pays producteurs de bauxite
 Australie
 Chine
 Guinée
@@ -79651,7 +77119,7 @@ Russie
 Kazakhstan
 Vietnam
 
-Géographie et voyage‑Pays producteurs de phosphates  
+Géographie et voyage-Pays producteurs de phosphates
 Maroc
 Chine
 États‑Unis
@@ -79845,7 +77313,6 @@ Tanzanie
 Thaïlande
 Vietnam
 
-
 Géographie et voyage-Pays producteurs de moutarde
 Allemagne
 Argentine
@@ -79934,7 +77401,6 @@ Spectre d’un opérateur
 Topologie quotient
 Variété riemannienne
 
-
 Géographie et voyage-Pays dont tout le territoire est à plus de 300 m d'altitude
 Lesotho
 Andorre
@@ -79968,7 +77434,7 @@ Trouble_psychique
 Vengeance
 
 Vie quotidienne-Variétés de bananes
-Bleue 
+Bleue
 Blue Java
 Burro
 Cavendish
@@ -79999,7 +77465,6 @@ Nimier
 Pergaud
 Radiguet
 Rimbaud
-
 
 Culture-Journalistes de television des années 1970 et 1980
 Augry
@@ -80087,12 +77552,11 @@ Vrombir
 Zézayer
 Zinzinuler
 
-
 EXPERT-Pays doublement enclavés
-Lichtenstein
+Liechtenstein
 Ouzbékistan
 
-Vocabulaire-Lexique de la navigation maritime 
+Vocabulaire-Lexique de la navigation maritime
 Amure
 Ancre
 Bâbord
@@ -80119,7 +77583,7 @@ Vergue
 Voilure
 Virement
 
-Vocabulaire-La viticulture 
+Vocabulaire-La viticulture
 AOC
 Ampélographie
 Assemblage
@@ -80146,7 +77610,7 @@ Vendange tardive
 Vinification
 Vigneron
 
-Vocabulaire-Lexique de la pêche 
+Vocabulaire-Lexique de la pêche
 Appât
 Ardillon
 Bas de ligne
@@ -80461,7 +77925,7 @@ Callaghan
 Thatcher
 Major
 
-Histoire et politique-Présidents des États‑Unis du XXe siècle
+Histoire et politique-Présidents des États-Unis du XXe siècle
 McKinley
 Roosevelt
 Taft
@@ -80469,7 +77933,6 @@ Wilson
 Harding
 Coolidge
 Hoover
-Roosevelt
 Truman
 Eisenhower
 Kennedy
@@ -80518,7 +77981,6 @@ Agathinos
 Archigène
 Marinos de Néapolis
 Praxagoras
-
 
 Histoire et politique-Grandes figures de l’humanisme
 Érasme
@@ -80834,28 +78296,6 @@ Yoko
 Prou
 Ajar
 
-Sports et jeux-Jeux de casino
-Roulette
-Machine à sous
-Blackjack
-Poker
-Baccara
-Craps
-Keno
-Bingo
-Vidéo‑poker
-Sic Bo
-Pai Gow
-Hold’em Texas
-Stud des Caraïbes
-Guerre au casino
-Roue de la fortune
-Mini‑roulette
-Pontoon
-Chien rouge
-Poker à trois cartes
-Let It Ride
-
 Sports et jeux-Le Backgammon
 Blot
 Frapper
@@ -81090,7 +78530,6 @@ Spruce
 Blanc
 Planchon
 
-
 Vie quotidienne-Parfums de glace (hors fruits)
 Chocolat
 Caramel
@@ -81131,7 +78570,6 @@ Massif de l’Ennedi
 Monts Nuba
 Virunga
 Monts Mandara
-
 
 Culture-Jeux télévisés français du 20e siècle
 Motus
@@ -81230,7 +78668,6 @@ Avoine
 Riz complet
 Tofu
 
-
 Vie quotidienne-Aliments riches en potassium
 Banane
 Avocat
@@ -81297,10 +78734,6 @@ Pommes de terre
 Épinards
 Cresson
 
-
-
-
-
 Vie quotidienne-Aliments chers ou de luxe
 Caviar
 Truffes
@@ -81352,7 +78785,7 @@ Délétère
 Sincère
 Prospère
 
-Histoire et politique — Pharaons
+Histoire et politique-Pharaons
 Akhenaton
 Alexandre le Grand
 Aménophis
@@ -81375,9 +78808,9 @@ Sésostris
 Séthi
 Thoutmôsis
 Toutânkhamon
-Xerxès  
+Xerxès
 
-Expert — Pharaons de l’Ancien Empire
+EXPERT-Pharaons de l’Ancien Empire
 Chepseskaf
 Djoser
 Khéops
@@ -81391,9 +78824,9 @@ Ouserkaf
 Pépi
 Sahourê
 Snéfrou
-Téti  
+Téti
 
-Histoire et politique — Pharaons du Nouvel Empire
+Histoire et politique-Pharaons du Nouvel Empire
 Aÿ
 Akhenaton
 Aménophis II
@@ -81409,7 +78842,7 @@ Thoutmôsis III
 Thoutmôsis IV
 Toutânkhamon
 
-Histoire et politique — Pharaons célèbres
+Histoire et politique-Pharaons célèbres
 Akhenaton
 Alexandre le Grand
 Aménophis
@@ -81429,7 +78862,7 @@ Sésostris
 Thoutmôsis
 Toutânkhamon
 
-Géographie et voyage‑Départements français disparus ou renommés
+Géographie et voyage-Départements français disparus ou renommés
 Mayenne-et-Loire
 Charente-Inférieure
 Seine-Inférieure
@@ -81494,8 +78927,3 @@ Bougrain-Dubourg
 Bécaud
 Distel
 Zagury
-
-
-
-
-
