@@ -1,4 +1,87 @@
+Géographie et voyage‑Pays exportateurs de chocolat  
+Allemagne
+Belgique
+Italie
+Pays‑Bas
+Pologne
+France
+États‑Unis
+Suisse
+Canada
+Royaume‑Uni
 
+Géographie et voyage‑États des USA doublement ou triplement enclavés  
+Colorado
+Dakota du Sud
+Illinois
+Indiana
+Iowa
+Kansas
+Missouri
+Nebraska
+Utah
+Wisconsin
+Wyoming
+
+Géographie et voyage‑Pays exportateurs de fromage  
+Allemagne
+Italie
+Pays‑Bas
+France
+Nouvelle‑Zélande
+Danemark
+États‑Unis
+Belgique
+Pologne
+Irlande
+
+Géographie et voyage‑Pays exportateurs d'eau minérale  
+Italie
+France
+Autriche
+Allemagne
+Belgique
+Pays‑Bas
+Pologne
+Turquie
+États‑Unis
+Espagne
+
+Géographie et voyage‑Pays exportateurs de jus de pomme  
+Chine
+Pologne
+Allemagne
+Autriche
+Italie
+Turquie
+États‑Unis
+Chili
+Ukraine
+Afrique du Sud
+
+Géographie et voyage‑Pays exportateurs de jus de raisin  
+Espagne
+Italie
+Argentine
+Chili
+États‑Unis
+Afrique du Sud
+Autriche
+Australie
+Allemagne
+France
+
+Géographie et voyage‑Pays exportateurs de cidre  
+Royaume‑Uni
+Afrique du Sud
+Suède
+Irlande
+France
+Allemagne
+Espagne
+États‑Unis
+Belgique
+Canada
 
 EXPERT-Acteurs japonais
 Asano
@@ -542,6 +625,7 @@ Bordeaux
 Boulogne-sur-Mer
 Brest
 Calais
+Dieppe
 Dunkerque
 Fos-sur-Mer
 La Rochelle
@@ -552,6 +636,30 @@ Nantes
 Nice
 Saint-Malo
 Sète
+
+Géographie et voyage-Villes françaises dont le nom contient un Q
+Blanquefort
+Carquefou
+Dunkerque
+La Queue-en-Brie
+Marquette-lez-Lille
+Quimper
+Quimperlé
+Roquebrune-Cap-Martin
+Roquebrune-sur-Argens
+Roncq
+Saint-Quentin
+Wasquehal
+Marcq-en-Baroeul
+Roquefort
+Le Grand-Quevilly
+Le Petit-Quevilly
+Villeneuve-d'Ascq
+Wasquehal
+
+
+
+
 
 Nature-Baies et petits fruits
 Airelle
@@ -1575,6 +1683,7 @@ Les Aventures de Rabbi Jacob
 Les Grandes Vacances
 Ni vu, ni connu
 Oscar
+La Zizanie
 
 Culture-Films d'Alfred Hitchcock
 Complot de famille
@@ -2179,6 +2288,62 @@ Isabeau
 Marguerite
 Marie-Antoinette
 Marie de Médicis
+
+
+Histoire et politique-Prénoms d'épouses de présidents des USA
+Martha
+Dolley
+Rachel
+Sarah
+Julia
+Lucy
+Harriet
+Frances
+Ida
+Helen
+Edith
+Florence
+Lou
+Eleanor
+Bess
+Mamie
+Jacqueline
+Lady Bird
+Pat
+Betty
+Rosalynn
+Nancy
+Barbara
+Hillary
+Laura
+Michelle
+Melania
+Jill
+
+Histoire et politique–Prénoms d'épouses ou compagnes des présidents de la Ve République
+Yvonne
+Claude
+Anne-Aymone
+Danielle
+Bernadette
+Cécilia
+Carla
+Valérie
+Brigitte
+Marie-Dominique
+
+Histoire et politique–Noms de jeune fille d'épouses des présidents de la Ve République
+Vendroux
+Chodzko
+de Brantes
+Gouze
+Chodron de Courcel
+Ciganer-Albéniz
+Bruni Tedeschi
+Massonneau
+Trogneux
+Culioli
+
 
 Nature-Algues et plantes marines
 Fucus
@@ -3832,7 +3997,7 @@ Tango
 Voguing
 Zumba
 
-Culture-oeuvres de Shakespeare
+Culture-Oeuvres de Shakespeare
 Jules César
 La Tempête
 Le Roi Lear
@@ -7640,6 +7805,7 @@ Cannes
 Cassis
 Cognac
 Digne
+Embrun
 Grasse
 Le Havre
 Lourdes
@@ -8182,6 +8348,7 @@ Biélorussie
 Lituanie
 Russie
 République tchèque
+Tchéquie
 Slovaquie
 Ukraine
 
@@ -8393,6 +8560,7 @@ Arts
 Invalides
 Pont-Neuf
 Pont-au-Double
+Saint-Michel
 
 Géographie et voyage-Provinces et territoires du Canada
 Alberta
@@ -8535,6 +8703,9 @@ Louis Blanc
 Louise Michel
 Marx Dormoy
 Pierre et Marie Curie
+Gambetta
+Barbès
+Lamarck
 
 
 
@@ -9722,6 +9893,9 @@ Néron
 Tibère
 Trajan
 Vespasien
+Titus
+Domitien
+Dèce
 
 Histoire et politique-Etats fédéraux
 Afrique du Sud
@@ -10458,19 +10632,7 @@ Napoléon
 Newton
 Shakespeare
 
-Histoire et politique-Pharaons de l'Égypte antique
-Akhenaton
-Aménophis
-Chéops
-Cléopâtre
-Hatshepsout
-Khéphren
-Mykérinos
-Néfertiti
-Ramsès II
-Thoutmosis
-Toutânkhamon
-Xerxès
+
 
 Histoire et politique-Premiers ministres de la Ve République
 Balladur
@@ -12811,6 +12973,19 @@ Bancoule
 Santal
 Cola
 
+Vocabulaire-Boîte à...
+Idées
+Malices
+Clés
+Gants
+Outils
+Bijoux
+Lettres
+Camembert
+Chaussures
+Biscuits
+Musique
+
 Vocabulaire-Pomme de ...
 Terre
 Pin
@@ -14749,7 +14924,6 @@ Chirac
 Debussy
 François
 Jade
-Jade
 Lelouch
 Lévi-Strauss
 Monet
@@ -16008,7 +16182,7 @@ Réfrigérateur
 Téléphone
 Télévision
 
-Science-Inventions révolutionnaires
+Science-Inventions qui ont changé le monde
 Automobile
 Avion
 Imprimerie
@@ -17837,6 +18011,8 @@ Seau et pelle
 Serviette
 Short de bain
 Tongs
+Transat
+Transatlantique
 Tuba
 Seau
 Pelle
@@ -18937,6 +19113,13 @@ Spotify
 Uber
 Waze
 Zoom
+Youtube
+Audible
+Vinted
+Lieferando
+Uber eats
+Too Good to Go
+Amazon
 
 Vie quotidienne-Articles de plongée
 Bouteille
@@ -18998,7 +19181,7 @@ Sac à provisions réutilisable
 Valise
 
 Vie quotidienne-Baies comestibles
-Argousier
+Argouse
 Aronia
 Aubépine
 Açai
@@ -19316,6 +19499,7 @@ Velcro
 Ventouse
 Vernis à ongles
 Étiquette
+Mélasse
 
 Vie quotidienne-Choses qui flottent
 Ballon
@@ -21606,14 +21790,18 @@ Bijoux anciens
 Cartes postales
 Cartes à collectionner
 Disques vinyles
+Étains
 Flacons de parfum
 Instruments de musique
 Jouets
 Livres
+Monnaies
 Montres
 Objets antiques
 Pièces de monnaie
+Pokemon
 Poupées
+Santons
 Soldats de plomb
 Souvenirs de voyage
 Timbres
@@ -22694,6 +22882,7 @@ Tronc
 Vie quotidienne-Pâtes alimentaires
 Farfalle
 Fusilli
+Gnocchi
 Lasagnes
 Linguine
 Macaroni
@@ -22719,6 +22908,8 @@ Quinoa
 Riz
 Waldorf
 Mexicaine
+Composée
+Olivier
 
 Vie quotidienne-Recettes à base d'oeufs
 Omelette
@@ -23824,8 +24015,10 @@ Crocus
 Croix
 Croque-monsieur
 Croquis
+Crotale
 Crotte
 Crottin
+Croûton
 Croyance
 
 Vocabulaire-Mots pouvant être précédés de CYBER
@@ -24422,6 +24615,7 @@ Ragot
 
 Vocabulaire-Mots finissant par GRAMME
 Anagramme
+Audiogramme
 Chronogramme
 Cryptogramme
 Diagramme
@@ -24931,9 +25125,11 @@ Moeurs
 Obsèques
 Ossements
 Pourparlers
+Représailles
 Retrouvailles
 Rillettes
 Ténèbres
+Vicissitudes
 Vivres
 
 Vocabulaire-Mots qui se lisent dans les deux sens
@@ -25219,6 +25415,7 @@ Vocabulaire-Nuances de rose
 Ancien
 Bébé
 Bonbon
+Buvard
 Cerise
 Fuchsia
 Layette
@@ -29504,6 +29701,19 @@ Strasbourg-Saint-Denis
 Nation
 Châtelet-Les Halles
 
+Géographie et voyage-Stations de métro dont le nom est celui d'une ville (française ou étrangère)
+Liège
+Anvers
+Rennes
+Rome
+Alésia
+Iéna
+Saint-Mandé
+Solférino
+Stalingrad
+Tolbiac
+Wagram
+
 Géographie et voyage-Collines de Paris
 Montmartre
 Belleville
@@ -31666,6 +31876,7 @@ Tzara
 
 Culture-Écrivains dont le nom commence par A
 Alain-Fournier
+Allais
 Amiel
 Anouilh
 Apollinaire
@@ -31988,6 +32199,7 @@ Fondeur de cloches
 Forgeron
 Gantier
 Gâcheur de plâtre
+Imagier
 Limonadier
 Maréchal-ferrand
 Moissonneur
@@ -31999,6 +32211,7 @@ Sabotier
 Tailleur de pierre
 Tisserand
 Vannier
+Ymagier
 
 EXPERT-Dieux Égyptiens
 Amon
@@ -32117,6 +32330,7 @@ Rage
 Rougeole
 Sida
 Varicelle
+Zona
 
 
 
@@ -33369,6 +33583,7 @@ Chabrier
 Charpentier
 Delibes
 Gounod
+Lalo
 Lully
 Massenet
 Messager
@@ -33485,17 +33700,7 @@ Michelet
 Pisani
 Pompidou
 
-Histoire et politique-Pharaons
-Akhenaton
-Chéops
-Cléopâtre
-Hatchepsout
-Khéphren
-Mykérinos
-Néfertiti
-Ramsès
-Thoutmôsis
-Toutânkhamon
+
 
 
 
@@ -33784,6 +33989,20 @@ Orignal
 Renne
 Wapiti
 
+
+Nature‑Cervidés
+Chevreuil
+Cerf élaphe
+Daim
+Renne
+Élan
+Orignal
+Sika
+Wapiti
+Hydropote
+Muntjac
+
+
 Nature-Oiseaux exotiques
 Ara
 Cacatoès
@@ -33794,6 +34013,8 @@ Paon
 Pélican
 Perroquet
 Toucan
+Lori
+Calao
 
 Culture-Chorégraphes français
 Angelin
@@ -34120,7 +34341,7 @@ Guinée équatoriale
 Guyana
 Guyane
 
-Culture-Romanciers britanniques
+Culture-Romanciers et romancières britanniques
 Austen
 Brontë
 Christie
@@ -34498,6 +34719,7 @@ Bulot
 Calmar
 Coque
 Couteau
+Huître
 Moule
 Ormeau
 Poulpe
@@ -34709,6 +34931,7 @@ Troposphere
 
 Culture-Pianistes classiques
 Argerich
+Arrau
 Ashkenazy
 Barenboim
 Brendel
@@ -35520,22 +35743,7 @@ Monticelli
 Isabey
 Huet
 
-EXPERT-Pharaons de l'Ancien Empire
-Khéops
-Khéphren
-Mykérinos
-Djoser
-Snéfrou
-Ounâs
-Téti
-Pépi
-Menkaouhor
-Sahourê
-Néferirkarê
-Chepseskaf
-Ouserkaf
-Niouserrê
-Menkaourê
+
 
 EXPERT-Sculpteurs de la Renaissance
 Michel-Ange
@@ -35741,6 +35949,7 @@ Stadtlohn
 Dessau
 Stralsund
 Arras
+Montagne Blanche
 
 EXPERT-Califes omeyyades
 Muawiya
@@ -35756,22 +35965,7 @@ Yazid II
 Ibrahim
 Yazid III
 
-Histoire et politique-Pharaons du Nouvel Empire
-Ramsès II
-Thoutmôsis III
-Hatchepsout
-Aménophis III
-Akhénaton
-Toutânkhamon
-Séthi
-Ramsès III
-Horemheb
-Aÿ
-Aménophis IV
-Ramsès IV
-Mérenptah
-Thoutmôsis IV
-Aménophis II
+
 
 Histoire et politique-Présidents de la IIIe République
 Thiers
@@ -42325,6 +42519,7 @@ Patella
 Phalange
 Talus
 Tibia
+Péroné
 
 Sports et jeux-Termes du saut d'obstacles (Équitation)
 Abord
@@ -42877,22 +43072,6 @@ Soleil
 Tulipe
 Violette
 
-Noms et prénoms-Prénoms de filles en 4 lettres
-Alix
-Anna
-Emma
-Inès
-Jade
-Léna
-Lola
-Luce
-Lula
-Maïa
-Mila
-Nina
-Rose
-Sara
-Zoé
 
 
 Vocabulaire-Mots commençant par la lettre Z
@@ -43663,6 +43842,7 @@ Polyamide
 Polyester
 Polypropylène
 Spandex
+Tergal
 Viscose
 
 Vie quotidienne-Parties de la chaussure
@@ -44293,7 +44473,6 @@ Vocabulaire-Adjectifs finissant par TAIRE
 Alimentaire
 Budgétaire
 Célibataire
-Commentaire
 Complémentaire
 Documentaire
 Égalitaire
@@ -45347,6 +45526,7 @@ Histoire et politique-Batailles du Moyen Âge
 Agincourt
 Bannockburn
 Bouvines
+Castillon
 Crécy
 Formigny
 Hastings
@@ -46419,6 +46599,7 @@ Triquetrum
 
 EXPERT-Parties d'un violon
 Ame
+Âme
 Bouton
 Cheville
 Chevalet
@@ -46430,6 +46611,7 @@ Sillet
 Table
 Touche
 Volute
+Esse
 
 Géographie et voyage-Déserts d'Afrique
 Danakil
@@ -51092,7 +51274,9 @@ Vie quotidienne-Fromages commençant par B
 Banon
 Beaufort
 Bleu d'Auvergne
+Brie
 Brie de Meaux
+Brie de Melun
 Brocciu
 Brousse du Rove
 Burrata
@@ -51337,6 +51521,7 @@ Sullerot
 Noms et prénoms-Personnalités portant le prénom Jérôme
 Bosch
 Cahuzac
+Jaffré
 Kerviel
 Commandeur
 Bonaldi
@@ -52036,6 +52221,7 @@ Truffaut
 Noms et prénoms-Personnalités portant le prénom Jacqueline
 Auriol
 Baudrier
+Bisset
 Caurat
 de Romilly
 Delubac
@@ -52378,6 +52564,14 @@ Tchad
 Zambie
 Zimbabwe
 
+Nature‑Camelidés
+Dromadaire
+Vigogne
+Lama
+Alpaga
+Guanaco
+Chameau
+
 
 Nature-Animaux emblématiques d'Amérique du Sud
 Alpaga
@@ -52385,9 +52579,10 @@ Anaconda
 Aigle harpie
 Caiman noir
 Capybara
-Condor des Andes
+Condor
 Coati
-Dauphin rose de l'Amazone
+Dauphin rose
+Flamant rose
 Fourmilier géant
 Iguane marin
 Jaguar
@@ -52409,6 +52604,7 @@ Tatou
 Tortue géante des Galápagos
 Toucan
 Vigogne
+Viscache
 Guanaco
 
 Géographie et voyage-Pays les plus froids
@@ -54262,6 +54458,7 @@ Paramaribo
 Bamako
 Maputo
 Porto-Novo
+Mexico
 
 Culture-Animateurs de la télévision française des années 1970
 Lux
@@ -55372,6 +55569,7 @@ Tantale
 Terbium
 Titane
 Tungstène
+Cadmium
 
 Science-Structures mathématiques célèbres
 Anneau
@@ -59063,6 +59261,7 @@ Mioche
 Gamin
 Lardon
 Gosse
+Drôle
 Môme
 Marmot
 Marmaille
@@ -59074,6 +59273,7 @@ Pitchoun
 Minot
 Bambin
 Galopin
+Moujingue
 
 Histoire et politique-Pays communistes d'hier et aujourd'hui
 URSS
@@ -59243,6 +59443,7 @@ Algérie
 Arabie saoudite
 Brésil
 Inde
+Irlande
 Italie
 Mexique
 Nigeria
@@ -59811,6 +60012,7 @@ Abricot
 Airelle
 Ail
 Alkekange
+Alise
 Amande
 Ananas
 Aneth
@@ -59838,6 +60040,7 @@ Carotte
 Cashew
 Cassis
 Céleri
+Cerfeuil
 Cerise
 Châtaigne
 Chayote
@@ -59938,6 +60141,9 @@ Poireau
 Pois
 Pomme
 Potiron
+Prune
+Pois chiche
+Petits pois
 
 Vie quotidienne-Fruits, Légumes et Plantes comestibles (Q-R)
 Quetsche
@@ -60654,6 +60860,7 @@ Fourmi
 Fourmilion
 Frelon
 Fulgore
+Gendarme
 Gerris
 Gomphocère
 Gomphus
@@ -61498,10 +61705,11 @@ Audio
 Baro
 Biblio
 Calcico
-Cine
+Ciné
 Chromo
 Cryo
 Cyno
+
 
 Vocabulaire–Bases lexicales précédant le suffixe PHILE (D–P)
 Dermo
@@ -61521,7 +61729,7 @@ Vocabulaire–Bases lexicales précédant le suffixe PHILE (Q–Z)
 Saxo
 Techno
 Thermo
-Xeno
+Xéno
 Zoo
 
 Vocabulaire–Bases lexicales précédant le suffixe PHOBE (A–C)
@@ -63413,7 +63621,6 @@ Laon
 Lyon
 Metz
 Nice
-Niort
 Rezé
 Roye
 Sens
@@ -66466,6 +66673,8 @@ Bungalow
 Cardigan
 Celsius
 Diesel
+Gibus
+Godillot
 Jacuzzi
 Jardinière
 Leotard
@@ -66953,6 +67162,7 @@ Dévisseuse
 Disqueuse
 Jableuse
 Meuleuse
+Perceuse
 Perforeuse
 Récreuse
 Riveteuse
@@ -70071,6 +70281,7 @@ Basalte
 Cheminée
 Dyke
 Faille
+Géode
 Geyser
 Karst
 Lac salé
@@ -70374,23 +70585,7 @@ Saint-Martin
 Vauclin
 Zouk
 
-Histoire et politique-Pharaons célèbres
-Akhenaton
-Amenhotep
-Cléopâtre
-Djoser
-Horemheb
-Khéops
-Khéphren
-Mérenptah
-Mérenrê
-Mykerinos
-Néfertiti
-Ramsès
-Ramsès II
-Sésostris
-Thoutmosis
-Toutânkhamon
+
 
 Nature-Arbres fruitiers méditerranéens
 Abricotier
@@ -77046,8 +77241,6 @@ Histoire et politique-Grands réformateurs religieux
 Bouddha
 Calvin
 Confucius
-Erasme
-Hildegarde
 Hillel
 Hus
 Luther
@@ -77081,6 +77274,7 @@ Celsus
 Florentinus
 Gaius
 Javolenus
+Justinien
 Labéon
 Marcien
 Modestin
@@ -79238,7 +79432,7 @@ Turquie
 Égypte
 Argentine
 
-Géographie et voyage‑Pays producteurs de eau minérale  
+Géographie et voyage‑Pays producteurs d'eau minérale  
 Italie
 France
 Allemagne
@@ -79285,6 +79479,8 @@ Irlande
 Pologne
 Australie
 Afrique du Sud
+
+
 
 Géographie et voyage‑La ville de Grenoble
 Bastille
@@ -81156,6 +81352,148 @@ Délétère
 Sincère
 Prospère
 
+Histoire et politique — Pharaons
+Akhenaton
+Alexandre le Grand
+Aménophis
+Chéops
+Cléopâtre
+Djoser
+Hatchepsout
+Horemheb
+Khéphren
+Mérenptah
+Mérenrê
+Mykérinos
+Néfertiti
+Ptolémée Ier
+Ramsès
+Ramsès II
+Ramsès III
+Ramsès IV
+Sésostris
+Séthi
+Thoutmôsis
+Toutânkhamon
+Xerxès  
+
+Expert — Pharaons de l’Ancien Empire
+Chepseskaf
+Djoser
+Khéops
+Khéphren
+Menkaouhor
+Mykérinos
+Néferirkarê
+Niouserrê
+Ounas
+Ouserkaf
+Pépi
+Sahourê
+Snéfrou
+Téti  
+
+Histoire et politique — Pharaons du Nouvel Empire
+Aÿ
+Akhenaton
+Aménophis II
+Aménophis III
+Hatchepsout
+Horemheb
+Mérenptah
+Ramsès II
+Ramsès III
+Ramsès IV
+Séthi
+Thoutmôsis III
+Thoutmôsis IV
+Toutânkhamon
+
+Histoire et politique — Pharaons célèbres
+Akhenaton
+Alexandre le Grand
+Aménophis
+Cléopâtre
+Djoser
+Hatchepsout
+Horemheb
+Khéops
+Khéphren
+Mérenrê
+Mykérinos
+Néfertiti
+Ptolémée Ier
+Ramsès
+Ramsès II
+Sésostris
+Thoutmôsis
+Toutânkhamon
+
+Géographie et voyage‑Départements français disparus ou renommés
+Mayenne-et-Loire
+Charente-Inférieure
+Seine-Inférieure
+Loire-Inférieure
+Basses-Pyrénées
+Basses-Alpes
+Côtes-du-Nord
+Seine
+Seine-et-Oise
+Corse
+Rhône-et-Loire
+
+Géographie et voyage-États des États-Unis dont le nom contient un H
+Hawaii
+Idaho
+Massachusetts
+Michigan
+New Hampshire
+North Carolina
+North Dakota
+Ohio
+Oklahoma
+Rhode Island
+South Carolina
+South Dakota
+Utah
+Washington
+
+Géographie et voyage-États des États-Unis dont le nom contient un W
+Delaware
+Hawaii
+Iowa
+New Hampshire
+New Jersey
+New Mexico
+New York
+Washington
+West Virginia
+Wisconsin
+
+Géographie et voyage-États des États-Unis dont le nom contient un K
+Alaska
+Arkansas
+Kansas
+Kentucky
+Nebraska
+New York
+North Dakota
+Oklahoma
+South Dakota
+
+Culture-Maris et compagnons de Brigitte Bardot (noms de famille)
+Vadim
+Charrier
+Sachs
+d'Ormale
+Trintignant
+Frey
+Gainsbourg
+Brozek
+Bougrain-Dubourg
+Bécaud
+Distel
+Zagury
 
 
 
