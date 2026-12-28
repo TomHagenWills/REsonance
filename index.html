@@ -112,13 +112,12 @@
         #playedThemesProgressBar { width: 100%; background: #E9ECEF; border-radius: 8px; height: 20px; margin-bottom: 10px; overflow: hidden; }
         #playedThemesProgressFill { background: var(--primary-color); height: 100%; width: 0%; transition: width 0.5s; color: white; text-align: center; font-size: 0.8em; line-height: 20px; }
 
-        button, .file-btn { padding: 10px 15px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; display: inline-block; font-size: 0.95rem; }
+        button { padding: 10px 15px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; display: inline-block; font-size: 0.95rem; }
         button:disabled { opacity: 0.5; cursor: not-allowed; }
         .btn-primary { background: var(--primary-color); color: white; }
         .btn-secondary { background: var(--approx-color); color: white; }
         .btn-danger { background: #DC3545; color: white; }
         .btn-info { background: #17a2b8; color: white; }
-        .file-btn { background: #495057; color: white; }
 
         #newThemeBtn {
             padding: 15px 40px;
@@ -151,7 +150,7 @@
 </head>
 <body>
 
-<div style="font-size:12px;color:#666;">MAJ 27/12/2026</div>
+<div style="font-size:12px;color:#666;">MAJ 28/12/2026</div>
 
 <div id="main-header-container">
     <img id="fresqueImage" src="Fresque.png" alt="Fresque" />
@@ -174,8 +173,6 @@
 <div id="pseudo-container">
     <input type="text" id="pseudoInput" placeholder="Votre Pseudo">
     <button id="partieBtn" class="btn-primary" disabled>Démarrer la partie</button>
-    <label for="cardsFileInput" class="file-btn">Charger cards2025_V3.txt</label>
-    <input type="file" id="cardsFileInput" accept=".txt,text/plain" style="display:none;">
     <button id="rulesBtn" class="btn-info">Règles du Jeu</button>
     <button id="resetBtn" class="btn-danger">Réinitialiser tout</button>
     <div id="cardsStatus">Chargement de cards2025_V3.txt…</div>
@@ -326,13 +323,16 @@
 
     async function loadCardsFile() {
         const statusEl = document.getElementById("cardsStatus");
+        const startBtn = document.getElementById("partieBtn");
         try {
             const response = await fetch(CARDS_FILE, { cache: "no-store" });
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
             const text = await response.text();
             applyLoadedThemes(parseCardsTxt(text), CARDS_FILE);
         } catch (err) {
-            statusEl.textContent = `Chargement auto impossible (${err.message}). Utilisez « Charger cards2025_V3.txt » ou un serveur local.`;
+            themes = [];
+            startBtn.disabled = true;
+            statusEl.textContent = `Chargement auto impossible de ${CARDS_FILE} (${err.message}). Vérifiez qu'il est servi par un serveur HTTP (ex. GitHub Pages ou serveur local).`;
             statusEl.style.color = "#dc3545";
         }
     }
@@ -374,7 +374,7 @@
     }
 
     function startPartie() {
-        if (themes.length === 0) return alert("Veuillez d'abord charger cards2025_V3.txt.");
+        if (themes.length === 0) return alert("Le fichier cards2025_V3.txt n'a pas pu être chargé.");
         if(!document.getElementById("pseudoInput").value.trim()) return alert("Veuillez entrer un pseudo.");
         document.getElementById("pseudo-container").style.display = "none";
         document.getElementById("game-area").style.display = "block";
@@ -731,12 +731,6 @@
     document.getElementById("rulesBtn").onclick = () => { document.getElementById('rulesModal').style.display='block'; };
     document.getElementById("newThemeBtn").onclick = nextTheme;
     document.getElementById("resetBtn").onclick = () => { if(confirm("Réinitialiser toutes les données ?")) { localStorage.clear(); location.reload(); } };
-    document.getElementById("cardsFileInput").addEventListener("change", async (e) => {
-        const file = e.target.files?.[0];
-        if (!file) return;
-        const text = await file.text();
-        applyLoadedThemes(parseCardsTxt(text), file.name);
-    });
     
     let lastEnterTime = 0;
     document.addEventListener('keydown', (e) => { 
