@@ -251,7 +251,6 @@ Bolsena
 Côme
 Garde
 Iseo
-Léman
 Lugano
 Majeur
 Montorfano
@@ -11800,7 +11799,6 @@ Marmotte
 Prairie-dog
 Rat-taupe
 Renard
-Suisse
 Tatou
 Taupe
 Vison
@@ -14884,6 +14882,7 @@ Noël
 Pons
 Prince
 Véron
+Shaw
 
 Noms et prénoms-Personnalités portant le prénom Richard
 Anconina
@@ -50503,7 +50502,7 @@ Chirac
 Després
 Dupuis
 Gillet
-Lafon
+Lafont
 Le Saché
 Pecassou-Camebrac
 Plattard
@@ -50785,6 +50784,7 @@ Arnold
 Brontë
 Casiraghi
 Corday
+D'Ornellas
 Gainsbourg
 Gaccio
 Guez
@@ -54022,6 +54022,7 @@ Cadmium
 Science-Structures mathématiques célèbres
 Anneau
 Corps
+Ensemble
 Espace de Banach
 Espace de Hilbert
 Espace vectoriel
@@ -59335,7 +59336,7 @@ Surf
 Tennis
 Volleyball
 
-Vie quotidienne-Transports et véhicules (A-F)
+Vie quotidienne-Transports et véhicules (A-C)
 Aéroglisseur
 Aéronef
 Ambulance
@@ -59357,7 +59358,7 @@ Camion benne
 Camion citerne
 Camion frigorifique
 
-Vie quotidienne-Transports et véhicules (G-L)
+Vie quotidienne-Transports et véhicules (G-M)
 Gondole
 Gyrocoptère
 Hélicoptère
@@ -59374,7 +59375,7 @@ Motocyclette
 Motoneige
 Monorail
 
-Vie quotidienne-Transports et véhicules (M-R)
+Vie quotidienne-Transports et véhicules (N-Q)
 Navette spatiale
 Navire cargo
 Navire de croisière
@@ -62015,8 +62016,7 @@ Saint-Laurent-du-Maroni
 
 Géographie et voyage-Villes françaises contenant un D et un U
 Bordeaux
-Saint-Denis (Réunion)
-Dunkirk
+Dunkerque
 Saint-Maur-des-Fossés
 Villeneuve-d'Ascq
 Saint-Laurent-du-Maroni
@@ -76158,8 +76158,7 @@ Frantz
 Gaul
 Schleck
 
-Sports et jeux-Vainqueurs non français du Tour de France
-LeMond
+Sports et jeux-Vainqueurs du Tour de France uniques de leur pays
 Bernal
 Vingegaard
 Pogacar
@@ -78927,3 +78926,385 @@ Bougrain-Dubourg
 Bécaud
 Distel
 Zagury
+
+Géographie et voyage-Villes d'Auvergne-Rhône-Alpes
+Lyon
+Saint-Étienne
+Villeurbanne
+Grenoble
+Clermont-Ferrand
+Annecy
+Vénissieux
+Chambéry
+Vaulx-en-Velin
+Saint-Priest
+Caluire-et-Cuire
+Bourg-en-Bresse
+Chamonix
+Vichy
+Le Puy-en-Velay
+
+Géographie et voyage-Villes de Bourgogne-Franche-Comté
+Dijon
+Besançon
+Belfort
+Chalon-sur-Saône
+Mâcon
+Auxerre
+Montbéliard
+Le Creusot
+Beaune
+Nevers
+Sens
+Dole
+Vézelay
+Autun
+Cluny
+
+Géographie et voyage-Villes de Bretagne
+Rennes
+Brest
+Quimper
+Lorient
+Vannes
+Saint-Malo
+Saint-Brieuc
+Lanester
+Fougères
+Lannion
+Concarneau
+Bruz
+Dinard
+Carnac
+Pont-Aven
+
+Géographie et voyage-Villes du Centre-Val de Loire
+Tours
+Orléans
+Bourges
+Blois
+Châteauroux
+Chartres
+Joué-lès-Tours
+Dreux
+Vierzon
+Olivet
+Saint-Jean-de-Braye
+Saint-Cyr-sur-Loire
+Amboise
+Chinon
+Loches
+
+Géographie et voyage-Villes de Corse
+Ajaccio
+Bastia
+Porto-Vecchio
+Borgo
+Biguglia
+Corte
+Furiani
+Calvi
+Lucciana
+Ghisonaccia
+Bonifacio
+Propriano
+Sartène
+L'Île-Rousse
+Saint-Florent
+
+Géographie et voyage-Villes du Grand Est
+Strasbourg
+Reims
+Metz
+Mulhouse
+Nancy
+Colmar
+Troyes
+Charleville-Mézières
+Châlons-en-Champagne
+Thionville
+Haguenau
+Épinal
+Épernay
+Ribeauvillé
+Riquewihr
+
+Géographie et voyage-Villes des Hauts-de-France
+Lille
+Amiens
+Tourcoing
+Roubaix
+Dunkerque
+Calais
+Villeneuve-d'Ascq
+Saint-Quentin
+Beauvais
+Valenciennes
+Boulogne-sur-Mer
+Wattrelos
+Arras
+Le Touquet-Paris-Plage
+Compiègne
+
+Géographie et voyage-Villes d'Île-de-France
+Paris
+Saint-Denis
+Boulogne-Billancourt
+Montreuil
+Argenteuil
+Nanterre
+Vitry-sur-Seine
+Créteil
+Aubervilliers
+Asnières-sur-Seine
+Colombes
+Versailles
+Fontainebleau
+Saint-Germain-en-Laye
+Provins
+
+Géographie et voyage-Villes de Normandie
+Le Havre
+Rouen
+Caen
+Cherbourg-en-Cotentin
+Évreux
+Dieppe
+Sotteville-lès-Rouen
+Saint-Étienne-du-Rouvray
+Alençon
+Le Grand-Quevilly
+Lisieux
+Hérouville-Saint-Clair
+Honfleur
+Deauville
+Bayeux
+
+Géographie et voyage-Villes de Nouvelle-Aquitaine
+Bordeaux
+Limoges
+Poitiers
+Pau
+La Rochelle
+Mérignac
+Pessac
+Niort
+Bayonne
+Brive-la-Gaillarde
+Angoulême
+Talence
+Biarritz
+Arcachon
+Sarlat-la-Canéda
+
+Géographie et voyage-Villes d'Occitanie
+Toulouse
+Montpellier
+Nîmes
+Perpignan
+Béziers
+Montauban
+Narbonne
+Albi
+Carcassonne
+Sète
+Tarbes
+Castres
+Lourdes
+Rocamadour
+Collioure
+
+Géographie et voyage-Villes des Pays de la Loire
+Nantes
+Angers
+Le Mans
+Saint-Nazaire
+La Roche-sur-Yon
+Cholet
+Laval
+Saint-Herblain
+Rezé
+Saumur
+Saint-Sébastien-sur-Loire
+Orvault
+Les Sables-d'Olonne
+La Baule-Escoublac
+Guérande
+
+Géographie et voyage-Villes de Provence-Alpes-Côte d'Azur
+Marseille
+Nice
+Toulon
+Aix-en-Provence
+Avignon
+Antibes
+Cannes
+La Seyne-sur-Mer
+Hyères
+Arles
+Fréjus
+Grasse
+Saint-Tropez
+Menton
+Saint-Rémy-de-Provence
+
+Géographie et voyage-Villes de Guadeloupe
+Les Abymes
+Baie-Mahault
+Le Gosier
+Petit-Bourg
+Sainte-Anne
+Le Moule
+Pointe-à-Pitre
+Sainte-Rose
+Capesterre-Belle-Eau
+Morne-à-l'Eau
+Lamentin
+Saint-François
+Deshaies
+Basse-Terre
+Bouillante
+
+Géographie et voyage-Villes de Martinique
+Fort-de-France
+Le Lamentin
+Le Robert
+Schoelcher
+Le François
+Ducos
+Sainte-Marie
+Saint-Joseph
+La Trinité
+Rivière-Pilote
+Rivière-Salée
+Le Marin
+Saint-Pierre
+Les Trois-Îlets
+Sainte-Anne
+
+Géographie et voyage-Villes de Guyane
+Cayenne
+Saint-Laurent-du-Maroni
+Matoury
+Kourou
+Remire-Montjoly
+Macouria
+Mana
+Maripasoula
+Grand-Santi
+Apatou
+Papaïchton
+Roura
+Awala-Yalimapo
+Sinnamary
+Saül
+
+Géographie et voyage-Villes de La Réunion
+Saint-Denis
+Saint-Paul
+Saint-Pierre
+Le Tampon
+Saint-André
+Saint-Louis
+Saint-Benoît
+Saint-Joseph
+Sainte-Marie
+Sainte-Suzanne
+La Possession
+Le Port
+Cilaos
+Salazie
+Entre-Deux
+
+Géographie et voyage-Villes de Mayotte
+Mamoudzou
+Koungou
+Dzaoudzi
+Dembéni
+Tsingoni
+Sada
+Bandraboua
+Bandrélé
+Chirongui
+M'Tsangamouji
+Ouangani
+Pamandzi
+Bouéni
+Acoua
+Chiconi
+
+Géographie et voyage-Ports de la mer Baltique
+Rostock
+Kiel
+Lübeck
+Wismar
+Stralsund
+Gdańsk
+Gdynia
+Szczecin
+Kaliningrad
+Klaipėda
+Riga
+Tallinn
+Helsinki
+Turku
+Stockholm
+Nynäshamn
+Karlskrona
+Visby
+Copenhague
+Malmö
+
+Géographie et voyage-Villes universitaires allemandes
+Heidelberg
+Tübingen
+Göttingen
+Marbourg
+Fribourg-en-Brisgau
+Iéna
+Leipzig
+Bonn
+Münster
+Aix-la-Chapelle
+Erlangen
+Wurtzbourg
+Giessen
+Constance
+Ratisbonne
+Greifswald
+Rostock
+Halle
+Potsdam
+Bayreuth
+
+Géographie et voyage-Sites archéologiques d'Amérique du Sud
+Machu Picchu
+Nazca
+Chan Chan
+Caral
+Sacsayhuamán
+Ollantaytambo
+Pisac
+Choquequirao
+Kuélap
+Chavín de Huántar
+Tiwanaku
+Puma Punku
+Samaipata
+San Agustín
+Tierradentro
+Ciudad Perdida
+Ingapirca
+Cochasquí
+Cueva de las Manos
+Quilmes
+Rapa Nui
+Pachacamac
+
+Géographie et voyage-Villes situées sur deux continents
+Istanbul
+Atyraou
+Orenbourg
+Oral
+Magnitogorsk
+Orsk

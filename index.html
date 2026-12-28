@@ -1,232 +1,744 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-theme="editorial">
 <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Résonance - Quiz Expertise</title>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <style>
-        :root {
-            --primary-color: #4A90E2;
-            --exact-color: #1a5c20;      /* Vert foncé */
-            --approx-color: #7ED321;     /* Vert clair */
-            --duplicate-color: #6a1b9a;  /* Violet (Doublon exact) */
-            --approx-dup-color: #007bff; /* Bleu (Doublon approximatif) */
-            --accent-color: #F5A623;
-            --background-light: #F8F9FA;
-            --text-dark: #343A40;
-            --text-medium: #6C757D;
-            --shadow-medium: rgba(0, 0, 0, 0.15);
+        /* --- THÈMES VISUELS --- */
+        :root, [data-theme="editorial"] {
+            --font-main: 'Inter', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+            --font-title: 'Inter', Arial, sans-serif;
+            --bg-body: #F1F5F9;
+            --bg-card: #FFFFFF;
+            --bg-card-alt: #F8FAFC;
+            --bg-input: #FFFDF5;
+            --border-color: #E2E8F0;
+            --border-input: #E2C044;
+            --primary-color: #2563EB;
+            --primary-hover: #1D4ED8;
+            --exact-color: #15803D;
+            --exact-bg: #DCFCE7;
+            --approx-color: #65A30D;
+            --approx-bg: #ECFCCB;
+            --duplicate-color: #7E22CE;
+            --duplicate-bg: #F3E8FF;
+            --approx-dup-color: #0284C7;
+            --approx-dup-bg: #E0F2FE;
+            --partial-bg: #FEF3C7;
+            --accent-color: #D97706;
+            --danger-color: #DC2626;
+            --info-color: #0891B2;
+            --text-dark: #0F172A;
+            --text-medium: #64748B;
+            --shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+            --radius: 14px;
         }
+
+        [data-theme="dark"] {
+            --font-main: 'Inter', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+            --font-title: 'Inter', Arial, sans-serif;
+            --bg-body: #0F172A;
+            --bg-card: #1E293B;
+            --bg-card-alt: #0F172A;
+            --bg-input: #0F172A;
+            --border-color: #334155;
+            --border-input: #475569;
+            --primary-color: #60A5FA;
+            --primary-hover: #3B82F6;
+            --exact-color: #4ADE80;
+            --exact-bg: rgba(34, 197, 94, 0.16);
+            --approx-color: #A3E635;
+            --approx-bg: rgba(163, 230, 53, 0.16);
+            --duplicate-color: #C084FC;
+            --duplicate-bg: rgba(192, 132, 252, 0.16);
+            --approx-dup-color: #38BDF8;
+            --approx-dup-bg: rgba(56, 189, 248, 0.16);
+            --partial-bg: rgba(245, 158, 11, 0.2);
+            --accent-color: #FBBF24;
+            --danger-color: #F87171;
+            --info-color: #22D3EE;
+            --text-dark: #F1F5F9;
+            --text-medium: #94A3B8;
+            --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+            --radius: 14px;
+        }
+
+        [data-theme="retro"] {
+            --font-main: 'Inter', Georgia, serif;
+            --font-title: 'Playfair Display', Georgia, serif;
+            --bg-body: #F4EFE6;
+            --bg-card: #FFFDF9;
+            --bg-card-alt: #EFE9DD;
+            --bg-input: #FAF5EB;
+            --border-color: #D6CCBA;
+            --border-input: #B5A384;
+            --primary-color: #7C2D12;
+            --primary-hover: #5C1F0A;
+            --exact-color: #166534;
+            --exact-bg: #E6F4EA;
+            --approx-color: #4D7C0F;
+            --approx-bg: #F0F7E2;
+            --duplicate-color: #6B21A8;
+            --duplicate-bg: #F5ECFA;
+            --approx-dup-color: #0369A1;
+            --approx-dup-bg: #E6F2F8;
+            --partial-bg: #FBF0D9;
+            --accent-color: #B45309;
+            --danger-color: #991B1B;
+            --info-color: #1E40AF;
+            --text-dark: #2C241E;
+            --text-medium: #6B5E51;
+            --shadow: 0 3px 12px rgba(44, 36, 30, 0.08);
+            --radius: 8px;
+        }
+
+        [data-theme="neon"] {
+            --font-main: 'Inter', Arial, sans-serif;
+            --font-title: 'Inter', Arial, sans-serif;
+            --bg-body: #090914;
+            --bg-card: #131326;
+            --bg-card-alt: #1B1B36;
+            --bg-input: #0D0D1C;
+            --border-color: #2A2A52;
+            --border-input: #4A4A8A;
+            --primary-color: #00E5FF;
+            --primary-hover: #00B8D4;
+            --exact-color: #00E676;
+            --exact-bg: rgba(0, 230, 118, 0.14);
+            --approx-color: #76FF03;
+            --approx-bg: rgba(118, 255, 3, 0.14);
+            --duplicate-color: #E040FB;
+            --duplicate-bg: rgba(224, 64, 251, 0.16);
+            --approx-dup-color: #40C4FF;
+            --approx-dup-bg: rgba(64, 196, 255, 0.16);
+            --partial-bg: rgba(255, 214, 0, 0.18);
+            --accent-color: #FFEA00;
+            --danger-color: #FF1744;
+            --info-color: #18FFFF;
+            --text-dark: #F5F7FF;
+            --text-medium: #9CA3C9;
+            --shadow: 0 0 24px rgba(0, 229, 255, 0.09);
+            --radius: 16px;
+        }
+
+        /* --- BASE --- */
+        * { box-sizing: border-box; }
 
         body {
-            font-family: 'Roboto', Arial, sans-serif;
-            padding: 20px;
-            background: var(--background-light);
+            font-family: var(--font-main);
+            margin: 0;
+            padding: 24px 16px 48px;
+            background: var(--bg-body);
             color: var(--text-dark);
-            line-height: 1.6;
+            line-height: 1.55;
+            transition: background 0.25s ease, color 0.25s ease;
         }
 
+        .app-wrapper {
+            max-width: 1180px;
+            margin: 0 auto;
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 18px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .brand-title {
+            font-family: var(--font-title);
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            color: var(--primary-color);
+            margin: 0;
+        }
+
+        .brand-meta {
+            font-size: 0.78rem;
+            color: var(--text-medium);
+            margin-left: 10px;
+            font-weight: 400;
+        }
+
+        .theme-switcher {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--bg-card);
+            padding: 6px 10px;
+            border-radius: 999px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow);
+        }
+
+        .theme-switcher span {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-medium);
+            padding-left: 4px;
+        }
+
+        .theme-btn {
+            border: 1px solid transparent;
+            background: transparent;
+            color: var(--text-dark);
+            padding: 5px 11px;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .theme-btn:hover {
+            background: var(--bg-card-alt);
+            border-color: var(--border-color);
+        }
+
+        .theme-btn.active {
+            background: var(--primary-color);
+            color: #FFFFFF;
+        }
+
+        [data-theme="neon"] .theme-btn.active,
+        [data-theme="dark"] .theme-btn.active {
+            color: #090914;
+        }
+
+        /* --- EN-TÊTE PRINCIPAL --- */
         #main-header-container {
-            display: flex; flex-wrap: wrap; align-items: flex-start; gap: 30px; margin-bottom: 25px;
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 20px;
+            align-items: stretch;
+            margin-bottom: 22px;
+        }
+
+        @media (max-width: 820px) {
+            #main-header-container {
+                grid-template-columns: 1fr;
+            }
         }
 
         #fresqueImage {
-            max-width: 300px; width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 8px var(--shadow-medium);
+            max-width: 280px;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border-color);
+            background: var(--bg-card);
         }
 
         #topRightContainer {
-            display: flex; align-items: center; gap: 20px; flex-grow: 1; flex-wrap: wrap;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
         }
 
-        #top10Container {
-            background-color: #FFF; border-radius: 10px; box-shadow: 0 4px 10px var(--shadow-medium); padding: 20px; flex-grow: 2; max-width: 600px; box-sizing: border-box;
+        @media (max-width: 640px) {
+            #topRightContainer {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card {
+            background-color: var(--bg-card);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border-color);
+            padding: 20px 22px;
+            transition: background 0.25s ease, border-color 0.25s ease;
+        }
+
+        .card h3 {
+            margin: 0 0 14px;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--text-dark);
         }
 
         #top10List {
-            list-style-type: none; padding: 0; margin: 0; column-count: 2; column-gap: 30px;
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            column-count: 2;
+            column-gap: 26px;
+        }
+
+        @media (max-width: 560px) {
+            #top10List { column-count: 1; }
         }
 
         #top10List li {
-            padding: 8px 0; border-bottom: 1px solid #EEE; display: flex; justify-content: space-between; font-size: 0.90em; break-inside: avoid;
+            padding: 7px 0;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            gap: 8px;
+            font-size: 0.88rem;
+            break-inside: avoid;
         }
 
-        .input-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 15px; margin: 20px 0; }
-        
-        .fade-in {
-            animation: fadeIn 0.5s ease-in-out;
+        .avg-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
         }
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
+
+        #averageScoreDisplay {
+            font-size: 2.8rem;
+            color: var(--accent-color);
+            font-weight: 800;
+            margin: 4px 0;
+            line-height: 1.1;
+        }
+
+        /* --- BARRE DE CONTRÔLE PSEUDO --- */
+        #pseudo-container {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 18px 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+            margin-bottom: 22px;
+        }
+
+        #pseudoInput {
+            padding: 11px 14px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-card-alt);
+            color: var(--text-dark);
+            font-size: 0.98rem;
+            min-width: 220px;
+            flex: 1 1 220px;
+            outline: none;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        #pseudoInput:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+        }
+
+        #cardsStatus {
+            width: 100%;
+            font-size: 0.86rem;
+            color: var(--text-medium);
+            margin-top: 2px;
+        }
+
+        /* --- BOUTONS --- */
+        button {
+            padding: 11px 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 700;
+            font-family: var(--font-main);
+            font-size: 0.92rem;
+            transition: transform 0.12s ease, opacity 0.2s ease, filter 0.2s ease;
+        }
+        button:hover:not(:disabled) { filter: brightness(1.06); }
+        button:active:not(:disabled) { transform: scale(0.98); }
+        button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+        .btn-primary { background: var(--primary-color); color: #FFFFFF; }
+        [data-theme="neon"] .btn-primary,
+        [data-theme="dark"] .btn-primary { color: #090914; }
+        .btn-secondary { background: var(--exact-color); color: #FFFFFF; }
+        [data-theme="neon"] .btn-secondary,
+        [data-theme="dark"] .btn-secondary { color: #090914; }
+        .btn-danger { background: var(--danger-color); color: #FFFFFF; }
+        .btn-info { background: var(--info-color); color: #FFFFFF; }
+        [data-theme="neon"] .btn-info { color: #090914; }
+
+        /* --- ZONE DE JEU --- */
+        #game-area {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 24px;
+            margin-bottom: 22px;
+        }
+
+        .game-hud {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        #gameTimer {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            font-variant-numeric: tabular-nums;
+            line-height: 1;
+        }
+
+        #liveScoreDisplay {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin-top: 4px;
+        }
+
+        .progress-wrapper { width: 220px; max-width: 100%; }
+
+        #playedThemesProgressBar {
+            width: 100%;
+            background: var(--bg-card-alt);
+            border: 1px solid var(--border-color);
+            border-radius: 999px;
+            height: 22px;
+            overflow: hidden;
+        }
+
+        #playedThemesProgressFill {
+            background: var(--primary-color);
+            height: 100%;
+            width: 0%;
+            transition: width 0.5s ease;
+            color: #FFFFFF;
+            text-align: center;
+            font-size: 0.78rem;
+            font-weight: 700;
+            line-height: 20px;
+        }
+
+        [data-theme="neon"] #playedThemesProgressFill,
+        [data-theme="dark"] #playedThemesProgressFill {
+            color: #090914;
+        }
+
+        #theme-container {
+            text-align: center;
+            margin: 26px 0 22px;
+        }
+
+        #category-display {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-medium);
+            background: var(--bg-card-alt);
+            border: 1px solid var(--border-color);
+            padding: 4px 14px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+        }
+
+        #theme-display {
+            display: block;
+            font-family: var(--font-title);
+            font-size: clamp(1.7rem, 3.2vw, 2.5rem);
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-bottom: 16px;
+        }
+
+        #newThemeBtn {
+            padding: 13px 32px;
+            font-size: 1.05rem;
+            width: 100%;
+            max-width: 420px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+        }
+
+        .input-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 14px;
+            margin-top: 22px;
         }
 
         .input-wrapper { position: relative; }
-        
-        input[type="text"] {
-            font-size: 1em; padding: 10px; background-color: #FFFCEF; border: 1px solid #DDAA00; border-radius: 5px; width: 100%; box-sizing: border-box;
+
+        input[type="text"].quiz-input {
+            font-size: 1rem;
+            font-weight: 600;
+            padding: 13px 14px;
+            background-color: var(--bg-input);
+            color: var(--text-dark);
+            border: 2px solid var(--border-input);
+            border-radius: 10px;
+            width: 100%;
+            outline: none;
+            transition: border-color 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
         }
 
-        input.correct-exact { border-color: var(--exact-color); background-color: #d4edda; color: var(--exact-color); font-weight: bold; }
-        input.correct-approx { border-color: var(--approx-color); background-color: #eef9e1; color: #4e8514; }
-        input.duplicate-input { border-color: var(--duplicate-color); background-color: #f3e5f5; color: var(--duplicate-color); }
-        input.approx-duplicate-input { border-color: var(--approx-dup-color); background-color: #e7f1ff; color: var(--approx-dup-color); }
-        input.partial-input { border-color: var(--accent-color); background-color: #fff3cd; }
+        input[type="text"].quiz-input:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18);
+        }
+
+        input.correct-exact { border-color: var(--exact-color) !important; background-color: var(--exact-bg) !important; color: var(--exact-color) !important; font-weight: 700; }
+        input.correct-approx { border-color: var(--approx-color) !important; background-color: var(--approx-bg) !important; color: var(--approx-color) !important; }
+        input.duplicate-input { border-color: var(--duplicate-color) !important; background-color: var(--duplicate-bg) !important; color: var(--duplicate-color) !important; }
+        input.approx-duplicate-input { border-color: var(--approx-dup-color) !important; background-color: var(--approx-dup-bg) !important; color: var(--approx-dup-color) !important; }
+        input.partial-input { border-color: var(--accent-color) !important; background-color: var(--partial-bg) !important; }
 
         .score-badge {
-            position: absolute; top: -25px; right: 5px; background-color: var(--exact-color); color: white; padding: 2px 10px; border-radius: 12px; font-size: 0.85em; font-weight: bold; animation: badge-fade-in-out 1.2s forwards; z-index: 10;
+            position: absolute;
+            top: -12px;
+            right: 10px;
+            background-color: var(--exact-color);
+            color: #FFFFFF;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            animation: badge-fade-in-out 1.2s forwards;
+            z-index: 10;
         }
 
-        @keyframes badge-fade-in-out { 0% { opacity: 0; transform: translateY(10px); } 20%, 80% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-15px); } }
-
+        .fade-in { animation: fadeIn 0.45s ease-out; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes badge-fade-in-out {
+            0% { opacity: 0; transform: translateY(8px); }
+            20%, 80% { opacity: 1; transform: translateY(0); }
+            100% { opacity: 0; transform: translateY(-12px); }
+        }
         @keyframes heartbeat {
-            0% { transform: scale(1); }
-            15% { transform: scale(1.3); }
-            30% { transform: scale(1); }
-            45% { transform: scale(1.15); }
-            60% { transform: scale(1); }
+            0%, 60%, 100% { transform: scale(1); }
+            15% { transform: scale(1.22); }
+            45% { transform: scale(1.12); }
         }
 
         .timer-low {
-            color: #dc3545 !important;
+            color: var(--danger-color) !important;
             animation: heartbeat 1s infinite;
             display: inline-block;
         }
 
+        /* --- BILAN --- */
         #bilan-container {
-            display: none; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px var(--shadow-medium); margin-top: 20px;
+            display: none;
+            margin-bottom: 22px;
         }
-        .bilan-item { padding: 15px 0; border-bottom: 1px dashed #DDD; }
-        .bilan-header { display: flex; justify-content: space-between; font-weight: bold; font-size: 1.1em; }
-        .bilan-details { font-size: 0.9em; margin-top: 8px; }
-        
-        .res-good { color: var(--exact-color); font-weight: bold; }
-        .res-wrong { color: #dc3545; font-weight: bold; }
-        .res-missed { color: #6c757d; font-style: italic; }
 
-        .stats-panel { background-color: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px var(--shadow-medium); margin-top: 20px; }
-        .category-avg-bar-container { display: flex; align-items: center; margin-bottom: 12px; height: 30px; }
-        .category-avg-label { font-size: 0.9em; width: 180px; text-align: right; margin-right: 15px; font-weight: bold; color: var(--text-dark); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-        .category-avg-bar-fill { height: 100%; background: #FF8C00; border-radius: 4px; display: flex; align-items: center; justify-content: flex-end; padding-right: 10px; color: white; font-size: 0.8em; min-width: 35px; transition: width 0.8s ease-out; }
+        .bilan-item {
+            padding: 14px 0;
+            border-bottom: 1px dashed var(--border-color);
+        }
+        .bilan-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 700;
+            font-size: 1.05rem;
+        }
+        .bilan-details { font-size: 0.9rem; margin-top: 6px; }
+        .res-good { color: var(--exact-color); font-weight: 700; }
+        .res-wrong { color: var(--danger-color); font-weight: 700; }
+        .res-missed { color: var(--text-medium); font-style: italic; }
 
-        #gameTimer { font-size: 1.5em; font-weight: bold; color: var(--primary-color); transition: all 0.3s ease; }
-        #playedThemesProgressBar { width: 100%; background: #E9ECEF; border-radius: 8px; height: 20px; margin-bottom: 10px; overflow: hidden; }
-        #playedThemesProgressFill { background: var(--primary-color); height: 100%; width: 0%; transition: width 0.5s; color: white; text-align: center; font-size: 0.8em; line-height: 20px; }
+        /* --- STATS & HISTORIQUE --- */
+        .stats-panel, .history-panel { margin-top: 22px; }
 
-        button { padding: 10px 15px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; display: inline-block; font-size: 0.95rem; }
-        button:disabled { opacity: 0.5; cursor: not-allowed; }
-        .btn-primary { background: var(--primary-color); color: white; }
-        .btn-secondary { background: var(--approx-color); color: white; }
-        .btn-danger { background: #DC3545; color: white; }
-        .btn-info { background: #17a2b8; color: white; }
+        .category-avg-bar-container {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            height: 28px;
+        }
+        .category-avg-label {
+            font-size: 0.88rem;
+            width: 190px;
+            text-align: right;
+            margin-right: 14px;
+            font-weight: 600;
+            color: var(--text-dark);
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .category-avg-bar-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--accent-color), var(--primary-color));
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 10px;
+            color: #FFFFFF;
+            font-size: 0.78rem;
+            font-weight: 700;
+            min-width: 44px;
+            transition: width 0.8s ease-out;
+        }
 
-        #newThemeBtn {
-            padding: 15px 40px;
-            font-size: 1.2em;
+        .history-table {
             width: 100%;
-            max-width: 400px;
-            margin-top: 15px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: transform 0.1s;
+            border-collapse: collapse;
+            margin-top: 8px;
         }
-        #newThemeBtn:active { transform: scale(0.98); }
+        .history-table th, .history-table td {
+            text-align: left;
+            padding: 11px 12px;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .history-table th {
+            background-color: var(--bg-card-alt);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--text-medium);
+        }
 
+        /* --- MODALE --- */
         #rulesModal {
-            display: none; position: fixed; z-index: 100; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5);
+            display: none;
+            position: fixed;
+            z-index: 100;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.55);
+            backdrop-filter: blur(3px);
         }
         .modal-content {
-            background-color: white; margin: 10% auto; padding: 25px; border-radius: 10px; width: 80%; max-width: 600px; box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            background-color: var(--bg-card);
+            color: var(--text-dark);
+            border: 1px solid var(--border-color);
+            margin: 8% auto;
+            padding: 26px;
+            border-radius: var(--radius);
+            width: 90%;
+            max-width: 600px;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
         }
-        .modal-header { border-bottom: 2px solid var(--primary-color); padding-bottom: 10px; margin-bottom: 15px; font-size: 1.4em; font-weight: bold; }
-
-        .history-panel { background-color: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px var(--shadow-medium); margin-top: 20px; }
-        .history-table { width: 100%; border-collapse: collapse; margin-top: 10px; }
-        .history-table th, .history-table td { text-align: left; padding: 12px; border-bottom: 1px solid #EEE; }
-        .history-table th { background-color: var(--background-light); }
-
-        #pseudo-container { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-        #pseudoInput { padding: 10px; border-radius: 5px; border: 1px solid #ced4da; min-width: 220px; }
-        #cardsStatus { width: 100%; font-size: 0.9em; color: var(--text-medium); }
+        .modal-header {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            font-size: 1.35rem;
+            font-weight: 700;
+        }
     </style>
 </head>
 <body>
 
-<div style="font-size:12px;color:#666;">MAJ 28/12/2026</div>
-
-<div id="main-header-container">
-    <img id="fresqueImage" src="Fresque.png" alt="Fresque" />
-    <div id="topRightContainer">
-        <div id="top10Container">
-            <h3>🏆 Top 10 Champions</h3>
-            <ul id="top10List"><li>Aucune partie</li></ul>
+<div class="app-wrapper">
+    <div class="top-bar">
+        <div>
+            <span class="brand-title">Résonance</span>
+            <span class="brand-meta">MAJ 28/12/2026</span>
         </div>
-        <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px var(--shadow-medium); text-align: center;">
-            <h3>📊 Moyenne globale</h3>
-            <p id="averageScoreDisplay" style="font-size: 2em; color: var(--accent-color); font-weight: bold; margin: 0;">0</p>
-            <div style="margin-top: 10px; font-size: 0.85em; color: var(--text-medium);">
-                Thèmes trouvés (≥1 rép.) : <span id="foundThemesRate" style="font-weight: bold; color: #1a5c20;">0%</span><br>
-                Moy. réponses/thème : <span id="avgResponseCount" style="font-weight: bold; color: var(--primary-color);">0.00</span>
+        <div class="theme-switcher" role="group" aria-label="Choisir le thème visuel">
+            <span>Style :</span>
+            <button type="button" class="theme-btn" data-set-theme="editorial">Éditorial</button>
+            <button type="button" class="theme-btn" data-set-theme="dark">Sombre</button>
+            <button type="button" class="theme-btn" data-set-theme="retro">Rétro</button>
+            <button type="button" class="theme-btn" data-set-theme="neon">Néon</button>
+        </div>
+    </div>
+
+    <div id="main-header-container">
+        <img id="fresqueImage" src="Fresque.png" alt="Fresque" />
+        <div id="topRightContainer">
+            <div id="top10Container" class="card">
+                <h3>🏆 Top 10 Champions</h3>
+                <ul id="top10List"><li>Aucune partie</li></ul>
+            </div>
+            <div class="card avg-card">
+                <h3>📊 Moyenne globale</h3>
+                <p id="averageScoreDisplay">0</p>
+                <div style="margin-top: 8px; font-size: 0.86rem; color: var(--text-medium);">
+                    Thèmes trouvés (≥1 rép.) : <span id="foundThemesRate" style="font-weight: 700; color: var(--exact-color);">0%</span><br>
+                    Moy. réponses/thème : <span id="avgResponseCount" style="font-weight: 700; color: var(--primary-color);">0.00</span>
+                </div>
             </div>
         </div>
     </div>
-</div>
 
-<div id="pseudo-container">
-    <input type="text" id="pseudoInput" placeholder="Votre Pseudo">
-    <button id="partieBtn" class="btn-primary" disabled>Démarrer la partie</button>
-    <button id="rulesBtn" class="btn-info">Règles du Jeu</button>
-    <button id="resetBtn" class="btn-danger">Réinitialiser tout</button>
-    <div id="cardsStatus">Chargement de cards2025_V3.txt…</div>
-</div>
-
-<div id="game-area" style="display:none;">
-    <div style="display: flex; justify-content: space-between; align-items: center;">
-        <div style="text-align: center;">
-            <div id="gameTimer">01:30</div>
-            <div id="liveScoreDisplay" style="font-size: 1.1em; font-weight: bold; color: var(--accent-color);">Score : 0</div>
-        </div>
-        <div style="width: 200px;">
-            <div id="playedThemesProgressBar"><div id="playedThemesProgressFill"></div></div>
-        </div>
-    </div>
-    
-    <div id="theme-container" style="text-align:center; margin: 20px 0;">
-        <span id="category-display" style="color: var(--text-medium); font-weight: bold; text-transform: uppercase; letter-spacing: 1px;"></span><br>
-        <span id="theme-display" style="font-size: 2.2em; font-weight: bold; color: var(--primary-color);"></span><br>
-        <button id="newThemeBtn" class="btn-secondary">Thème Suivant (DOUBLE ENTRÉE ou F9)</button>
+    <div id="pseudo-container">
+        <input type="text" id="pseudoInput" placeholder="Votre Pseudo">
+        <button id="partieBtn" class="btn-primary" disabled>Démarrer la partie</button>
+        <button id="rulesBtn" class="btn-info">Règles du Jeu</button>
+        <button id="resetBtn" class="btn-danger">Réinitialiser tout</button>
+        <input type="file" id="cardsFileInput" accept=".txt,text/plain" style="display:none;">
+        <button type="button" id="fallbackFileBtn" class="btn-secondary" style="display:none;">Charger cards2025_V3.txt</button>
+        <div id="cardsStatus">Chargement de cards2025_V3.txt…</div>
     </div>
 
-    <div class="input-container" id="inputs"></div>
-</div>
+    <div id="game-area" style="display:none;">
+        <div class="game-hud">
+            <div>
+                <div id="gameTimer">01:30</div>
+                <div id="liveScoreDisplay">Score : 0</div>
+            </div>
+            <div class="progress-wrapper">
+                <div id="playedThemesProgressBar"><div id="playedThemesProgressFill"></div></div>
+            </div>
+        </div>
 
-<div id="bilan-container">
-    <h3>📝 Bilan détaillé de votre partie</h3>
-    <div id="total-score-bilan-top" style="font-size: 1.5em; font-weight: bold; color: var(--primary-color); margin-bottom: 20px;"></div>
-    <div id="bilan-list"></div>
-    <div style="margin-top: 20px; font-size: 1.2em; font-weight: bold; text-align: right;" id="total-score-bilan"></div>
-    <button onclick="location.reload()" class="btn-primary" style="margin-top:15px;">Fermer et revenir à l'accueil</button>
-</div>
+        <div id="theme-container">
+            <span id="category-display"></span>
+            <span id="theme-display"></span>
+            <button id="newThemeBtn" class="btn-secondary">Thème Suivant (DOUBLE ENTRÉE ou F9)</button>
+        </div>
 
-<div class="stats-panel">
-    <h3>📈 Évolution du score moyen global</h3>
-    <div id="scoreEvolutionChart" style="margin-bottom: 30px; background: #fff; padding: 10px; border-radius: 5px;"></div>
+        <div class="input-container" id="inputs"></div>
+    </div>
 
-    <h3>📈 Score moyen par Catégorie</h3>
-    <div id="averageScoreByCategoryChart"></div>
-</div>
+    <div id="bilan-container" class="card">
+        <h3>📝 Bilan détaillé de votre partie</h3>
+        <div id="total-score-bilan-top" style="font-size: 1.5rem; font-weight: 800; color: var(--primary-color); margin-bottom: 18px;"></div>
+        <div id="bilan-list"></div>
+        <div style="margin-top: 20px; font-size: 1.2rem; font-weight: 700; text-align: right;" id="total-score-bilan"></div>
+        <button onclick="location.reload()" class="btn-primary" style="margin-top:15px;">Fermer et revenir à l'accueil</button>
+    </div>
 
-<div class="history-panel">
-    <h3>📜 Historique Complet des Parties</h3>
-    <table class="history-table">
-        <thead>
-            <tr>
-                <th>N°</th>
-                <th>Joueur</th>
-                <th>Score</th>
-                <th>Date et Heure</th>
-            </tr>
-        </thead>
-        <tbody id="historyTableBody"></tbody>
-    </table>
+    <div class="stats-panel card">
+        <h3>📈 Évolution du score moyen global</h3>
+        <div id="scoreEvolutionChart" style="margin-bottom: 28px; padding: 10px; border-radius: 8px; background: var(--bg-card-alt); border: 1px solid var(--border-color);"></div>
+
+        <h3>📈 Score moyen par Catégorie</h3>
+        <div id="averageScoreByCategoryChart"></div>
+    </div>
+
+    <div class="history-panel card">
+        <h3>📜 Historique Complet des Parties</h3>
+        <div style="overflow-x:auto;">
+            <table class="history-table">
+                <thead>
+                    <tr>
+                        <th>N°</th>
+                        <th>Joueur</th>
+                        <th>Score</th>
+                        <th>Date et Heure</th>
+                    </tr>
+                </thead>
+                <tbody id="historyTableBody"></tbody>
+            </table>
+        </div>
+    </div>
 </div>
 
 <div id="rulesModal">
@@ -249,10 +761,51 @@
 
 <script>
     const CARDS_FILE = "cards2025_V3.txt";
+    const THEME_STORAGE_KEY = "resonanceVisualTheme";
 
+    // --- GESTION DU THÈME VISUEL ---
+    function applyVisualTheme(themeName) {
+        const valid = ["editorial", "dark", "retro", "neon"];
+        const chosen = valid.includes(themeName) ? themeName : "editorial";
+        document.documentElement.setAttribute("data-theme", chosen);
+        localStorage.setItem(THEME_STORAGE_KEY, chosen);
+        document.querySelectorAll(".theme-btn").forEach(btn => {
+            btn.classList.toggle("active", btn.dataset.setTheme === chosen);
+        });
+    }
+
+    document.querySelectorAll(".theme-btn").forEach(btn => {
+        btn.addEventListener("click", () => applyVisualTheme(btn.dataset.setTheme));
+    });
+
+    // --- LOGIQUE DU JEU ---
     let themes = [];
     let history = [], allPartieScores = [], currentPartieBilan = [];
     let playedThemes = new Set(), currentAnswers = [], availableAnswers = [], gameTime = 90, timerInterval, totalScore = 0;
+    let activeThemeValidated = false;
+
+    function normalizeForMatch(str) {
+        return String(str || "")
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "")
+            .replace(/œ/gi, "oe")
+            .replace(/æ/gi, "ae")
+            .replace(/[’']/g, "'")
+            .replace(/[\u00A0\u202F]/g, " ")
+            .replace(/[-‑–—]/g, " ")
+            .replace(/\s+/g, " ")
+            .trim()
+            .toUpperCase();
+    }
+
+    function escapeHtml(str) {
+        return String(str || "")
+            .replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;")
+            .replace(/'/g, "&#39;");
+    }
 
     function isThemeHeaderLine(line) {
         return /^(EXPERT|G[ée]ographie.*|Science.*|Culture.*|Nature.*|Histoire.*|Sports.*|Vie quotidienne.*|Vocabulaire.*|Noms.*)\s*[-‑–—]/i.test(line);
@@ -270,7 +823,6 @@
                 continue;
             }
 
-            // Format "Catégorie-Thème : rep1, rep2, rep3"
             const colonIdx = line.indexOf(":");
             if (isThemeHeaderLine(line) && colonIdx !== -1) {
                 const title = line.slice(0, colonIdx).trim();
@@ -285,7 +837,6 @@
                 continue;
             }
 
-            // Format bloc : ligne titre puis une réponse par ligne
             if (isThemeHeaderLine(line) && !currentTitle) {
                 currentTitle = line;
                 if (!parsedMap.has(currentTitle)) parsedMap.set(currentTitle, new Set());
@@ -306,24 +857,28 @@
         themes = loadedThemes;
         const statusEl = document.getElementById("cardsStatus");
         const startBtn = document.getElementById("partieBtn");
+        const fallbackBtn = document.getElementById("fallbackFileBtn");
 
         if (themes.length === 0) {
             startBtn.disabled = true;
+            fallbackBtn.style.display = "inline-block";
             statusEl.textContent = `Aucun thème valide détecté dans ${sourceLabel}.`;
-            statusEl.style.color = "#dc3545";
+            statusEl.style.color = "var(--danger-color)";
             return;
         }
 
         const totalAnswers = themes.reduce((acc, t) => acc + t.answers.length, 0);
         startBtn.disabled = false;
+        fallbackBtn.style.display = "none";
         statusEl.textContent = `${themes.length} thèmes (${totalAnswers} réponses) chargés depuis ${sourceLabel}.`;
-        statusEl.style.color = "#1a5c20";
+        statusEl.style.color = "var(--exact-color)";
         updateProgressBar();
     }
 
     async function loadCardsFile() {
         const statusEl = document.getElementById("cardsStatus");
         const startBtn = document.getElementById("partieBtn");
+        const fallbackBtn = document.getElementById("fallbackFileBtn");
         try {
             const response = await fetch(CARDS_FILE, { cache: "no-store" });
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -332,8 +887,9 @@
         } catch (err) {
             themes = [];
             startBtn.disabled = true;
-            statusEl.textContent = `Chargement auto impossible de ${CARDS_FILE} (${err.message}). Vérifiez qu'il est servi par un serveur HTTP (ex. GitHub Pages ou serveur local).`;
-            statusEl.style.color = "#dc3545";
+            fallbackBtn.style.display = "inline-block";
+            statusEl.textContent = `Chargement auto impossible de ${CARDS_FILE} (${err.message}). Utilisez le bouton ci-contre pour charger le fichier local.`;
+            statusEl.style.color = "var(--danger-color)";
         }
     }
 
@@ -373,47 +929,87 @@
         return points;
     }
 
+    function findBestMatch(rawVal, candidateAnswers) {
+        const normVal = normalizeForMatch(rawVal);
+        if (!normVal) return null;
+        const maxAllowedDist = normVal.length <= 4 ? 0 : (normVal.length <= 6 ? 1 : 2);
+        let matchedExact = null;
+        const approxMatches = [];
+
+        for (const ans of candidateAnswers) {
+            const normAns = normalizeForMatch(ans);
+            const dist = getLevenshteinDistance(normVal, normAns);
+            if (dist === 0) {
+                matchedExact = ans;
+                break;
+            }
+            if (dist <= maxAllowedDist) {
+                approxMatches.push({ ans, dist });
+            }
+        }
+
+        if (matchedExact) {
+            return { answer: matchedExact, dist: 0, isExact: true };
+        }
+        if (approxMatches.length > 0) {
+            approxMatches.sort((a, b) => a.dist - b.dist || a.ans.localeCompare(b.ans));
+            return { answer: approxMatches[0].ans, dist: approxMatches[0].dist, isExact: false };
+        }
+        return null;
+    }
+
     function startPartie() {
         if (themes.length === 0) return alert("Le fichier cards2025_V3.txt n'a pas pu être chargé.");
-        if(!document.getElementById("pseudoInput").value.trim()) return alert("Veuillez entrer un pseudo.");
+        if (!document.getElementById("pseudoInput").value.trim()) return alert("Veuillez entrer un pseudo.");
+        clearInterval(timerInterval);
+        playedThemes = new Set();
+        currentPartieBilan = [];
+        totalScore = 0;
+        gameTime = 90;
+        activeThemeValidated = false;
+        document.getElementById("liveScoreDisplay").textContent = "Score : 0";
+        updateTimerDisplay();
         document.getElementById("pseudo-container").style.display = "none";
+        document.getElementById("bilan-container").style.display = "none";
         document.getElementById("game-area").style.display = "block";
-        nextTheme(); 
+        nextTheme();
         timerInterval = setInterval(() => {
-            gameTime--; 
+            gameTime--;
             updateTimerDisplay();
-            if(gameTime <= 0) endGame();
+            if (gameTime <= 0) endGame();
         }, 1000);
     }
 
     function nextTheme() {
-        if(playedThemes.size > 0) validateCurrentTheme();
-        if(playedThemes.size >= themes.length) return endGame();
-        
+        if (playedThemes.size > 0 && !activeThemeValidated) validateCurrentTheme();
+        if (playedThemes.size >= themes.length) return endGame();
+
         const inputsContainer = document.getElementById("inputs");
         const themeInfo = document.getElementById("theme-container");
         inputsContainer.classList.remove("fade-in");
         themeInfo.classList.remove("fade-in");
         void inputsContainer.offsetWidth;
-        
+
         let themeObj;
-        do { themeObj = themes[Math.floor(Math.random() * themes.length)]; 
-        } while(playedThemes.has(themeObj.title));
+        do {
+            themeObj = themes[Math.floor(Math.random() * themes.length)];
+        } while (playedThemes.has(themeObj.title));
         playedThemes.add(themeObj.title);
+        activeThemeValidated = false;
         currentAnswers = themeObj.answers;
         availableAnswers = [...currentAnswers];
         const dashIndex = themeObj.title.indexOf('-');
         let cat = dashIndex !== -1 ? themeObj.title.substring(0, dashIndex).trim() : "Général";
         let thm = dashIndex !== -1 ? themeObj.title.substring(dashIndex + 1).trim() : themeObj.title;
-        
+
         const categoryDisplay = document.getElementById("category-display");
         categoryDisplay.textContent = cat;
-        categoryDisplay.style.color = (cat.toUpperCase() === "EXPERT") ? "#dc3545" : "var(--text-medium)";
-        
+        categoryDisplay.style.color = (cat.toUpperCase() === "EXPERT") ? "var(--danger-color)" : "var(--text-medium)";
+
         document.getElementById("theme-display").textContent = thm;
         setupInputs();
         updateProgressBar();
-        
+
         inputsContainer.classList.add("fade-in");
         themeInfo.classList.add("fade-in");
 
@@ -424,17 +1020,22 @@
     function setupInputs() {
         const container = document.getElementById("inputs");
         container.innerHTML = "";
-        for(let i=0; i<8; i++) {
-            const wrap = document.createElement("div"); wrap.className = "input-wrapper";
+        for (let i = 0; i < 8; i++) {
+            const wrap = document.createElement("div");
+            wrap.className = "input-wrapper";
             const input = document.createElement("input");
             input.type = "text";
-            input.dataset.validated = "false"; 
-            input.oninput = (e) => { 
+            input.className = "quiz-input";
+            input.placeholder = `Réponse ${i + 1}`;
+            input.dataset.validated = "false";
+            input.dataset.matchedAnswer = "";
+            input.dataset.points = "0";
+            input.oninput = (e) => {
                 e.target.value = e.target.value.toUpperCase();
-                if(input.dataset.validated === "false") {
+                if (input.dataset.validated === "false") {
                     input.classList.remove("correct-exact", "correct-approx", "duplicate-input", "approx-duplicate-input", "partial-input");
-                    const val = e.target.value.trim();
-                    if(val && availableAnswers.some(a => a.toUpperCase().startsWith(val))) {
+                    const val = normalizeForMatch(e.target.value);
+                    if (val && availableAnswers.some(a => normalizeForMatch(a).startsWith(val))) {
                         input.classList.add("partial-input");
                     }
                 }
@@ -444,116 +1045,117 @@
                     checkLive(input);
                 }
             };
-            wrap.appendChild(input); container.appendChild(wrap);
+            wrap.appendChild(input);
+            container.appendChild(wrap);
         }
     }
 
     function checkLive(input) {
-        const val = input.value.trim().toUpperCase();
+        const rawVal = input.value.trim();
+        const val = rawVal.toUpperCase();
         const wrap = input.parentElement;
         const catLabel = document.getElementById("category-display").textContent;
         wrap.querySelectorAll(".score-badge").forEach(b => b.remove());
-        
-        if(input.dataset.validated === "true") return;
+
+        if (input.dataset.validated === "true") return;
 
         input.classList.remove("correct-exact", "correct-approx", "duplicate-input", "approx-duplicate-input", "partial-input");
-        if(!val) return;
+        if (!val) return;
 
-        let matches = [];
-        let matchedExact = null;
-        let maxAllowedDist = val.length <= 4 ? 0 : (val.length <= 6 ? 1 : 2);
-        for (let ans of availableAnswers) {
-            let dist = getLevenshteinDistance(val, ans.toUpperCase());
-            if (dist === 0) { matchedExact = ans; break; }
-            if (dist <= maxAllowedDist) matches.push(ans);
-        }
-
-        if (matchedExact || matches.length > 0) {
+        const availableMatch = findBestMatch(val, availableAnswers);
+        if (availableMatch) {
+            const finalAns = availableMatch.answer;
+            const pointsGained = calculatePoints(val, finalAns, catLabel);
             playSuccessSound();
-            let pointsGained = 0;
-            let finalAns = "";
 
-            if (matchedExact) {
-                pointsGained = calculatePoints(val, matchedExact, catLabel);
-                finalAns = matchedExact;
-            } else {
-                matches.sort((a, b) => a.localeCompare(b));
-                pointsGained = calculatePoints(val, matches[0], catLabel);
-                finalAns = matches[0];
-            }
-            
             input.value = finalAns.toUpperCase();
             input.classList.add("correct-exact");
-
             input.dataset.validated = "true";
+            input.dataset.matchedAnswer = finalAns;
+            input.dataset.points = String(pointsGained);
             availableAnswers = availableAnswers.filter(a => a !== finalAns);
-            
-            const b = document.createElement("div"); 
-            b.className = "score-badge"; 
+
+            const b = document.createElement("div");
+            b.className = "score-badge";
             b.style.backgroundColor = "var(--exact-color)";
-            b.textContent = "+" + pointsGained; 
+            b.textContent = "+" + pointsGained;
             wrap.appendChild(b);
 
             totalScore += pointsGained;
             document.getElementById("liveScoreDisplay").textContent = "Score : " + totalScore;
+            return;
+        }
+
+        const alreadyMatchedMatch = findBestMatch(val, currentAnswers);
+        if (alreadyMatchedMatch) {
+            input.classList.add(alreadyMatchedMatch.isExact ? "duplicate-input" : "approx-duplicate-input");
         }
     }
 
     function validateCurrentTheme() {
+        if (activeThemeValidated) return;
+        activeThemeValidated = true;
+
         const inputs = Array.from(document.querySelectorAll("#inputs input"));
         const thmLabel = document.getElementById("theme-display").textContent;
         const catLabel = document.getElementById("category-display").textContent;
-        
-        let scoreTurn = 0; 
-        let foundDetails = [], errorDetails = [], matchedAnswers = new Set();
-        
-        inputs.forEach(i => {
-            let v = i.value.trim().toUpperCase();
-            if(!v) return;
-            
-            let bestMatch = null; let minDist = 99;
-            let maxAllowedDist = v.length <= 4 ? 0 : (v.length <= 6 ? 1 : 2);
-            
-            currentAnswers.forEach(a => {
-                let dist = getLevenshteinDistance(v, a.toUpperCase());
-                if(dist <= maxAllowedDist && dist < minDist) { minDist = dist; bestMatch = a; }
-            });
 
-            if(bestMatch && !matchedAnswers.has(bestMatch)) {
-                let p = calculatePoints(v, bestMatch, catLabel);
-                if (i.dataset.validated !== "true") {
-                    totalScore += p;
+        let scoreTurn = 0;
+        let foundDetails = [], errorDetails = [], matchedAnswers = new Set();
+
+        inputs.forEach(i => {
+            const v = i.value.trim().toUpperCase();
+            if (!v) return;
+
+            if (i.dataset.validated === "true" && i.dataset.matchedAnswer) {
+                const matchedAns = i.dataset.matchedAnswer;
+                const p = Number(i.dataset.points || 0);
+                if (!matchedAnswers.has(matchedAns)) {
+                    matchedAnswers.add(matchedAns);
+                    scoreTurn += p;
+                    foundDetails.push({ user: v, original: matchedAns, pts: p, type: 'exact' });
                 }
+                return;
+            }
+
+            const match = findBestMatch(v, currentAnswers);
+            if (match && !matchedAnswers.has(match.answer)) {
+                const p = calculatePoints(v, match.answer, catLabel);
+                totalScore += p;
                 scoreTurn += p;
-                matchedAnswers.add(bestMatch);
-                foundDetails.push({ user: v, original: bestMatch, pts: p, type: 'exact' });
-            } else if (!bestMatch) {
+                matchedAnswers.add(match.answer);
+                foundDetails.push({ user: v, original: match.answer, pts: p, type: 'exact' });
+            } else if (!match) {
                 errorDetails.push(v);
             }
         });
 
+        document.getElementById("liveScoreDisplay").textContent = "Score : " + totalScore;
+
         const missing = currentAnswers.filter(a => !matchedAnswers.has(a));
         currentPartieBilan.push({ category: catLabel, theme: thmLabel, score: scoreTurn, found: foundDetails, errors: errorDetails, missing: missing });
-        
+
         history.push({ category: catLabel, score: scoreTurn, answersCount: matchedAnswers.size });
         localStorage.setItem("themeHistory", JSON.stringify(history));
     }
 
     function endGame() {
         clearInterval(timerInterval);
-        validateCurrentTheme();
+        if (playedThemes.size > 0 && !activeThemeValidated) {
+            validateCurrentTheme();
+        }
         document.getElementById("game-area").style.display = "none";
         document.getElementById("bilan-container").style.display = "block";
         const list = document.getElementById("bilan-list");
         list.innerHTML = "";
-        
+
         currentPartieBilan.forEach(b => {
-            let goodStr = b.found.map(f => `<span class="res-good">${f.original} (+${f.pts})</span>`).join(", ");
-            let wrongStr = b.errors.map(e => `<span class="res-wrong">${e}</span>`).join(", ");
-            let missStr = b.missing.map(m => `<span class="res-missed">${m}</span>`).join(", ");
+            let goodStr = b.found.map(f => `<span class="res-good">${escapeHtml(f.original)} (+${f.pts})</span>`).join(", ");
+            let wrongStr = b.errors.map(e => `<span class="res-wrong">${escapeHtml(e)}</span>`).join(", ");
+            let missStr = b.missing.map(m => `<span class="res-missed">${escapeHtml(m)}</span>`).join(", ");
             list.innerHTML += `
                 <div class="bilan-item">
-                    <div class="bilan-header"><span><small style="color:var(--text-medium);">${b.category} :</small> ${b.theme}</span><b>${b.score} pts</b></div>
+                    <div class="bilan-header"><span><small style="color:var(--text-medium);">${escapeHtml(b.category)} :</small> ${escapeHtml(b.theme)}</span><b>${b.score} pts</b></div>
                     <div class="bilan-details">
                         ${goodStr ? `<div>✅ <b>Réponses :</b> ${goodStr}</div>` : ""}
                         ${wrongStr ? `<div>❌ <b>Fausses :</b> ${wrongStr}</div>` : ""}
@@ -561,32 +1163,38 @@
                     </div>
                 </div>`;
         });
-        
+
         document.getElementById("total-score-bilan-top").textContent = "Score Final : " + totalScore + " pts";
         document.getElementById("total-score-bilan").textContent = "Score Final : " + totalScore + " pts";
-        
-        const pseudo = document.getElementById("pseudoInput").value;
+
+        const pseudo = document.getElementById("pseudoInput").value.trim();
         const now = new Date();
         const dateStr = now.getDate().toString().padStart(2, '0') + "." + (now.getMonth() + 1).toString().padStart(2, '0') + "." + now.getFullYear() + " " + now.getHours().toString().padStart(2, '0') + ":" + now.getMinutes().toString().padStart(2, '0');
-        
+
         allPartieScores.push({ pseudo, score: totalScore, date: dateStr });
         localStorage.setItem("allPartieScores", JSON.stringify(allPartieScores));
-        
-        updateStats(); updateTop10(); updateHistoryTable();
+        const avgTotal = allPartieScores.reduce((a, b) => a + b.score, 0);
+        document.getElementById("averageScoreDisplay").textContent = allPartieScores.length ? Math.round(avgTotal / allPartieScores.length) : 0;
+
+        updateStats();
+        updateTop10();
+        updateHistoryTable();
     }
 
     function updateStats() {
         const chart = document.getElementById("averageScoreByCategoryChart");
-        chart.innerHTML = ""; const stats = {};
-        
+        chart.innerHTML = "";
+        const stats = {};
+
         let totalThemes = history.length;
         let totalResponses = 0;
         let themesWithAnswersCount = 0;
 
-        history.forEach(h => { 
-            if(!stats[h.category]) stats[h.category] = { total: 0, count: 0 };
-            stats[h.category].total += h.score; stats[h.category].count++; 
-            
+        history.forEach(h => {
+            if (!stats[h.category]) stats[h.category] = { total: 0, count: 0 };
+            stats[h.category].total += h.score;
+            stats[h.category].count++;
+
             if ((h.answersCount || 0) > 0) themesWithAnswersCount++;
             totalResponses += (h.answersCount || 0);
         });
@@ -601,14 +1209,14 @@
         Object.keys(stats).map(cat => ({ name: cat, avg: stats[cat].total / stats[cat].count })).sort((a, b) => b.avg - a.avg).forEach(stat => {
             const average = Math.round(stat.avg);
             const widthPct = Math.min((average / 100) * 100, 100);
-            chart.innerHTML += `<div class="category-avg-bar-container"><div class="category-avg-label">${stat.name}</div><div class="category-avg-bar-fill" style="width:${widthPct}%">${average} pts</div></div>`;
+            chart.innerHTML += `<div class="category-avg-bar-container"><div class="category-avg-label">${escapeHtml(stat.name)}</div><div class="category-avg-bar-fill" style="width:${widthPct}%">${average} pts</div></div>`;
         });
 
         const evolutionChart = document.getElementById("scoreEvolutionChart");
         evolutionChart.innerHTML = "";
-        
+
         if (allPartieScores.length === 0) {
-            evolutionChart.innerHTML = "<p style='color:var(--text-medium); font-style:italic; font-size:0.9em;'>Aucune partie enregistrée</p>";
+            evolutionChart.innerHTML = "<p style='color:var(--text-medium); font-style:italic; font-size:0.9em; margin:8px;'>Aucune partie enregistrée</p>";
         } else {
             let runningSum = 0;
             const movingAverages = allPartieScores.map((p, index) => {
@@ -619,13 +1227,13 @@
             const movingAvg5 = movingAverages.map((_, i) => {
                 const start = Math.max(0, i - 4);
                 const vals = movingAverages.slice(start, i + 1).map(v => v.y);
-                return { x: i + 1, y: vals.reduce((a,b)=>a+b,0) / vals.length };
+                return { x: i + 1, y: vals.reduce((a, b) => a + b, 0) / vals.length };
             });
 
             const movingAvg10 = movingAverages.map((_, i) => {
                 const start = Math.max(0, i - 9);
                 const vals = movingAverages.slice(start, i + 1).map(v => v.y);
-                return { x: i + 1, y: vals.reduce((a,b)=>a+b,0) / vals.length };
+                return { x: i + 1, y: vals.reduce((a, b) => a + b, 0) / vals.length };
             });
 
             const allY = [
@@ -669,18 +1277,18 @@
 
             evolutionChart.innerHTML = `
                 <svg viewBox="0 0 ${svgWidth} ${svgHeight}" width="100%" height="150" style="overflow: visible;">
-                    <line x1="${paddingLeft}" y1="${paddingTop}" x2="${svgWidth - paddingRight}" y2="${paddingTop}" stroke="#E9ECEF" stroke-dasharray="3,3" />
-                    <line x1="${paddingLeft}" y1="${paddingTop + graphHeight/2}" x2="${svgWidth - paddingRight}" y2="${paddingTop + graphHeight/2}" stroke="#E9ECEF" stroke-dasharray="3,3" />
-                    <line x1="${paddingLeft}" y1="${paddingTop + graphHeight}" x2="${svgWidth - paddingRight}" y2="${paddingTop + graphHeight}" stroke="#6C757D" stroke-width="1" />
-                    
+                    <line x1="${paddingLeft}" y1="${paddingTop}" x2="${svgWidth - paddingRight}" y2="${paddingTop}" stroke="var(--border-color)" stroke-dasharray="3,3" />
+                    <line x1="${paddingLeft}" y1="${paddingTop + graphHeight/2}" x2="${svgWidth - paddingRight}" y2="${paddingTop + graphHeight/2}" stroke="var(--border-color)" stroke-dasharray="3,3" />
+                    <line x1="${paddingLeft}" y1="${paddingTop + graphHeight}" x2="${svgWidth - paddingRight}" y2="${paddingTop + graphHeight}" stroke="var(--text-medium)" stroke-width="1" />
+
                     <text x="${paddingLeft - 8}" y="${paddingTop + 4}" font-size="9" text-anchor="end" fill="var(--text-medium)">${Math.round(maxAvg)}</text>
                     <text x="${paddingLeft - 8}" y="${paddingTop + graphHeight/2 + 4}" font-size="9" text-anchor="end" fill="var(--text-medium)">${Math.round((minAvg + maxAvg)/2)}</text>
                     <text x="${paddingLeft - 8}" y="${paddingTop + graphHeight + 4}" font-size="9" text-anchor="end" fill="var(--text-medium)">${Math.round(minAvg)}</text>
-                    
+
                     ${movingAverages.length > 1 ? `<polyline points="${pointsString}" fill="none" stroke="var(--primary-color)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />` : ''}
-                    ${movingAverages.length > 1 ? `<polyline points="${pointsString5}" fill="none" stroke="red" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />` : ''}
-                    ${movingAverages.length > 1 ? `<polyline points="${pointsString10}" fill="none" stroke="green" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />` : ''}
-                    
+                    ${movingAverages.length > 1 ? `<polyline points="${pointsString5}" fill="none" stroke="var(--danger-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />` : ''}
+                    ${movingAverages.length > 1 ? `<polyline points="${pointsString10}" fill="none" stroke="var(--exact-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />` : ''}
+
                     ${dotsHTML}
                     ${xAxisHTML}
                 </svg>
@@ -689,29 +1297,32 @@
     }
 
     function updateTop10() {
-        const l = document.getElementById("top10List"); l.innerHTML = "";
-        if(allPartieScores.length === 0) { l.innerHTML = "<li>Aucune partie</li>"; return; }
-        const sortedForTop = [...allPartieScores].sort((a,b) => b.score - a.score);
+        const l = document.getElementById("top10List");
+        l.innerHTML = "";
+        if (allPartieScores.length === 0) {
+            l.innerHTML = "<li>Aucune partie</li>";
+            return;
+        }
+        const sortedForTop = [...allPartieScores].sort((a, b) => b.score - a.score);
         sortedForTop.slice(0, 10).forEach((p, i) => {
-            l.innerHTML += `<li><span>#${i+1} <b>${p.pseudo}</b> <small style="color:var(--text-medium); font-size:0.8em;">(${p.date})</small></span><span style="color:var(--accent-color)">${p.score}</span></li>`;
+            l.innerHTML += `<li><span>#${i+1} <b>${escapeHtml(p.pseudo)}</b> <small style="color:var(--text-medium); font-size:0.8em;">(${escapeHtml(p.date)})</small></span><span style="color:var(--accent-color); font-weight:700;">${p.score}</span></li>`;
         });
     }
 
     function updateHistoryTable() {
-        const tbody = document.getElementById("historyTableBody"); tbody.innerHTML = "";
-        const sortedHistory = [...allPartieScores].sort((a,b) => b.score - a.score);
+        const tbody = document.getElementById("historyTableBody");
+        tbody.innerHTML = "";
+        const sortedHistory = [...allPartieScores].sort((a, b) => b.score - a.score);
         sortedHistory.forEach((p, i) => {
-            const row = `<tr><td>${i+1}</td><td><b>${p.pseudo}</b></td><td style="color:var(--primary-color); font-weight:bold;">${p.score}</td><td>${p.date}</td></tr>`;
+            const row = `<tr><td>${i+1}</td><td><b>${escapeHtml(p.pseudo)}</b></td><td style="color:var(--primary-color); font-weight:700;">${p.score}</td><td>${escapeHtml(p.date)}</td></tr>`;
             tbody.innerHTML += row;
         });
     }
 
-    function updateTimerDisplay() { 
-        const m = Math.floor(gameTime/60), s = gameTime%60;
+    function updateTimerDisplay() {
+        const m = Math.floor(gameTime / 60), s = gameTime % 60;
         const timerElement = document.getElementById("gameTimer");
-        
-        timerElement.textContent = `${m}:${s<10?'0'+s:s}`;
-
+        timerElement.textContent = `${m}:${s < 10 ? '0' + s : s}`;
         if (gameTime <= 15) {
             timerElement.classList.add("timer-low");
         } else {
@@ -728,14 +1339,32 @@
     }
 
     document.getElementById("partieBtn").onclick = startPartie;
-    document.getElementById("rulesBtn").onclick = () => { document.getElementById('rulesModal').style.display='block'; };
+    document.getElementById("rulesBtn").onclick = () => { document.getElementById('rulesModal').style.display = 'block'; };
     document.getElementById("newThemeBtn").onclick = nextTheme;
-    document.getElementById("resetBtn").onclick = () => { if(confirm("Réinitialiser toutes les données ?")) { localStorage.clear(); location.reload(); } };
-    
+    document.getElementById("resetBtn").onclick = () => {
+        if (confirm("Réinitialiser toutes les données ?")) {
+            localStorage.clear();
+            location.reload();
+        }
+    };
+
+    const cardsFileInput = document.getElementById("cardsFileInput");
+    document.getElementById("fallbackFileBtn").onclick = () => cardsFileInput.click();
+    cardsFileInput.onchange = async (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const text = await file.text();
+        applyLoadedThemes(parseCardsTxt(text), file.name);
+    };
+
     let lastEnterTime = 0;
-    document.addEventListener('keydown', (e) => { 
-        if(e.key === 'F9') {
-            nextTheme(); 
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+            document.getElementById('rulesModal').style.display = 'none';
+            return;
+        }
+        if (e.key === 'F9') {
+            nextTheme();
         } else if (e.key === 'Enter') {
             const currentTime = new Date().getTime();
             if (currentTime - lastEnterTime < 500) {
@@ -747,11 +1376,14 @@
     });
 
     window.onload = () => {
+        applyVisualTheme(localStorage.getItem(THEME_STORAGE_KEY) || "editorial");
         allPartieScores = JSON.parse(localStorage.getItem("allPartieScores") || "[]");
         history = JSON.parse(localStorage.getItem("themeHistory") || "[]");
-        updateTop10(); updateStats(); updateHistoryTable();
-        const total = allPartieScores.reduce((a,b) => a+b.score, 0);
-        document.getElementById("averageScoreDisplay").textContent = allPartieScores.length ? Math.round(total/allPartieScores.length) : 0;
+        updateTop10();
+        updateStats();
+        updateHistoryTable();
+        const total = allPartieScores.reduce((a, b) => a + b.score, 0);
+        document.getElementById("averageScoreDisplay").textContent = allPartieScores.length ? Math.round(total / allPartieScores.length) : 0;
         loadCardsFile();
     };
 </script>
