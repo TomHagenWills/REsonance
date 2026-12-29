@@ -4,41 +4,52 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Résonance - Quiz Expertise</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700;8..60,800&display=swap" rel="stylesheet">
     <style>
-        /* --- THÈMES VISUELS --- */
+        /* --- THÈMES VISUELS (ÉDITORIAL & COHÉRENCE CORPUS) --- */
         :root, [data-theme="editorial"] {
             --font-main: 'Inter', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
-            --font-title: 'Inter', Arial, sans-serif;
-            --bg-body: #F1F5F9;
-            --bg-card: #FFFFFF;
-            --bg-card-alt: #F8FAFC;
-            --bg-input: #FFFDF5;
-            --border-color: #E2E8F0;
-            --border-input: #E2C044;
-            --primary-color: #2563EB;
-            --primary-hover: #1D4ED8;
-            --exact-color: #15803D;
-            --exact-bg: #DCFCE7;
-            --approx-color: #65A30D;
-            --approx-bg: #ECFCCB;
-            --duplicate-color: #7E22CE;
-            --duplicate-bg: #F3E8FF;
-            --approx-dup-color: #0284C7;
-            --approx-dup-bg: #E0F2FE;
-            --partial-bg: #FEF3C7;
-            --accent-color: #D97706;
-            --danger-color: #DC2626;
-            --info-color: #0891B2;
-            --text-dark: #0F172A;
-            --text-medium: #64748B;
-            --shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
-            --radius: 14px;
+            --font-title: 'Source Serif 4', 'Playfair Display', Georgia, serif;
+            --bg-body: #F6F3EC;
+            --bg-card: #FCFBF8;
+            --bg-card-alt: #EFECE4;
+            --bg-input: #FFFDF7;
+            --border-color: rgba(29, 34, 38, 0.14);
+            --border-input: #C9B98A;
+            --primary-color: #2B4C65;
+            --primary-hover: #1E384C;
+            --exact-color: #2F5D4A;
+            --exact-bg: rgba(47, 93, 74, 0.13);
+            --approx-color: #4D7C0F;
+            --approx-bg: rgba(77, 124, 15, 0.12);
+            --duplicate-color: #463D6B;
+            --duplicate-bg: rgba(70, 61, 107, 0.12);
+            --approx-dup-color: #3D5266;
+            --approx-dup-bg: rgba(61, 82, 102, 0.12);
+            --partial-bg: rgba(180, 83, 9, 0.13);
+            --accent-color: #7A3838;
+            --danger-color: #8B2626;
+            --info-color: #3D5266;
+            --text-dark: #1D2226;
+            --text-medium: #5A626A;
+            --shadow: 0 2px 10px rgba(29, 34, 38, 0.06);
+            --radius: 6px;
+
+            /* Couleurs sémantiques par famille du corpus */
+            --cat-geo: #2B4C65;
+            --cat-nature: #2F5D4A;
+            --cat-culture: #7A3838;
+            --cat-histoire: #463D6B;
+            --cat-science: #3D5266;
+            --cat-vocab: #5C4B2E;
+            --cat-sport: #394149;
+            --cat-default: #2B4C65;
+            --cat-accent: var(--cat-default);
         }
 
         [data-theme="dark"] {
             --font-main: 'Inter', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
-            --font-title: 'Inter', Arial, sans-serif;
+            --font-title: 'Source Serif 4', Georgia, serif;
             --bg-body: #0F172A;
             --bg-card: #1E293B;
             --bg-card-alt: #0F172A;
@@ -62,12 +73,21 @@
             --text-dark: #F1F5F9;
             --text-medium: #94A3B8;
             --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-            --radius: 14px;
+            --radius: 10px;
+            --cat-geo: #60A5FA;
+            --cat-nature: #4ADE80;
+            --cat-culture: #F87171;
+            --cat-histoire: #C084FC;
+            --cat-science: #38BDF8;
+            --cat-vocab: #FBBF24;
+            --cat-sport: #94A3B8;
+            --cat-default: #60A5FA;
+            --cat-accent: var(--cat-default);
         }
 
         [data-theme="retro"] {
             --font-main: 'Inter', Georgia, serif;
-            --font-title: 'Playfair Display', Georgia, serif;
+            --font-title: 'Source Serif 4', Georgia, serif;
             --bg-body: #F4EFE6;
             --bg-card: #FFFDF9;
             --bg-card-alt: #EFE9DD;
@@ -91,7 +111,16 @@
             --text-dark: #2C241E;
             --text-medium: #6B5E51;
             --shadow: 0 3px 12px rgba(44, 36, 30, 0.08);
-            --radius: 8px;
+            --radius: 6px;
+            --cat-geo: #2B4C65;
+            --cat-nature: #2F5D4A;
+            --cat-culture: #7C2D12;
+            --cat-histoire: #463D6B;
+            --cat-science: #3D5266;
+            --cat-vocab: #5C4B2E;
+            --cat-sport: #6B5E51;
+            --cat-default: #7C2D12;
+            --cat-accent: var(--cat-default);
         }
 
         [data-theme="neon"] {
@@ -120,7 +149,16 @@
             --text-dark: #F5F7FF;
             --text-medium: #9CA3C9;
             --shadow: 0 0 24px rgba(0, 229, 255, 0.09);
-            --radius: 16px;
+            --radius: 12px;
+            --cat-geo: #00E5FF;
+            --cat-nature: #00E676;
+            --cat-culture: #FF4081;
+            --cat-histoire: #E040FB;
+            --cat-science: #40C4FF;
+            --cat-vocab: #FFEA00;
+            --cat-sport: #9CA3C9;
+            --cat-default: #00E5FF;
+            --cat-accent: var(--cat-default);
         }
 
         /* --- BASE --- */
@@ -133,6 +171,7 @@
             background: var(--bg-body);
             color: var(--text-dark);
             line-height: 1.55;
+            -webkit-font-smoothing: antialiased;
             transition: background 0.25s ease, color 0.25s ease;
         }
 
@@ -154,18 +193,20 @@
 
         .brand-title {
             font-family: var(--font-title);
-            font-size: 1.5rem;
+            font-size: 1.65rem;
             font-weight: 800;
-            letter-spacing: -0.02em;
-            color: var(--primary-color);
+            letter-spacing: -0.015em;
+            color: var(--text-dark);
             margin: 0;
         }
 
         .brand-meta {
-            font-size: 0.78rem;
+            font-size: 0.75rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
             color: var(--text-medium);
             margin-left: 10px;
-            font-weight: 400;
+            font-weight: 600;
         }
 
         .theme-switcher {
@@ -180,7 +221,7 @@
         }
 
         .theme-switcher span {
-            font-size: 0.8rem;
+            font-size: 0.78rem;
             font-weight: 600;
             color: var(--text-medium);
             padding-left: 4px;
@@ -256,15 +297,20 @@
             border-radius: var(--radius);
             box-shadow: var(--shadow);
             border: 1px solid var(--border-color);
+            border-top: 3px solid var(--primary-color);
             padding: 20px 22px;
             transition: background 0.25s ease, border-color 0.25s ease;
         }
 
         .card h3 {
             margin: 0 0 14px;
-            font-size: 1.05rem;
+            font-family: var(--font-title);
+            font-size: 1.12rem;
             font-weight: 700;
+            letter-spacing: -0.01em;
             color: var(--text-dark);
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border-color);
         }
 
         #top10List {
@@ -297,11 +343,13 @@
         }
 
         #averageScoreDisplay {
+            font-family: var(--font-title);
             font-size: 2.8rem;
             color: var(--accent-color);
             font-weight: 800;
             margin: 4px 0;
             line-height: 1.1;
+            font-variant-numeric: tabular-nums;
         }
 
         /* --- BARRE DE CONTRÔLE PSEUDO --- */
@@ -320,7 +368,7 @@
 
         #pseudoInput {
             padding: 11px 14px;
-            border-radius: 8px;
+            border-radius: 6px;
             border: 1px solid var(--border-color);
             background: var(--bg-card-alt);
             color: var(--text-dark);
@@ -333,7 +381,7 @@
 
         #pseudoInput:focus {
             border-color: var(--primary-color);
-            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+            box-shadow: 0 0 0 3px rgba(43, 76, 101, 0.14);
         }
 
         #cardsStatus {
@@ -347,7 +395,7 @@
         button {
             padding: 11px 18px;
             border: none;
-            border-radius: 8px;
+            border-radius: 6px;
             cursor: pointer;
             font-weight: 700;
             font-family: var(--font-main);
@@ -372,11 +420,26 @@
         #game-area {
             background: var(--bg-card);
             border: 1px solid var(--border-color);
+            border-top: 4px solid var(--cat-accent);
             border-radius: var(--radius);
             box-shadow: var(--shadow);
             padding: 24px;
             margin-bottom: 22px;
+            transition: border-top-color 0.25s ease;
         }
+
+        #game-area[data-cat^="Géo"],
+        #game-area[data-cat^="Geo"] { --cat-accent: var(--cat-geo); }
+        #game-area[data-cat^="Nature"] { --cat-accent: var(--cat-nature); }
+        #game-area[data-cat^="Culture"],
+        #game-area[data-cat^="Arts"] { --cat-accent: var(--cat-culture); }
+        #game-area[data-cat^="Histoire"] { --cat-accent: var(--cat-histoire); }
+        #game-area[data-cat^="Science"] { --cat-accent: var(--cat-science); }
+        #game-area[data-cat^="Vocabulaire"],
+        #game-area[data-cat^="Langue"],
+        #game-area[data-cat^="Noms"] { --cat-accent: var(--cat-vocab); }
+        #game-area[data-cat^="Sports"] { --cat-accent: var(--cat-sport); }
+        #game-area[data-cat="EXPERT"] { --cat-accent: var(--danger-color); }
 
         .game-hud {
             display: flex;
@@ -401,6 +464,7 @@
             font-weight: 700;
             color: var(--accent-color);
             margin-top: 4px;
+            font-variant-numeric: tabular-nums;
         }
 
         .progress-wrapper { width: 220px; max-width: 100%; }
@@ -424,6 +488,7 @@
             font-size: 0.78rem;
             font-weight: 700;
             line-height: 20px;
+            font-variant-numeric: tabular-nums;
         }
 
         [data-theme="neon"] #playedThemesProgressFill,
@@ -438,33 +503,49 @@
 
         #category-display {
             display: inline-block;
-            font-size: 0.85rem;
+            font-size: 0.78rem;
             font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--text-medium);
+            letter-spacing: 0.09em;
+            color: var(--cat-accent);
             background: var(--bg-card-alt);
             border: 1px solid var(--border-color);
             padding: 4px 14px;
-            border-radius: 999px;
+            border-radius: 3px;
             margin-bottom: 10px;
+        }
+
+        #expert-badge {
+            display: inline-block;
+            margin-left: 8px;
+            padding: 3px 9px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.09em;
+            text-transform: uppercase;
+            color: var(--danger-color);
+            border: 1px solid currentColor;
+            border-radius: 3px;
+            background: transparent;
+            vertical-align: middle;
         }
 
         #theme-display {
             display: block;
             font-family: var(--font-title);
             font-size: clamp(1.7rem, 3.2vw, 2.5rem);
-            font-weight: 800;
-            color: var(--primary-color);
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            color: var(--text-dark);
             margin-bottom: 16px;
         }
 
         #newThemeBtn {
             padding: 13px 32px;
-            font-size: 1.05rem;
+            font-size: 1.02rem;
             width: 100%;
             max-width: 420px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+            box-shadow: 0 2px 8px rgba(29, 34, 38, 0.08);
         }
 
         .input-container {
@@ -482,8 +563,8 @@
             padding: 13px 14px;
             background-color: var(--bg-input);
             color: var(--text-dark);
-            border: 2px solid var(--border-input);
-            border-radius: 10px;
+            border: 1.5px solid var(--border-input);
+            border-radius: 6px;
             width: 100%;
             outline: none;
             transition: border-color 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
@@ -491,7 +572,7 @@
 
         input[type="text"].quiz-input:focus {
             border-color: var(--primary-color);
-            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18);
+            box-shadow: 0 0 0 3px rgba(43, 76, 101, 0.14);
         }
 
         input.correct-exact { border-color: var(--exact-color) !important; background-color: var(--exact-bg) !important; color: var(--exact-color) !important; font-weight: 700; }
@@ -542,6 +623,44 @@
             margin-bottom: 22px;
         }
 
+        .bilan-summary {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .bilan-stat {
+            background: var(--bg-card-alt);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 12px 14px;
+        }
+
+        .bilan-stat__label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-medium);
+            font-weight: 700;
+        }
+
+        .bilan-stat__value {
+            font-family: var(--font-title);
+            font-size: 1.45rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-top: 2px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .bilan-stat__sub {
+            font-size: 0.84rem;
+            color: var(--text-dark);
+            margin-top: 2px;
+            font-weight: 600;
+        }
+
         .bilan-item {
             padding: 14px 0;
             border-bottom: 1px dashed var(--border-color);
@@ -559,6 +678,30 @@
 
         /* --- STATS & HISTORIQUE --- */
         .stats-panel, .history-panel { margin-top: 22px; }
+
+        .chart-legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            align-items: center;
+            font-size: 0.8rem;
+            color: var(--text-medium);
+            margin-bottom: 10px;
+        }
+
+        .chart-legend__item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        .chart-legend__swatch {
+            width: 16px;
+            height: 3px;
+            border-radius: 2px;
+            display: inline-block;
+        }
 
         .category-avg-bar-container {
             display: flex;
@@ -580,7 +723,7 @@
         .category-avg-bar-fill {
             height: 100%;
             background: linear-gradient(90deg, var(--accent-color), var(--primary-color));
-            border-radius: 6px;
+            border-radius: 4px;
             display: flex;
             align-items: center;
             justify-content: flex-end;
@@ -589,7 +732,40 @@
             font-size: 0.78rem;
             font-weight: 700;
             min-width: 44px;
+            font-variant-numeric: tabular-nums;
             transition: width 0.8s ease-out;
+        }
+
+        .history-controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .history-controls select,
+        .history-controls input {
+            padding: 8px 12px;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-card-alt);
+            color: var(--text-dark);
+            font-size: 0.88rem;
+            outline: none;
+        }
+
+        .sort-btn {
+            padding: 8px 12px;
+            font-size: 0.84rem;
+            background: var(--bg-card-alt);
+            color: var(--text-dark);
+            border: 1px solid var(--border-color);
+        }
+
+        .sort-btn.active {
+            border-color: var(--primary-color);
+            color: var(--primary-color);
         }
 
         .history-table {
@@ -604,9 +780,9 @@
         }
         .history-table th {
             background-color: var(--bg-card-alt);
-            font-size: 0.85rem;
+            font-size: 0.78rem;
             text-transform: uppercase;
-            letter-spacing: 0.04em;
+            letter-spacing: 0.07em;
             color: var(--text-medium);
         }
 
@@ -619,25 +795,27 @@
             top: 0;
             width: 100%;
             height: 100%;
-            background-color: rgba(0, 0, 0, 0.55);
+            background-color: rgba(29, 34, 38, 0.55);
             backdrop-filter: blur(3px);
         }
         .modal-content {
             background-color: var(--bg-card);
             color: var(--text-dark);
             border: 1px solid var(--border-color);
+            border-top: 4px solid var(--primary-color);
             margin: 8% auto;
             padding: 26px;
             border-radius: var(--radius);
             width: 90%;
             max-width: 600px;
-            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
         }
         .modal-header {
-            border-bottom: 2px solid var(--primary-color);
+            font-family: var(--font-title);
+            border-bottom: 1px solid var(--border-color);
             padding-bottom: 10px;
             margin-bottom: 15px;
-            font-size: 1.35rem;
+            font-size: 1.4rem;
             font-weight: 700;
         }
     </style>
@@ -699,7 +877,7 @@
         </div>
 
         <div id="theme-container">
-            <span id="category-display"></span>
+            <span id="category-display"></span><span id="expert-badge" style="display:none;">EXPERT</span>
             <span id="theme-display"></span>
             <button id="newThemeBtn" class="btn-secondary">Thème Suivant (DOUBLE ENTRÉE ou F9)</button>
         </div>
@@ -709,6 +887,7 @@
 
     <div id="bilan-container" class="card">
         <h3>📝 Bilan détaillé de votre partie</h3>
+        <div class="bilan-summary" id="bilan-summary"></div>
         <div id="total-score-bilan-top" style="font-size: 1.5rem; font-weight: 800; color: var(--primary-color); margin-bottom: 18px;"></div>
         <div id="bilan-list"></div>
         <div style="margin-top: 20px; font-size: 1.2rem; font-weight: 700; text-align: right;" id="total-score-bilan"></div>
@@ -717,7 +896,12 @@
 
     <div class="stats-panel card">
         <h3>📈 Évolution du score moyen global</h3>
-        <div id="scoreEvolutionChart" style="margin-bottom: 28px; padding: 10px; border-radius: 8px; background: var(--bg-card-alt); border: 1px solid var(--border-color);"></div>
+        <div class="chart-legend" aria-label="Légende du graphique d'évolution">
+            <span class="chart-legend__item"><span class="chart-legend__swatch" style="background: var(--primary-color);"></span>Moyenne globale</span>
+            <span class="chart-legend__item"><span class="chart-legend__swatch" style="background: var(--danger-color);"></span>Glissante 5 parties</span>
+            <span class="chart-legend__item"><span class="chart-legend__swatch" style="background: var(--exact-color);"></span>Glissante 10 parties</span>
+        </div>
+        <div id="scoreEvolutionChart" style="margin-bottom: 28px; padding: 10px; border-radius: 6px; background: var(--bg-card-alt); border: 1px solid var(--border-color);"></div>
 
         <h3>📈 Score moyen par Catégorie</h3>
         <div id="averageScoreByCategoryChart"></div>
@@ -725,6 +909,14 @@
 
     <div class="history-panel card">
         <h3>📜 Historique Complet des Parties</h3>
+        <div class="history-controls">
+            <select id="historyPlayerSelect" aria-label="Filtrer par joueur">
+                <option value="">Tous les joueurs</option>
+            </select>
+            <input type="search" id="historyPlayerSearch" placeholder="Rechercher un pseudo…" aria-label="Rechercher un pseudo">
+            <button type="button" class="sort-btn active" id="sortByScoreBtn">Tri : Score ↓</button>
+            <button type="button" class="sort-btn" id="sortByDateBtn">Tri : Date</button>
+        </div>
         <div style="overflow-x:auto;">
             <table class="history-table">
                 <thead>
@@ -783,6 +975,8 @@
     let history = [], allPartieScores = [], currentPartieBilan = [];
     let playedThemes = new Set(), currentAnswers = [], availableAnswers = [], gameTime = 90, timerInterval, totalScore = 0;
     let activeThemeValidated = false;
+    let historySortField = "score";
+    let historySortDir = "desc";
 
     function normalizeForMatch(str) {
         return String(str || "")
@@ -805,6 +999,12 @@
             .replace(/>/g, "&gt;")
             .replace(/"/g, "&quot;")
             .replace(/'/g, "&#39;");
+    }
+
+    function parseDateValue(dateStr) {
+        const m = String(dateStr || "").match(/^(\d{2})\.(\d{2})\.(\d{4})\s+(\d{2}):(\d{2})$/);
+        if (!m) return 0;
+        return new Date(Number(m[3]), Number(m[2]) - 1, Number(m[1]), Number(m[4]), Number(m[5])).getTime();
     }
 
     function isThemeHeaderLine(line) {
@@ -1002,11 +1202,20 @@
         let cat = dashIndex !== -1 ? themeObj.title.substring(0, dashIndex).trim() : "Général";
         let thm = dashIndex !== -1 ? themeObj.title.substring(dashIndex + 1).trim() : themeObj.title;
 
+        const isExpert = cat.toUpperCase() === "EXPERT" || /\bEXPERT\b/i.test(thm);
+        const cleanTheme = thm.replace(/\s*\bEXPERT\b\s*/gi, " ").trim() || thm;
+
+        const gameArea = document.getElementById("game-area");
+        gameArea.dataset.cat = cat;
+
         const categoryDisplay = document.getElementById("category-display");
         categoryDisplay.textContent = cat;
-        categoryDisplay.style.color = (cat.toUpperCase() === "EXPERT") ? "var(--danger-color)" : "var(--text-medium)";
+        categoryDisplay.style.color = isExpert ? "var(--danger-color)" : "var(--cat-accent)";
 
-        document.getElementById("theme-display").textContent = thm;
+        const expertBadge = document.getElementById("expert-badge");
+        expertBadge.style.display = isExpert ? "inline-block" : "none";
+
+        document.getElementById("theme-display").textContent = cleanTheme;
         setupInputs();
         updateProgressBar();
 
@@ -1132,11 +1341,45 @@
 
         document.getElementById("liveScoreDisplay").textContent = "Score : " + totalScore;
 
-        const missing = currentAnswers.filter(a => !matchedAnswers.has(a));
+        const missing = currentAnswers
+            .filter(a => !matchedAnswers.has(a))
+            .sort((a, b) => a.localeCompare(b, "fr", { sensitivity: "base" }));
         currentPartieBilan.push({ category: catLabel, theme: thmLabel, score: scoreTurn, found: foundDetails, errors: errorDetails, missing: missing });
 
         history.push({ category: catLabel, score: scoreTurn, answersCount: matchedAnswers.size });
         localStorage.setItem("themeHistory", JSON.stringify(history));
+    }
+
+    function renderBilanSummary() {
+        const summaryEl = document.getElementById("bilan-summary");
+        const themesCount = currentPartieBilan.length;
+        const totalGood = currentPartieBilan.reduce((acc, item) => acc + item.found.length, 0);
+
+        let bestItem = null;
+        for (const item of currentPartieBilan) {
+            if (!bestItem || item.score > bestItem.score || (item.score === bestItem.score && item.found.length > bestItem.found.length)) {
+                bestItem = item;
+            }
+        }
+
+        const bestTitle = bestItem ? escapeHtml(bestItem.theme) : "—";
+        const bestMeta = bestItem ? `${bestItem.score} pts · ${bestItem.found.length} rép.` : "";
+
+        summaryEl.innerHTML = `
+            <div class="bilan-stat">
+                <div class="bilan-stat__label">Thèmes joués</div>
+                <div class="bilan-stat__value">${themesCount}</div>
+            </div>
+            <div class="bilan-stat">
+                <div class="bilan-stat__label">Bonnes réponses</div>
+                <div class="bilan-stat__value">${totalGood}</div>
+            </div>
+            <div class="bilan-stat">
+                <div class="bilan-stat__label">Meilleur thème</div>
+                <div class="bilan-stat__sub">${bestTitle}</div>
+                <div style="font-size:0.78rem; color:var(--text-medium);">${bestMeta}</div>
+            </div>
+        `;
     }
 
     function endGame() {
@@ -1146,13 +1389,16 @@
         }
         document.getElementById("game-area").style.display = "none";
         document.getElementById("bilan-container").style.display = "block";
+        renderBilanSummary();
+
         const list = document.getElementById("bilan-list");
         list.innerHTML = "";
 
         currentPartieBilan.forEach(b => {
+            const sortedMissing = [...b.missing].sort((a, c) => a.localeCompare(c, "fr", { sensitivity: "base" }));
             let goodStr = b.found.map(f => `<span class="res-good">${escapeHtml(f.original)} (+${f.pts})</span>`).join(", ");
             let wrongStr = b.errors.map(e => `<span class="res-wrong">${escapeHtml(e)}</span>`).join(", ");
-            let missStr = b.missing.map(m => `<span class="res-missed">${escapeHtml(m)}</span>`).join(", ");
+            let missStr = sortedMissing.map(m => `<span class="res-missed">${escapeHtml(m)}</span>`).join(", ");
             list.innerHTML += `
                 <div class="bilan-item">
                     <div class="bilan-header"><span><small style="color:var(--text-medium);">${escapeHtml(b.category)} :</small> ${escapeHtml(b.theme)}</span><b>${b.score} pts</b></div>
@@ -1178,6 +1424,7 @@
 
         updateStats();
         updateTop10();
+        populateHistoryPlayerSelect();
         updateHistoryTable();
     }
 
@@ -1309,11 +1556,58 @@
         });
     }
 
+    function populateHistoryPlayerSelect() {
+        const select = document.getElementById("historyPlayerSelect");
+        const previous = select.value;
+        const players = [...new Set(allPartieScores.map(p => (p.pseudo || "").trim()).filter(Boolean))]
+            .sort((a, b) => a.localeCompare(b, "fr", { sensitivity: "base" }));
+        select.innerHTML = `<option value="">Tous les joueurs</option>` + players.map(p => `<option value="${escapeHtml(p)}">${escapeHtml(p)}</option>`).join("");
+        if (players.includes(previous)) select.value = previous;
+    }
+
+    function updateSortButtons() {
+        const scoreBtn = document.getElementById("sortByScoreBtn");
+        const dateBtn = document.getElementById("sortByDateBtn");
+        scoreBtn.classList.toggle("active", historySortField === "score");
+        dateBtn.classList.toggle("active", historySortField === "date");
+        scoreBtn.textContent = `Tri : Score ${historySortField === "score" ? (historySortDir === "desc" ? "↓" : "↑") : ""}`;
+        dateBtn.textContent = `Tri : Date ${historySortField === "date" ? (historySortDir === "desc" ? "↓" : "↑") : ""}`;
+    }
+
     function updateHistoryTable() {
         const tbody = document.getElementById("historyTableBody");
         tbody.innerHTML = "";
-        const sortedHistory = [...allPartieScores].sort((a, b) => b.score - a.score);
-        sortedHistory.forEach((p, i) => {
+
+        const selectedPlayer = document.getElementById("historyPlayerSelect").value;
+        const searchTerm = document.getElementById("historyPlayerSearch").value.trim().toLowerCase();
+
+        const filtered = allPartieScores
+            .map((p, origIndex) => ({ ...p, origIndex }))
+            .filter(p => {
+                const pseudo = (p.pseudo || "").trim();
+                if (selectedPlayer && pseudo !== selectedPlayer) return false;
+                if (searchTerm && !pseudo.toLowerCase().includes(searchTerm)) return false;
+                return true;
+            });
+
+        filtered.sort((a, b) => {
+            let cmp = 0;
+            if (historySortField === "score") {
+                cmp = a.score - b.score;
+            } else {
+                cmp = parseDateValue(a.date) - parseDateValue(b.date);
+            }
+            return historySortDir === "desc" ? -cmp : cmp;
+        });
+
+        updateSortButtons();
+
+        if (filtered.length === 0) {
+            tbody.innerHTML = `<tr><td colspan="4" style="color:var(--text-medium); font-style:italic;">Aucune partie correspondante</td></tr>`;
+            return;
+        }
+
+        filtered.forEach((p, i) => {
             const row = `<tr><td>${i+1}</td><td><b>${escapeHtml(p.pseudo)}</b></td><td style="color:var(--primary-color); font-weight:700;">${p.score}</td><td>${escapeHtml(p.date)}</td></tr>`;
             tbody.innerHTML += row;
         });
@@ -1348,6 +1642,27 @@
         }
     };
 
+    document.getElementById("historyPlayerSelect").addEventListener("change", updateHistoryTable);
+    document.getElementById("historyPlayerSearch").addEventListener("input", updateHistoryTable);
+    document.getElementById("sortByScoreBtn").addEventListener("click", () => {
+        if (historySortField === "score") {
+            historySortDir = historySortDir === "desc" ? "asc" : "desc";
+        } else {
+            historySortField = "score";
+            historySortDir = "desc";
+        }
+        updateHistoryTable();
+    });
+    document.getElementById("sortByDateBtn").addEventListener("click", () => {
+        if (historySortField === "date") {
+            historySortDir = historySortDir === "desc" ? "asc" : "desc";
+        } else {
+            historySortField = "date";
+            historySortDir = "desc";
+        }
+        updateHistoryTable();
+    });
+
     const cardsFileInput = document.getElementById("cardsFileInput");
     document.getElementById("fallbackFileBtn").onclick = () => cardsFileInput.click();
     cardsFileInput.onchange = async (e) => {
@@ -1381,6 +1696,7 @@
         history = JSON.parse(localStorage.getItem("themeHistory") || "[]");
         updateTop10();
         updateStats();
+        populateHistoryPlayerSelect();
         updateHistoryTable();
         const total = allPartieScores.reduce((a, b) => a + b.score, 0);
         document.getElementById("averageScoreDisplay").textContent = allPartieScores.length ? Math.round(total / allPartieScores.length) : 0;

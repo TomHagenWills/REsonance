@@ -17251,7 +17251,7 @@ Solide
 Sports et jeux-Accessoires d'escalade
 Baudrier
 Coinceur
-Corde dynamique
+Corde
 Descendeur
 Dégaines
 Friend
@@ -26703,7 +26703,8 @@ Culture-Films cultes des années 1980
 E.T.
 Retour vers le futur
 Les Goonies
-Indiana JonesGremlins
+Indiana Jones
+Gremlins
 SOS Fantômes
 Blade Runner
 Star Wars
@@ -52404,6 +52405,7 @@ Haut
 Joli
 Laid
 Lent
+Long
 Rude
 Sage
 Seul
@@ -53698,6 +53700,7 @@ Garcin
 Kolinka
 Petit
 Leclerc
+Reno
 
 Noms et prénoms-Personnalités portant le prénom Jean-Pierre
 Pernaut
@@ -53709,7 +53712,18 @@ Jeunet
 Léaud
 Papin
 Rives
-Guenault
+Guéno
+Cassel
+Castaldi
+Coffe
+Darras
+Descombes
+Elkabbach
+Raffarin
+Melville
+Mocky
+Chevènement
+Changeux
 
 Noms et prénoms-Personnalités portant le prénom Jacques
 Brel
@@ -71129,7 +71143,7 @@ Brésil
 Cameroun
 Angleterre
 Italie
-RFA
+Allemagne
 Tchécoslovaquie
 Yougoslavie
 
@@ -79308,3 +79322,394 @@ Orenbourg
 Oral
 Magnitogorsk
 Orsk
+Bakou
+Le Caire
+Suez
+
+Géographie et voyage-Pays où les voitures roulent à gauche (A-G)
+Afrique du Sud
+Antigua-et-Barbuda
+Australie
+Bahamas
+Bangladesh
+Barbade
+Bhoutan
+Botswana
+Brunei
+Chypre
+Dominique
+Eswatini
+Fidji
+Grenade
+Guyana
+
+Géographie et voyage-Pays où les voitures roulent à gauche (I-O)
+Îles Salomon
+Inde
+Indonésie
+Irlande
+Jamaïque
+Japon
+Kenya
+Kiribati
+Lesotho
+Malaisie
+Malawi
+Malte
+Maurice
+Mozambique
+Namibie
+Nauru
+Népal
+Nouvelle-Zélande
+Ouganda
+
+Géographie et voyage-Pays où les voitures roulent à gauche (P-Z)
+Pakistan
+Papouasie-Nouvelle-Guinée
+Royaume-Uni
+Saint-Christophe-et-Niévès
+Saint-Vincent-et-les-Grenadines
+Sainte-Lucie
+Samoa
+Seychelles
+Singapour
+Sri Lanka
+Suriname
+Tanzanie
+Thaïlande
+Timor oriental
+Tonga
+Trinité-et-Tobago
+Tuvalu
+Zambie
+Zimbabwe
+
+Géographie et voyage-Pays situés sur deux continents
+Azerbaïdjan
+Chili
+Danemark
+Égypte
+Espagne
+États-Unis
+France
+Géorgie
+Indonésie
+Kazakhstan
+Panama
+Pays-Bas
+Portugal
+Royaume-Uni
+Russie
+Turquie
+Yémen
+
+Géographie et voyage-Pays limitrophes d'un seul autre pays
+Canada
+Corée du Sud
+Danemark
+Gambie
+Haïti
+Irlande
+Lesotho
+Monaco
+Papouasie-Nouvelle-Guinée
+Portugal
+Qatar
+République dominicaine
+Royaume-Uni
+Saint-Marin
+Timor oriental
+Vatican
+
+Géographie et voyage-Stations de ski d'Allemagne et d'Autriche
+Garmisch-Partenkirchen
+Oberstdorf
+Berchtesgaden
+Feldberg
+Winterberg
+Kitzbühel
+Sankt Anton am Arlberg
+Sölden
+Ischgl
+Lech Zürs
+Zell am See
+Bad Gastein
+
+Géographie et voyage-Fleuves transfrontaliers d'Europe
+Rhin
+Danube
+Elbe
+Meuse
+Escaut
+Oder
+Vistule
+Douro
+Tage
+Guadiana
+Ébre
+Drave
+
+EXPERT-Départements français sans la lettre E
+Ain
+Bas-Rhin
+Calvados
+Cantal
+Doubs
+Gard
+Gers
+Haut-Rhin
+Jura
+Lot
+Marne
+Morbihan
+Nord
+Paris
+Tarn
+Var
+
+Géographie et voyage-Grands barrages et retenues
+Grande-Dixence
+Mauvoisin
+Serre-Ponçon
+Vouglans
+Tignes
+Roselend
+Bort-les-Orgues
+Grandval
+Kaprun
+Vajont
+Itaipu
+Trois-Gorges
+
+Géographie et voyage-Îles et archipels habités les plus isolés
+Tristan da Cunha
+Sainte-Hélène
+Île de Pâques
+Pitcairn
+Kerguelen
+Bouvet
+Falkland
+Malouines
+Socotra
+Féroé
+Svalbard
+Rapa Nui
+
+Vocabulaire-Faux amis franco-allemands (mots allemands)
+aktuell
+Also
+Art
+Bekommen
+blamieren
+brav
+Brief
+Chef
+Dezent
+Dirigent
+Event
+eventuell
+Fabrik
+Firma
+Gift
+Gymnasium
+Handtuch
+Kaution
+Keller
+Kollege
+Komfort
+Konfekt
+Kontor
+krass
+Lokal
+Mappe
+Objekt
+Pension
+Plakat
+Prospekt
+Provision
+Rat
+Rendezvous
+salopp
+Senat
+Stift
+Tasche
+Termin
+
+EXPERT-Mots français issus de l'allemand
+Bivouac
+Choucroute
+Quartz
+Valse
+Kitsch
+Trinquer
+Bock
+Rosse
+Sabot
+Leitmotiv
+Schnaps
+Ersatz
+
+Vocabulaire-Noms d'oiseaux qui sont aussi des mots familiers ou d'argot
+Caille
+Pigeon
+Pintade
+Mouette
+Merle
+Buse
+Dindon
+Corbeau
+Pie
+Canard
+Oie
+Poule
+
+
+
+Vocabulaire-Adjectifs de couleur invariables
+Marron
+Noisette
+Olive
+Cacao
+Crème
+Azur
+Corail
+Turquoise
+Indigo
+Moutarde
+Brique
+Anthracite
+
+Vocabulaire-Verbes défectifs en français
+Falloir
+Pleuvoir
+Gésir
+Clore
+Férir
+Issir
+Choir
+Échoir
+Seoir
+Braire
+Frire
+Paître
+
+Culture-Chansonniers et auteurs-compositeurs de la Rive gauche (noms de famille)
+Brassens
+Barbara
+Brel
+Ferré
+Moustaki
+Gréco
+Le Forestier
+Reggiani
+Mouloudji
+Vaucaire
+Béart
+Sylvestre
+
+EXPERT-Revues et journaux littéraires historiques
+Nouvelle Revue française
+Mercure de France
+Les Temps modernes
+Tel Quel
+Revue des Deux Mondes
+Cahiers de la Quinzaine
+Akzente
+Sinn und Form
+
+
+
+Histoire et politique-Capitales provisoires ou éphémères
+Bonn
+Weimar
+Vichy
+Rio de Janeiro
+Kyoto
+Turin
+Florence
+Melbourne
+Karachi
+Astana
+Noursoultan
+
+EXPERT-Traités et congrès d'avant 1815
+Westphalie
+Utrecht
+Nimègue
+Ryswick
+Aix-la-Chapelle
+Vienne
+Campo-Formio
+Lunéville
+
+Culture-Dessinateurs de presse français
+Cabu
+Wolinski
+Plantu
+Sem
+Chaval
+Sempé
+Honoré Daumier
+Siné
+Reiser
+Gébé
+Tignous
+Coco
+
+Science-Courbes et fonctions célèbres
+Gaussienne
+Sigmoïde
+Sinusoïde
+Cycloïde
+Chaînette
+Lemniscate de Bernoulli
+Cardioïde
+Astroïde
+Tractrice
+Spirale logarithmique
+
+EXPERT-Paradoxes mathématiques et logiques
+Russell
+Banach-Tarski
+Zénon
+Monty Hall
+Condorcet
+Simpson
+Saint-Pétersbourg
+Parrondo
+Bertrand
+Épiménide
+
+Science-Unités astronomiques et énergétiques
+Parsec
+Année-lumière
+Unité astronomique
+TWh
+TEP
+Électron-volt
+Calorie
+Joule
+Kilowatt-heure
+Erg
+
+Vie quotidienne-Appareils de mesure du temps anciens
+Clepsydre
+Sablier
+Cadran solaire
+Gnomon
+Nocturlabe
+Bâton de Jacob
+Astrolabe
+Bougie graduée
+Lampe à huile graduée
+
+EXPERT-Systèmes de chiffrement et de codage
+Enigma
+Lorenz SZ40/42
+Vigenère
+Hill
+Masque jetable (one-time pad)
+César
+Playfair
+ADFGVX
