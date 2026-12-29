@@ -2264,7 +2264,7 @@ Soubassophone
 Tin whistle
 Zurna
 
-Histoire et politique-Reines de France
+cReines de France
 Anne d'Autriche
 Blanche
 Catherine
@@ -79713,3 +79713,1295 @@ Masque jetable (one-time pad)
 César
 Playfair
 ADFGVX
+
+Géographie et voyage — Pays et régions ayant une place à Paris
+Brésil
+États-Unis
+Finlande
+Italie
+Réunion
+Venezuela
+Vosges
+
+Vocabulaire — Synonymes de « poli »
+Affable
+Aimable
+Amène
+Avenant
+Bienveillant
+Cérémonieux
+Civil
+Convenable
+Correct
+Courtois
+Déférent
+Délicat
+Doucereux
+Élégant
+Empressé
+Galant
+Gentil
+Gracieux
+Honnête
+Mielleux
+Obséquieux
+Patelin
+Policé
+Prévenant
+Raffiné
+Respectueux
+Révérencieux
+Servile
+Sociable
+Urbain
+
+Géographie et voyage-Îles d'Asie
+Bornéo
+Célèbes
+Hainan
+Hokkaidō
+Honshū
+Java
+Kyūshū
+Luçon
+Mindanao
+Shikoku
+Sri Lanka
+Sumatra
+Taïwan
+
+Géographie et voyage-Massifs montagneux de France
+Alpes
+Ardennes
+Jura
+Massif central
+Massif armoricain
+Morvan
+Pyrénées
+Vosges
+
+Histoire et politique-Conférences internationales célèbres
+Bandung
+Berlin
+Bretton Woods
+Camp David
+Genève
+La Haye
+Potsdam
+Téhéran
+Vienne
+Yalta
+
+Histoire et politique-Résidences officielles de chefs d'État ou de gouvernement
+Buckingham Palace
+Casa Rosada
+Downing Street
+Élysée
+Hofburg
+Kremlin
+La Moncloa
+Maison-Blanche
+Palais du Quirinal
+Schloss Bellevue
+
+Culture-Films de Studio Ghibli
+Château ambulant
+Kiki la petite sorcière
+Mon voisin Totoro
+Nausicaä
+Porco Rosso
+Princesse Mononoké
+Souvenirs de Marnie
+Le Tombeau des lucioles
+Le Voyage de Chihiro
+
+Culture-Bandes dessinées franco-belges iconiques
+Astérix
+Blake et Mortimer
+Blueberry
+Boule et Bill
+Corto Maltese
+Gaston Lagaffe
+Largo Winch
+Lucky Luke
+Spirou et Fantasio
+Thorgal
+Tintin
+Valérian et Laureline
+
+Culture-Instruments à clavier
+Clavecin
+Clavicorde
+Épinette
+Harmonium
+Orgue
+Piano
+Synthétiseur
+Virginal
+
+Science-Couches de l'atmosphère terrestre
+Exosphère
+Mésosphère
+Stratosphère
+Thermosphère
+Troposphère
+
+Science-Grandes lois et principes physiques
+Archimède
+Boyle-Mariotte
+Coulomb
+Faraday
+Hooke
+Joule
+Kepler
+Lenz
+Newton
+Ohm
+
+Science-Éléments chimiques de la famille des halogènes
+Astate
+Brome
+Chlore
+Fluor
+Iode
+Tennesse
+
+Nature-Poissons plats
+Barbue
+Carrelet
+Flet
+Flétan
+Limande
+Plie
+Sole
+Turbot
+
+Nature-Animaux marins bioluminescents
+Baudroie abyssale
+Cténophore
+Krill
+Lanterne des abysses
+Méduse
+Ostracode
+Poulpe vampire
+Siponcle
+
+Nature-Champignons célèbres des sous-bois
+Amanite
+Bolet
+Chanterelle
+Cèpe
+Coprin
+Girolle
+Lactaire
+Morille
+Pied-de-mouton
+Pleurote
+Russule
+Trompette-de-la-mort
+
+
+
+Sports et jeux-Grands circuits automobiles célèbres
+Imola
+Interlagos
+Monza
+Nürburgring
+Silverstone
+Spa-Francorchamps
+Suzuka
+Monaco
+
+Vie quotidienne-Types de couverts et pièces de table
+Assiette
+Cuillère
+Couteau
+Fourchette
+Louche
+Pelle à tarte
+Pince à sucre
+Service à salade
+
+Vie quotidienne-Types de pain de tradition ou spéciaux
+Baguette
+Boule
+Ciabatta
+Focaccia
+Naan
+Pain au levain
+Pain de seigle
+Pain pita
+Pain suédois
+
+Vocabulaire-Adjectifs se terminant par ILE
+Agile
+Docile
+Facile
+Fébrile
+Fertile
+Fossile
+Fragile
+Habile
+Indélébile
+Infertile
+Mobile
+Puérile
+Servile
+Stérile
+Subtile
+Utile
+Volatile
+Volubile
+
+Vocabulaire-Adverbes et locutions de temps
+Autrefois
+Aussitôt
+Désormais
+Jadis
+Maintenant
+Naguère
+Parfois
+Soudain
+Souvent
+Toujours
+
+EXPERT-Langages de programmation célèbres
+Ada
+C
+C++
+Cobol
+Fortran
+Go
+Haskell
+Java
+JavaScript
+Lisp
+Pascal
+Perl
+PHP
+Python
+Ruby
+Rust
+SQL
+Swift
+
+Vocabulaire-Mots se terminant par AX
+Addax
+Ajax
+Anthrax
+Borax
+Climax
+Cox
+Fax
+Flux
+Linx
+Relax
+Storax
+Syntax
+Tax
+Thorax
+
+EXPERT-Systèmes d'exploitation et noyaux
+Android
+BSD
+DOS
+FreeRTOS
+iOS
+Linux
+macOS
+MSDOS
+QNX
+Unix
+Windows
+
+Nature-Plantes herbacées bisannuelles
+Angélique officinale
+Bardane
+Betterave
+Bouillon-blanc
+Cardon
+Carotte
+Carvi
+Céleri
+Chou
+Digitale pourprée
+Giroflée des murailles
+Lunaire
+Myosotis
+Œillet de poète
+Panais
+Pensée
+Persil
+Rose trémière
+
+Vie quotidienne-Types de beignets
+Berliner
+Bugne
+Schankala
+Beugnon
+Fritelle
+Churro
+Churros
+Pets-de-nonne
+Merveille
+Oreillette
+Bottereau
+Roussette
+Ganse
+Cramique
+Krapfen
+Pfannkuchen
+Doughnut
+Donut
+Tempura
+Pakora
+Beugnon du Berry
+Bougnette
+Cambedouille
+Camedouille
+Chichi frégi
+Corvechet
+Craquelin
+Crespèth
+Croquignole
+Croquignolle
+Crotte d'âne
+Croustillon
+Crouchepette
+Fantaisie
+Fasekiechle
+Faverolle
+Frivolle
+Foutimasson
+Frappe
+Fritelle
+Gargaise
+Guenille
+Mascotte
+Pets d'âne
+Rissole
+Rondiau de Sologne
+Rousserolle de Touraine
+Roussette
+Schenkele
+Cuisse de dame
+Striebel
+Tourtisseau
+Tortisseau
+
+Vie quotidienne–Quenelles de…
+Brochet
+Veau
+Volaille
+Poisson
+Foie de volaille
+Pommes de terre
+Semoule
+Saumon
+Sandre
+Lotte
+Cabillaud
+Crevettes
+Ris de veau
+Moelle
+Maïs
+Courgettes
+Champignons
+Fromage blanc
+Ricotta
+Châtaignes
+Lentilles
+Épinards
+Morue
+Saint-Jacques
+Homard
+Crabe
+Écrevisses
+Canard
+Lapin
+Poulet
+Fromage
+Brocoli
+Carottes
+Potiron
+Patate douce
+Quinoa
+Riz
+
+Vie quotidienne-Personnes, villes ou régions ayant donné leur nom à une sauce
+Alsace
+Andalousie
+Antilles
+Armorique
+Arles
+Aurore
+Béarn
+Béchamel
+Bercy
+Bologne
+Bordeaux
+Bourguignon
+Bréguet
+Catalogne
+Chasseur
+Choron
+Colbert
+Crète
+Cumberland
+Dieppe
+Dijon
+Espagnole
+Gênes
+Genève
+Grèce
+Hongrie
+Indes
+Italie
+Lyon
+Madère
+Madrid
+Malte
+Maroc
+Marseille
+Mayonnaise
+Milan
+Mornay
+Nantua
+Naples
+Normandie
+Orientale
+Parmentier
+Périgord
+Piemont
+Poitevine
+Portugal
+Provence
+Ravigote
+Robert
+Romaine
+Rouen
+Savoie
+Sicile
+Soubise
+Tartare
+Toscane
+Venise
+Véronèse
+Vichy
+Worcester
+
+Géographie et voyage-Villes d'Italie au nom francisé
+Rome
+Milan
+Venise
+Florence
+Naples
+Turin
+Gênes
+Bologne
+Vérone
+Padoue
+Pise
+Sienne
+Palerme
+Catane
+Syracuse
+Tarente
+Pérouse
+Modène
+Parme
+Crémone
+Mantoue
+Ferrare
+Ravenne
+Vicence
+Plaisance
+Trieste
+Trente
+
+Géographie et voyage-Villes d'Espagne au nom francisé
+Madrid
+Barcelone
+Séville
+Valence
+Saragosse
+Salamanque
+Tolède
+Grenade
+Cordoue
+Saint-Sébastien
+Pampelune
+Saint-Jacques-de-Compostelle
+La Corogne
+Ségovie
+Burgos
+Tarragone
+Gérone
+Carthagène
+Alicante
+Cadix
+Malaga
+Bilbao
+
+Géographie et voyage-Villes des Pays-Bas au nom francisé
+La Haye
+Bois-le-Duc
+Bréda
+Flessingue
+Leyde
+Nimègue
+Ruremonde
+Maestricht
+Dordrecht
+Utrecht
+
+Géographie et voyage-Villes de Belgique (Flandre) au nom francisé
+Bruxelles
+Anvers
+Gand
+Bruges
+Louvain
+Malines
+Courtrai
+Ypres
+Ostende
+Saint-Nicolas
+Alost
+Hasselt
+Tongres
+Termonde
+Audenarde
+Furnes
+Lierre
+
+Géographie et voyage-Villes de Suisse (alémanique et italienne) au nom francisé
+Zurich
+Bâle
+Berne
+Lucerne
+Saint-Gall
+Schaffhouse
+Soleure
+Coire
+Thoune
+Zoug
+Lugano
+Locarno
+Bellinzone
+Brigue
+Zermatt
+Bienne
+Fribourg
+
+Géographie et voyage-Villes de Pologne au nom francisé
+Varsovie
+Cracovie
+Dantzig
+Breslau
+Stettin
+Poznań
+Toruń
+Lublin
+Katowice
+Łódź
+
+Géographie et voyage-Villes du Portugal au nom francisé
+Lisbonne
+Porto
+Coïmbre
+Brague
+Évora
+Setúbal
+Faro
+Funchal
+
+Géographie et voyage-Villes d'Autriche au nom francisé
+Vienne
+Salzbourg
+Innsbruck
+Graz
+Linz
+Klagenfurt
+Bregenz
+Saint-Pölten
+Villach
+
+Géographie et voyage-Villes de Grèce au nom francisé
+Athènes
+Thessalonique
+Salonique
+Le Pirée
+Patras
+Héraklion
+Corinthe
+Thèbes
+Delphes
+Olympie
+Rhodes
+Sparte
+Mytilène
+Héraklion
+La Canée
+
+Vocabulaire-Noms masculins finissant par ABLE
+Comptable
+Retable
+Constable
+Câble
+Sable
+Râble
+Diable
+Cartable
+Érable
+Vocable
+Coupable
+Contribuable
+Semblable
+Notable
+
+Vie quotidienne-Recettes à base de blancs d'œufs
+Meringue
+Macaron
+Financier
+Tuile aux amandes
+Langue de chat
+Pavlova
+Île flottante
+Soufflé
+Mousse au chocolat
+Nougat
+Omelette norvégienne
+Guimauve
+Rocher coco
+Dacquoise
+Amaretti
+Visinand
+Gâteau de Savoie
+Baiser de Malmédy
+Cigare russe
+Bricelet
+Gâteau des anges
+
+Noms et prénoms-Prénoms qui sont aussi des adjectifs
+Claire
+Aimé
+Aimable
+Constant
+Clément
+Fidèle
+Parfait
+Prudent
+Modeste
+Innocent
+Honoré
+Fortuné
+Prosper
+Blanche
+Rose
+Marine
+Violette
+Just
+
+Histoire et politique-Communes entièrement annexées à Paris en 1860
+Belleville
+Grenelle
+Vaugirard
+La Villette
+Auteuil
+Passy
+Batignolles-Monceau
+Montmartre
+La Chapelle
+Charonne
+Bercy
+
+
+Histoire et politique-Communes partiellement annexées à Paris en 1860
+Neuilly-sur-Seine
+Clichy
+Saint-Ouen
+Aubervilliers
+Pantin
+Le Pré-Saint-Gervais
+Bagnolet
+Saint-Mandé
+Ivry-sur-Seine
+Gentilly
+Montrouge
+Vanves
+Issy-les-Moulineaux
+
+Géographie et voyage-Arrondissements de Paris
+Louvre
+Bourse
+Temple
+Panthéon
+Luxembourg
+Palais-Bourbon
+Élysée
+Opéra
+Enclos-Saint-Laurent
+Entrepôt
+Popincourt
+Reuilly
+Gobelins
+Observatoire
+Vaugirard
+Passy
+Batignolles-Monceau
+Butte-Montmartre
+Buttes-Chaumont
+Ménilmontant
+
+Géographie et voyage-Parcs et jardins de Paris
+Luxembourg
+Tuileries
+Buttes-Chaumont
+Montsouris
+Georges-Brassens
+Bagatelle
+Floral
+Monceau
+Champ-de-Mars
+Bercy
+André-Citroën
+Palais-Royal
+
+Géographie et voyage-Cimetières parisiens
+Père-Lachaise
+Montmartre
+Montparnasse
+Passy
+Batignolles
+Belleville
+Charonne
+Saint-Vincent
+Picpus
+Calvaire
+
+Géographie et voyage-Gares parisiennes
+Nord
+Est
+Lyon
+Montparnasse
+Saint-Lazare
+Austerlitz
+Bercy-Bourgogne-Pays d'Auvergne
+
+
+
+Géographie et voyage-Quartiers historiques et villages de Paris
+Marais
+Quartier latin
+Montmartre
+Saint-Germain-des-Prés
+Belleville
+Butte-aux-Cailles
+Charonne
+La Villette
+Pigalle
+Batignolles
+
+
+
+Culture-Églises et lieux de culte de Paris
+Notre-Dame
+Sainte-Chapelle
+Sacré-Cœur
+Madeleine
+Saint-Sulpice
+Saint-Germain-des-Prés
+Saint-Eustache
+Val-de-Grâce
+Panthéon
+Grande Mosquée
+
+Histoire et politique-Portes de Paris
+Maillot
+Dauphine
+Auteuil
+Versailles
+Orléans
+Italie
+Vincennes
+Bagnolet
+Pantin
+La Chapelle
+Clichy
+
+Histoire et politique-Édifices et institutions de la République à Paris
+Assemblée nationale
+Sénat
+Conseil constitutionnel
+Conseil d'État
+Cour de cassation
+Cour des comptes
+Chancellerie d'Orléans
+Quai d'Orsay
+
+Vie quotidienne-Objets de papeterie
+Cahier
+Classeur
+Chemise
+Intercalaire
+Agrafeuse
+Perforatrice
+Trombone
+Punaise
+Post-it
+Scotch
+
+Science-Composants électroniques
+Résistance
+Condensateur
+Bobine
+Diode
+Transistor
+Microprocesseur
+Circuit intégré
+Quartz
+Relais
+
+Science-Branches de la biologie
+Botanique
+Zoologie
+Génétique
+Écologie
+Microbiologie
+Immunologie
+Anatomie
+Physiologie
+Éthologie
+Biochimie
+
+Culture-Instruments de musique à clavier
+Piano
+Orgue
+Clavecin
+Clavicorde
+Accordéon
+Synthétiseur
+Célesta
+Harmonium
+Mélodica
+
+Géographie et voyage-Îles de l'Océan Indien
+Madagascar
+Maurice
+Réunion
+Seychelles
+Comores
+Maldives
+Sri Lanka
+Socotra
+Zanzibar
+Mayotte
+
+Géographie et voyage-Déserts d'Afrique
+Sahara
+Kalahari
+Namib
+Danakil
+Nubie
+Libyque
+Ténéré
+Ogaden
+Chalbi
+
+Histoire et politique-Civilisations précolombiennes
+Aztèques
+Mayas
+Incas
+Olmèques
+Toltèques
+Zapotèques
+Mixtèques
+Mochicas
+Nazcas
+Chibchas
+
+Histoire et politique-Héros de la Seconde Guerre mondiale
+Aubrac
+Churchill
+De Gaulle
+Einstein
+Eisenhower
+Frank
+Moulin
+Murphy
+Oppenheimer
+Patton
+Pavlichenko
+Pilecki
+Rommel
+Schindler
+Scholl
+Sendler
+Staline
+Stauffenberg
+Turing
+
+Géographie et voyage-Villes de Nouvelle-Zélande
+Auckland
+Christchurch
+Dunedin
+Hamilton
+Napier
+Nelson
+New Plymouth
+Palmerston North
+Queenstown
+Rotorua
+Tauranga
+Wellington
+Whangārei
+
+Géographie et voyage-Îles de l'Atlantique
+Açores
+Bermudes
+Canaries
+Cap-Vert
+Féroé
+Grande-Bretagne
+Groenland
+Islande
+Madère
+Sainte-Hélène
+Tristan da Cunha
+Ascension
+Falkland
+Svalbard
+
+Géographie et voyage-Grands ports d'Asie
+Busan
+Chennai
+Colombo
+Hong Kong
+Jakarta
+Kaohsiung
+Mumbai
+Ningbo
+Port Klang
+Shanghai
+Shenzhen
+Singapour
+Tokyo
+Yokohama
+
+Géographie et voyage-Capitales d'Amérique centrale
+Belmopan
+Guatemala
+Managua
+Panama
+San José
+San Salvador
+Tegucigalpa
+
+
+
+Culture-Écrivains japonais
+Akutagawa
+Dazai
+Kawabata
+Mishima
+Murakami
+Natsume
+Oe
+Soseki
+Tanizaki
+Endo
+Abe
+Inoue
+Yoshimoto
+Ogawa
+
+
+Culture-Écrivains scandinaves
+Andersen
+Bergman
+Blixen
+Ibsen
+Hamsun
+Lagerlöf
+Lindgren
+Strindberg
+Undset
+Vesaas
+Söderberg
+Laxness
+Fosse
+Mankell
+
+
+
+Culture-Personnages de la légende arthurienne
+Arthur
+Excalibur
+Galaad
+Gauvain
+Guenièvre
+Lancelot
+Merlin
+Morgane
+Mordred
+Perceval
+Viviane
+Yvain
+Kay
+Bohort
+
+
+
+Vie quotidienne-Variétés de riz
+Arborio
+Basmati
+Bomba
+Carnaroli
+Jasmin
+Koshihikari
+Noir
+Rouge
+Sauvage
+Gluant
+Thaï
+Complet
+Rond
+Long
+
+Vie quotidienne-Vinaigre de ...
+Cidre
+Malt
+Riz
+Vin rouge
+Vin blanc
+Xérès
+Coco
+Datte
+Miel
+Palme
+
+
+
+Nature-Animaux des abysses
+Baudroie abyssale
+Calmar vampire
+Grenadier abyssal
+Holothurie
+Idiacanthe
+Isopode géant
+Poisson-ogre
+Poisson-trépied
+Requin lutin
+Vampire des abysses
+Anguille pélican
+Ctenophore
+Ver tubicole géant
+
+Science-Types de fossiles
+Ammonite
+Bélemnite
+Brachiopode
+Coprolithe
+Crinoïde
+Empreinte fossile
+Ichthyosaure
+Moule fossile
+Os pétrifié
+Pollen fossile
+Trilobite
+Bois pétrifié
+Gastéropode fossile
+
+Science-Mouvements tectoniques
+Accrétion
+Collision
+Compression
+Convergence
+Divergence
+Distension
+Obduction
+Orogenèse
+Rifting
+Subduction
+Coulissage
+Expansion océanique
+
+Nature-Arbres à croissance rapide
+Bouleau
+Catalpa
+Eucalyptus
+Paulownia
+Peuplier
+Saule
+Mimosa
+Aulne
+Mélèze
+Robinier
+Tremble
+Cyprès de Leyland
+
+Nature-Animaux cavernicoles
+Protée
+Niphargus
+Amblypyge
+Collembole
+Diploure
+Isopode
+Salamandre
+Poisson
+Chauve-souris
+Coléoptère
+Araignée
+Crevette
+
+Science-Phénomènes géologiques
+Érosion
+Sédimentation
+Métamorphisme
+Volcanisme
+Diagenèse
+Subsidence
+Tectonique
+Sismogenèse
+Karstification
+Glissement de terrain
+Liquéfaction
+Altération
+
+Culture-Genres de marionnettes traditionnelles
+Bunraku
+Guignol
+Wayang
+Karagöz
+Puppenspiel
+Punch and Judy
+Petrushka
+Pupi siciliens
+Ningyo Joruri
+Théâtre de Toone
+
+Culture-Écrivains africains francophones
+Bâ
+Beyala
+Diome
+Dongala
+Hampâté Bâ
+Kourouma
+Mabanckou
+Monénembo
+Mudimbe
+Sembène
+Sow Fall
+Tadjo
+Waberi
+Zobel
+Laye
+
+Culture-Écrivains scandinaves
+Andersen
+Bjørnson
+Hamsun
+Ibsen
+Lagerlöf
+Lindgren
+Strindberg
+Undset
+Vesaas
+Blixen
+Jansson
+Jacobsen
+Pontoppidan
+Tranströmer
+Fosse
+
+Culture-Poètes latino-américains
+Benedetti
+Borges
+Darío
+Drummond
+Gelman
+Guillén
+Huidobro
+Mistral
+Neruda
+Parra
+Paz
+Storni
+Vallejo
+Andrade
+Pizarnik
+
+Géographie et voyage-Archipels de l'océan Indien
+Açores
+Andaman
+Comores
+Chagos
+Lakshadweep
+Maldives
+Mascareignes
+Seychelles
+Socotra
+Zanzibar
+Mayotte
+Réunion
+Maurice
+Rodrigues
+Kerguelen
+
+Géographie et voyage-Grands lacs africains
+Victoria
+Tanganyika
+Malawi
+Turkana
+Albert
+Édouard
+Kivu
+Tana
+Mweru
+Bangweulu
+Rukwa
+Chad
+Volta
+
+Science-Minéraux fluorescents
+Fluorite
+Calcite
+Willemite
+Scheelite
+Autunite
+Sodalite
+Aragonite
+Hackmanite
+Opale
+Scapolite
+
+Géographie et voyage-Volcans d'Indonésie
+Krakatoa
+Merapi
+Semeru
+Bromo
+Agung
+Rinjani
+Tambora
+Kelud
+Ijen
+Sinabung
+
+Géographie et voyage-Capitales des pays baltes
+Tallinn
+Riga
+Vilnius
+
+Culture-Cinéastes du cinéma expressionniste allemand
+Murnau
+Lang
+Wiene
+Pabst
+Leni
+Ruttmann
+Dupont
+Robison
+Siodmak
+May
+
+
